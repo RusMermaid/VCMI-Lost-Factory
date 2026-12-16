@@ -43,7 +43,7 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
 </details>
 
 <details>
-<summary><h2>Devourer and Copperjaw | Удильщик-пожиратель и Удильщик-медночелюст</h2></summary>
+<summary><strong>Devourer and Copperjaw | Удильщик‑пожиратель и Удильщик‑медночелюст</strong></summary>
 
 <p>
   <a href="lostfactory-blender/gallery/Lost-Factory-Devourer-Reveal.png"><img src="lostfactory-blender/gallery/Lost-Factory-Devourer-Reveal.png" alt="Devourer reveal" width="49%"></a>
