@@ -1,0 +1,53 @@
+{
+  "core:moveAction": {
+    "patches": [
+      "battleAction/gliderFlight"
+    ]
+  },
+  "gliderPlace": {
+    "implements": "spellEffect",
+    "script": "spells/gliderPlace",
+    "patches": [],
+    "schema": {
+      "properties": {
+        "type": {},
+        "spellPower": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mastery": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "inheritFire": {
+          "type": "boolean"
+        },
+        "inheritPower": {
+          "type": "boolean"
+        },
+        "fuseRounds": {
+          "type": "number",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "gliderFuse": {
+    "implements": "battleEvent",
+    "script": "battleEvent/gliderFuse",
+    "patches": [],
+    "schema": {
+      "properties": {
+        "damage": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "priority": 0,
+    "description": ""
+  }
+}

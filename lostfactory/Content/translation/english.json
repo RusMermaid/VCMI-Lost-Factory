@@ -1,0 +1,10 @@
+{
+  "glider.landing.left": "Fly here. Drill a mine to the left if the hex is clear.",
+  "glider.landing.right": "Fly here. Drill a mine to the right if the hex is clear.",
+  "hero.hota.factory.12todd.specialty.name": "Gliders",
+  "hero.hota.factory.12todd.specialty.tooltip": "Creature Bonus: Gliders",
+  "hero.hota.factory.12todd.specialty.description": "Increases the Speed of Gliders and Sapper Gliders by 1. Their Attack and Defense grow with Todd’s level at the usual Factory tier-IV specialty rate.",
+  "hero.hota.factory.19frederick.specialty.name": "Sapper Mines",
+  "hero.hota.factory.19frederick.specialty.tooltip": "Creature Bonus: Sapper Mines",
+  "hero.hota.factory.19frederick.specialty.description": "Sapper Gliders led by Frederick plant Expert mines and deal 5% more mine damage per hero level, rounded up. Does not affect ordinary Land Mine spells."
+}

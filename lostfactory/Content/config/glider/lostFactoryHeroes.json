@@ -1,0 +1,45 @@
+{
+  "hota.factory:12todd": {
+    "texts": {
+      "specialty": {
+        "name": "Gliders",
+        "tooltip": "Creature Bonus: Gliders",
+        "description": "Increases the Speed of Gliders and Sapper Gliders by 1. Their Attack and Defense grow with Todd’s level at the usual Factory tier-IV specialty rate."
+      }
+    },
+    "images": {
+      "specialtySmall": "glider/todd-specialty-small.png",
+      "specialtyLarge": "glider/todd-specialty-large.png"
+    },
+    "specialty": {
+      "creature": "lostfactory:glider"
+    }
+  },
+  "hota.factory:19frederick": {
+    "texts": {
+      "specialty": {
+        "name": "Sapper Mines",
+        "tooltip": "Creature Bonus: Sapper Mines",
+        "description": "Sapper Gliders led by Frederick plant Expert mines and deal 5% more mine damage per hero level, rounded up. Does not affect ordinary Land Mine spells."
+      }
+    },
+    "images": {
+      "specialtySmall": "glider/frederick-specialty-small.png",
+      "specialtyLarge": "glider/frederick-specialty-large.png"
+    },
+    "specialty": {
+      "bonuses": {
+        "automatonExplosions": {
+          "type": "LOST_FACTORY_UNUSED_STOCK_SPECIALTY",
+          "hidden": true
+        },
+        "sapperMineScale": {
+          "type": "LOST_FACTORY_FREDERICK_SAPPER_SCALE",
+          "val": 5,
+          "updater": "TIMES_HERO_LEVEL",
+          "hidden": true
+        }
+      }
+    }
+  }
+}

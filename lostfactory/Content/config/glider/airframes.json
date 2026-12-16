@@ -1,0 +1,142 @@
+{
+  "glider": {
+    "name": {
+      "singular": "Glider",
+      "plural": "Gliders"
+    },
+    "faction": "hota.factory:factory",
+    "level": 4,
+    "special": true,
+    "excludeFromRandomization": true,
+    "doubleWide": false,
+    "advMapAmount": {
+      "min": 8,
+      "max": 16
+    },
+    "cost": {
+      "gold": 335
+    },
+    "growth": 5,
+    "attack": 12,
+    "defense": 9,
+    "hitPoints": 25,
+    "damage": {
+      "min": 6,
+      "max": 9
+    },
+    "speed": 8,
+    "aiValue": 488,
+    "fightValue": 380,
+    "upgrades": [
+      "sapperGlider"
+    ],
+    "graphics": {
+      "animation": "glider/GLIDE.def",
+      "iconLarge": "glider/glider-large.png",
+      "map": "glider/AGLIDE.def",
+      "mapMask": [
+        "VVV",
+        "VAV"
+      ],
+      "mapAttackFromLeft": "glider/AGLIDEL.png",
+      "mapAttackFromRight": "glider/AGLIDER.png",
+      "iconSmall": "glider/glider-small.png",
+      "timeBetweenFidgets": 8,
+      "animationTime": {
+        "walk": 1.04,
+        "attack": 1.0,
+        "idle": 10
+      }
+    },
+    "sound": {
+      "attack": "glider/glider/attack.wav",
+      "defend": "glider/glider/defend.wav",
+      "killed": "glider/glider/killed.wav",
+      "startMoving": "glider/glider/startMoving.wav",
+      "endMoving": "glider/glider/endMoving.wav",
+      "move": "glider/glider/move.wav",
+      "wince": "glider/glider/wince.wav"
+    },
+    "abilities": {
+      "mechanical": {
+        "type": "MECHANICAL",
+        "icon": "glider/mechanical.png"
+      },
+      "flying": {
+        "type": "FLYING",
+        "icon": "glider/flying.png"
+      }
+    }
+  },
+  "sapperGlider": {
+    "name": {
+      "singular": "Sapper Glider",
+      "plural": "Sapper Gliders"
+    },
+    "faction": "hota.factory:factory",
+    "level": 4,
+    "special": true,
+    "excludeFromRandomization": true,
+    "doubleWide": false,
+    "advMapAmount": {
+      "min": 8,
+      "max": 16
+    },
+    "cost": {
+      "gold": 420
+    },
+    "growth": 5,
+    "attack": 12,
+    "defense": 9,
+    "hitPoints": 25,
+    "damage": {
+      "min": 6,
+      "max": 12
+    },
+    "speed": 11,
+    "aiValue": 518,
+    "fightValue": 406,
+    "upgrades": [],
+    "graphics": {
+      "animation": "glider/GLSAP.def",
+      "iconLarge": "glider/sapper-large.png",
+      "map": "glider/AGLSAP.def",
+      "mapMask": [
+        "VVV",
+        "VAV"
+      ],
+      "mapAttackFromLeft": "glider/AGLSAPL.png",
+      "mapAttackFromRight": "glider/AGLSAPR.png",
+      "iconSmall": "glider/sapper-small.png",
+      "timeBetweenFidgets": 8,
+      "animationTime": {
+        "walk": 1.04,
+        "attack": 1.0,
+        "idle": 10
+      }
+    },
+    "sound": {
+      "attack": "glider/sapper/attack.wav",
+      "defend": "glider/sapper/defend.wav",
+      "killed": "glider/sapper/killed.wav",
+      "startMoving": "glider/sapper/startMoving.wav",
+      "endMoving": "glider/sapper/endMoving.wav",
+      "move": "glider/sapper/move.wav",
+      "wince": "glider/sapper/wince.wav",
+      "cast": "glider/sapper/auger.wav"
+    },
+    "abilities": {
+      "mechanical": {
+        "type": "MECHANICAL",
+        "icon": "glider/mechanical.png"
+      },
+      "flying": {
+        "type": "FLYING",
+        "icon": "glider/flying.png"
+      },
+      "drilling": {
+        "type": "LOST_FACTORY_GLIDER_DRILL"
+      }
+    }
+  }
+}

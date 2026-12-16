@@ -1,0 +1,22 @@
+{
+  "creatures.lostfactory.glider.name.singular": "Планёр",
+  "creatures.lostfactory.glider.name.plural": "Планёры",
+  "creatures.lostfactory.sapperGlider.name.singular": "Планёр-сапёр",
+  "creatures.lostfactory.sapperGlider.name.plural": "Планёры-сапёры",
+  "building.hota.factory.factory.dwellingLvl4.description": "В Мануфактуре можно нанять планёров.",
+  "building.hota.factory.factory.dwellingUpLvl4.description": "В улучшенной Мануфактуре можно нанять планёров-сапёров.",
+  "core.bonus.LOST_FACTORY_GLIDER_DRILL.description": "{Заминирование}\nПосле перелёта без атаки\nбурит грунт и ставит мину.\nВзрыв через три раунда.",
+  "spell.lostfactory.drilling.name": "Заминирование",
+  "glider.landing.left": "Перелёт. Если клетка слева свободна, сапёр пробурит грунт и поставит мину.",
+  "glider.landing.right": "Перелёт. Если клетка справа свободна, сапёр пробурит грунт и поставит мину.",
+  "spell.lostfactory.drilling.description.none": "После перелёта без атаки планёр-сапёр бурит грунт и ставит мину на свободной клетке перед собой. Если клетка занята, он просто садится. Мина взрывается, когда на неё наступают, либо через три раунда, даже если клетка пуста.",
+  "spell.lostfactory.drilling.description.basic": "После перелёта без атаки планёр-сапёр бурит грунт и ставит мину на свободной клетке перед собой. Если клетка занята, он просто садится. Мина взрывается, когда на неё наступают, либо через три раунда, даже если клетка пуста.",
+  "spell.lostfactory.drilling.description.advanced": "После перелёта без атаки планёр-сапёр бурит грунт и ставит мину на свободной клетке перед собой. Если клетка занята, он просто садится. Мина взрывается, когда на неё наступают, либо через три раунда, даже если клетка пуста.",
+  "spell.lostfactory.drilling.description.expert": "После перелёта без атаки планёр-сапёр бурит грунт и ставит мину на свободной клетке перед собой. Если клетка занята, он просто садится. Мина взрывается, когда на неё наступают, либо через три раунда, даже если клетка пуста.",
+  "hero.hota.factory.12todd.specialty.name": "Планёры",
+  "hero.hota.factory.12todd.specialty.tooltip": "Специализация: планёры",
+  "hero.hota.factory.12todd.specialty.description": "Скорость планёров и планёров-сапёров увеличивается на 1. Их атака и защита растут с уровнем Тодда по обычным правилам специализации на фабричных существах 4-го уровня.",
+  "hero.hota.factory.19frederick.specialty.name": "Сапёрные мины",
+  "hero.hota.factory.19frederick.specialty.tooltip": "Специализация: сапёрные мины",
+  "hero.hota.factory.19frederick.specialty.description": "Планёры-сапёры Фредерика ставят мины экспертного уровня. Мины наносят на 5% больше урона за каждый уровень героя, с округлением вверх. Не влияет на обычное заклинание «Минное поле»."
+}

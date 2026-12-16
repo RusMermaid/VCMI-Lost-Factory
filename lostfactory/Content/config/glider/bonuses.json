@@ -1,0 +1,14 @@
+{
+  "LOST_FACTORY_GLIDER_DRILL": {
+    "description": "{Drilling}\nFly without attacking to drill\na mine in the clear hex ahead.\nIt explodes after three rounds.",
+    "graphics": {
+      "icon": "glider/drilling.png"
+    }
+  },
+  "LOST_FACTORY_FREDERICK_SAPPER_SCALE": {
+    "description": "Frederick: Expert sapper mines"
+  },
+  "LOST_FACTORY_UNUSED_STOCK_SPECIALTY": {
+    "description": ""
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "drilling": {
+    "name": "Drilling",
+    "type": "ability",
+    "targetType": "LOCATION",
+    "gainChance": {},
+    "school": {},
+    "level": 0,
+    "power": 0,
+    "defaultGainChance": 0,
+    "flags": {
+      "special": true,
+      "nonMagical": true,
+      "indifferent": true
+    },
+    "graphics": {
+      "iconEffect": "glider/drilling.png",
+      "iconImmune": "glider/drilling.png"
+    },
+    "levels": {
+      "base": {
+        "power": 0,
+        "range": "0",
+        "cost": 0,
+        "description": "Fly without attacking to drill a mine in the clear hex ahead. If the hex is blocked, the Sapper Glider lands normally. Each mine explodes when triggered or after three rounds, even if the hex is empty.",
+        "targetModifier": {
+          "clearAffected": true
+        },
+        "battleEffects": {
+          "plant": {
+            "type": "gliderPlace",
+            "spellPower": 1,
+            "mastery": 0,
+            "inheritFire": true,
+            "inheritPower": true,
+            "fuseRounds": 3
+          }
+        }
+      },
+      "none": {},
+      "basic": {},
+      "advanced": {},
+      "expert": {}
+    },
+    "targetCondition": {}
+  },
+  "frederickMineTrigger": {
+    "name": "",
+    "targetType": "CREATURE",
+    "type": "combat",
+    "school": {
+      "fire": true
+    },
+    "level": 3,
+    "power": 1,
+    "gainChance": {},
+    "animation": {
+      "hit": [
+        "C09SPF3"
+      ]
+    },
+    "sounds": {
+      "cast": "LANDKILL"
+    },
+    "levels": {
+      "base": {
+        "power": 0,
+        "range": "0",
+        "description": "",
+        "cost": 0,
+        "battleEffects": {
+          "directDamage": {
+            "type": "damage"
+          }
+        },
+        "targetModifier": {
+          "smart": false
+        }
+      },
+      "none": {},
+      "basic": {},
+      "advanced": {},
+      "expert": {}
+    },
+    "flags": {
+      "damage": true,
+      "negative": true,
+      "special": true
+    },
+    "targetCondition": {}
+  }
+}

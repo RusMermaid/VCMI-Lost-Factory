@@ -1,0 +1,20 @@
+{
+  "hota.factory:factory": {
+    "town": {
+      "creatures": {
+        "modify@4": [
+          "lostfactory:glider",
+          "lostfactory:sapperGlider"
+        ]
+      },
+      "buildings": {
+        "dwellingLvl4": {
+          "description": "The Manufactory allows you to recruit Gliders."
+        },
+        "dwellingUpLvl4": {
+          "description": "The Upg. Manufactory allows you to recruit Sapper Gliders."
+        }
+      }
+    }
+  }
+}

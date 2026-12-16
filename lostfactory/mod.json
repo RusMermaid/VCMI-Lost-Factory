@@ -1,0 +1,51 @@
+{
+  "name": "Lost Factory Ideas",
+  "modType": "Creatures",
+  "description": "A lost Factory concept brought to VCMI: Glider and Sapper Glider replace the Manufactory tier-IV recruits. Todd specializes in both flyers; Frederick empowers their Drilling mines.",
+  "author": "RusMermaid",
+  "version": "1.0.0",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "depends": [
+    "hota.factory"
+  ],
+  "creatures": [
+    "config/glider/airframes.json"
+  ],
+  "factions": [
+    "config/glider/factory.json"
+  ],
+  "objects": [
+    "config/glider/manufactory.json"
+  ],
+  "russian": {
+    "name": "Фабрика, которую мы потеряли",
+    "description": "В Мануфактуре планёры и планёры-сапёры заменяют автоматонов. Тодд специализируется на обоих планёрах, а Фредерик усиливает мины планёров-сапёров.",
+    "translations": [
+      "translation/russian.json"
+    ]
+  },
+  "spells": [
+    "config/glider/ability.json"
+  ],
+  "scripts": [
+    "config/glider/scripts.json"
+  ],
+  "bonuses": [
+    "config/glider/bonuses.json"
+  ],
+  "translations": [
+    "translation/english.json"
+  ],
+  "conflicts": [
+    "glider",
+    "gliderlab"
+  ],
+  "softDepends": [
+    "hota.gamebalance.heroes"
+  ],
+  "heroes": [
+    "config/glider/lostFactoryHeroes.json"
+  ]
+}

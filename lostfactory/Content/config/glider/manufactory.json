@@ -1,0 +1,13 @@
+{
+  "core:creatureGeneratorCommon": {
+    "types": {
+      "factoryLevel4": {
+        "creatures": [
+          [
+            "lostfactory:glider"
+          ]
+        ]
+      }
+    }
+  }
+}
