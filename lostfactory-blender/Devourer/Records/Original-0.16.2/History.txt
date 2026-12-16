@@ -1,0 +1,1 @@
+Historical notes and two replaced icons from standalone 0.16.2. These notes describe the old archive and its paths. For current instructions use the files in the Devourer source directory two levels above. The playable package is lostfactory only.

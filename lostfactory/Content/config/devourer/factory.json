@@ -1,0 +1,38 @@
+{
+  "hota.factory:hotaCouatl": {
+    "abilities": {
+      "canFly": {
+        "icon": "devourer/Flying.png"
+      },
+      "dragonSkeleton": null,
+      "KING_1": {
+        "icon": "devourer/King1.png"
+      }
+    }
+  },
+  "hota.factory:crimsonCouatl": {
+    "abilities": {
+      "canFly": {
+        "icon": "devourer/Flying.png"
+      },
+      "dragonSkeleton": null,
+      "KING_1": {
+        "icon": "devourer/King1.png"
+      }
+    }
+  },
+  "hota.factory:automaton": {
+    "abilities": {
+      "mechanical": {
+        "icon": "devourer/Mechanical.png"
+      }
+    }
+  },
+  "hota.factory:sentinelAutomaton": {
+    "abilities": {
+      "mechanical": {
+        "icon": "devourer/Mechanical.png"
+      }
+    }
+  }
+}

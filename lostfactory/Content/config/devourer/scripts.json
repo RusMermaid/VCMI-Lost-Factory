@@ -1,0 +1,51 @@
+{
+  "core:meleeAttackAction": {
+    "patches": [
+      "devourer/strike"
+    ]
+  },
+  "devouring": {
+    "implements": "battleEvent",
+    "script": "devourer/pressure",
+    "patches": [],
+    "priority": 5,
+    "stringRegistrations": [],
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Devour} (${val}%)\nSwallows any one-hex\nenemy stack and spits it\nout after two turns."
+  },
+  "openValve": {
+    "implements": "spellEffect",
+    "script": "devourer/return",
+    "patches": [],
+    "schema": {
+      "properties": {
+        "type": {},
+        "ignoreImmunity": {
+          "type": "boolean"
+        },
+        "optional": {},
+        "indirect": {}
+      },
+      "additionalProperties": false
+    }
+  },
+  "takeBite": {
+    "implements": "spellEffect",
+    "script": "devourer/bite",
+    "patches": [],
+    "schema": {
+      "properties": {
+        "type": {},
+        "ignoreImmunity": {
+          "type": "boolean"
+        },
+        "optional": {},
+        "indirect": {}
+      },
+      "additionalProperties": false
+    }
+  }
+}

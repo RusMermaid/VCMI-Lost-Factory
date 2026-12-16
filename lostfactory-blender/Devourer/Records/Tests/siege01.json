@@ -1,0 +1,492 @@
+{
+  "tower": {
+    "log": "37883a11cd8c0715be69da27756087f74f95822a58b94fb5cc5e405620961aa3",
+    "skip": 0,
+    "checks": {
+      "copper": {
+        "order": {
+          "order": 44227,
+          "stack": 1,
+          "target": 61,
+          "moves": [
+            44254
+          ],
+          "changes": [],
+          "hits": []
+        },
+        "before": {
+          "count": 33,
+          "maxHP": 260,
+          "frontHP": 185,
+          "attack": [
+            22,
+            23
+          ],
+          "defense": [
+            22,
+            23
+          ],
+          "shots": null,
+          "speed": [
+            7,
+            7
+          ],
+          "source": "ice-copper-before.png",
+          "sha256": "885c47ab93284bd407a7a45f7c8d301b30409b711046392818f6dcb7835b1ef2"
+        },
+        "after": {
+          "count": 33,
+          "maxHP": 260,
+          "frontHP": 185,
+          "attack": [
+            22,
+            23
+          ],
+          "defense": [
+            22,
+            23
+          ],
+          "shots": null,
+          "speed": [
+            7,
+            7
+          ],
+          "source": "ice-copper-after.png",
+          "sha256": "5115c15b99b419d62571594e86b519ee437233ab84a63d096634f79032f71596"
+        },
+        "loss": 0
+      },
+      "base": {
+        "order": {
+          "order": 44918,
+          "stack": 2,
+          "target": 77,
+          "moves": [
+            44984
+          ],
+          "changes": [],
+          "hits": []
+        },
+        "before": {
+          "count": 33,
+          "maxHP": 205,
+          "frontHP": 205,
+          "attack": [
+            19,
+            20
+          ],
+          "defense": [
+            19,
+            20
+          ],
+          "shots": null,
+          "speed": [
+            5,
+            5
+          ],
+          "source": "ice-base-before.png",
+          "sha256": "70d468163588ad9768db7fc66eb95d9193316c28daa3a7823dc7ee27138fd632"
+        },
+        "after": {
+          "count": 33,
+          "maxHP": 205,
+          "frontHP": 205,
+          "attack": [
+            19,
+            20
+          ],
+          "defense": [
+            19,
+            20
+          ],
+          "shots": null,
+          "speed": [
+            5,
+            5
+          ],
+          "source": "ice-base-after.png",
+          "sha256": "bd6c903f45682d6ad6677f988ad87048d8f3ae0845adace10a81982eb529e929"
+        },
+        "loss": 0
+      },
+      "control": {
+        "order": {
+          "order": 44651,
+          "stack": 3,
+          "target": 146,
+          "moves": [
+            44693
+          ],
+          "changes": [
+            44714
+          ],
+          "hits": [
+            {
+              "message": 44737,
+              "kind": "Land Mine",
+              "damage": 150,
+              "unit": "Behemoths"
+            }
+          ]
+        },
+        "before": {
+          "count": 33,
+          "maxHP": 160,
+          "frontHP": 160,
+          "attack": [
+            17,
+            18
+          ],
+          "defense": [
+            17,
+            18
+          ],
+          "shots": null,
+          "speed": [
+            6,
+            6
+          ],
+          "source": "ice-control-before.png",
+          "sha256": "9779c9462b48d0d70e990d4fe8249434f1a958d75a578bba71192d889556c561"
+        },
+        "after": {
+          "count": 33,
+          "maxHP": 160,
+          "frontHP": 10,
+          "attack": [
+            17,
+            18
+          ],
+          "defense": [
+            17,
+            18
+          ],
+          "shots": null,
+          "speed": [
+            6,
+            6
+          ],
+          "source": "ice-control-after.png",
+          "sha256": "49a84740bbe1565d4c00ed626dfa1f01bf4836d4a7d2321daea87bae57f8b26d"
+        },
+        "loss": 150
+      },
+      "follow1": {
+        "order": {
+          "order": 46759,
+          "stack": 3,
+          "target": 77,
+          "moves": [
+            46804
+          ],
+          "changes": [
+            46827
+          ],
+          "hits": [
+            {
+              "message": 46850,
+              "kind": "Land Mine",
+              "damage": 150,
+              "unit": "Behemoths"
+            }
+          ]
+        },
+        "before": {
+          "count": 30,
+          "maxHP": 160,
+          "frontHP": 145,
+          "attack": [
+            17,
+            18
+          ],
+          "defense": [
+            17,
+            18
+          ],
+          "shots": null,
+          "speed": [
+            6,
+            6
+          ],
+          "source": "ice-follow1-before.png",
+          "sha256": "58debc43d4bf69d6b6aed8a8cd57ae99a49e57d9ab0367f59968b74c65776575"
+        },
+        "after": {
+          "count": 29,
+          "maxHP": 160,
+          "frontHP": 155,
+          "attack": [
+            17,
+            18
+          ],
+          "defense": [
+            17,
+            18
+          ],
+          "shots": null,
+          "speed": [
+            6,
+            6
+          ],
+          "source": "ice-follow1-after.png",
+          "sha256": "4defa2dd0d0656ee09dd9669dafd97688126d2879275805d9e90084e9d810eec"
+        },
+        "loss": 150
+      },
+      "follow2": {
+        "order": {
+          "order": 47737,
+          "stack": 3,
+          "target": 61,
+          "moves": [
+            47779
+          ],
+          "changes": [
+            47799
+          ],
+          "hits": [
+            {
+              "message": 47822,
+              "kind": "Land Mine",
+              "damage": 150,
+              "unit": "Behemoths"
+            }
+          ]
+        },
+        "before": {
+          "count": 29,
+          "maxHP": 160,
+          "frontHP": 155,
+          "attack": [
+            17,
+            18
+          ],
+          "defense": [
+            17,
+            18
+          ],
+          "shots": null,
+          "speed": [
+            6,
+            6
+          ],
+          "source": "ice-follow2-before.png",
+          "sha256": "f29f69b03d6b46baeaa36e25fd05737b04686a4839617240893db4f8e81a5896"
+        },
+        "after": {
+          "count": 29,
+          "maxHP": 160,
+          "frontHP": 5,
+          "attack": [
+            17,
+            18
+          ],
+          "defense": [
+            17,
+            18
+          ],
+          "shots": null,
+          "speed": [
+            6,
+            6
+          ],
+          "source": "ice-follow2-after.png",
+          "sha256": "dd83e1d68cc4ba4c4b2ecfd0971799806932a4cc2ec4ea6ce09726c29aa15542"
+        },
+        "loss": 150
+      }
+    }
+  },
+  "factory": {
+    "log": "72ebd68138b848820806837d2373aa333f001813967ea9500ea2f8646cd24ed5",
+    "skip": 49551,
+    "checks": {
+      "copper": {
+        "order": {
+          "order": 53878,
+          "stack": 1,
+          "target": 61,
+          "moves": [
+            53920
+          ],
+          "changes": [
+            53946
+          ],
+          "hits": [
+            {
+              "message": 53968,
+              "kind": "Barbs",
+              "damage": 70,
+              "unit": "Copperjaws"
+            }
+          ]
+        },
+        "before": {
+          "count": 33,
+          "maxHP": 260,
+          "frontHP": 184,
+          "attack": [
+            22,
+            24
+          ],
+          "defense": [
+            22,
+            24
+          ],
+          "shots": null,
+          "speed": [
+            7,
+            8
+          ],
+          "source": "rust-copper-before.png",
+          "sha256": "71159fb1168e299e629a5e6b7bb27081477055c90f5f343fd0987865c2d8dfd9"
+        },
+        "after": {
+          "count": 33,
+          "maxHP": 260,
+          "frontHP": 114,
+          "attack": [
+            22,
+            24
+          ],
+          "defense": [
+            22,
+            21
+          ],
+          "shots": null,
+          "speed": [
+            7,
+            8
+          ],
+          "source": "rust-copper-after.png",
+          "sha256": "15cedf0d1c56508f1a8c1ad8d6b2c73c7e74a4526d0ef676903fac1817281ea8"
+        },
+        "loss": 70
+      },
+      "base": {
+        "order": {
+          "order": 54153,
+          "stack": 2,
+          "target": 77,
+          "moves": [
+            54195
+          ],
+          "changes": [
+            54220
+          ],
+          "hits": [
+            {
+              "message": 54252,
+              "kind": "Barbs",
+              "damage": 70,
+              "unit": "Devourers"
+            }
+          ]
+        },
+        "before": {
+          "count": 33,
+          "maxHP": 205,
+          "frontHP": 205,
+          "attack": [
+            19,
+            21
+          ],
+          "defense": [
+            19,
+            21
+          ],
+          "shots": null,
+          "speed": [
+            5,
+            6
+          ],
+          "source": "rust-base-before.png",
+          "sha256": "4c9e4a3b89ed65a19d5ccaac182d8f55b42a6b0289d4c3240afc0a405df59225"
+        },
+        "after": {
+          "count": 33,
+          "maxHP": 205,
+          "frontHP": 135,
+          "attack": [
+            19,
+            21
+          ],
+          "defense": [
+            19,
+            18
+          ],
+          "shots": null,
+          "speed": [
+            5,
+            6
+          ],
+          "source": "rust-base-after.png",
+          "sha256": "071c77a256a66063a0a88b29e83cde004bd787c05100a41780271e24c02f5874"
+        },
+        "loss": 70
+      },
+      "control": {
+        "order": {
+          "order": 54435,
+          "stack": 3,
+          "target": 146,
+          "moves": [
+            54477
+          ],
+          "changes": [
+            54498
+          ],
+          "hits": [
+            {
+              "message": 54519,
+              "kind": "Barbs",
+              "damage": 70,
+              "unit": "Behemoths"
+            }
+          ]
+        },
+        "before": {
+          "count": 33,
+          "maxHP": 160,
+          "frontHP": 160,
+          "attack": [
+            17,
+            18
+          ],
+          "defense": [
+            17,
+            18
+          ],
+          "shots": null,
+          "speed": [
+            6,
+            6
+          ],
+          "source": "rust-control-before.png",
+          "sha256": "5c3dbfe768ca7a0b105bf3efd860d3774b83bb20063583d5171d32fccb48028b"
+        },
+        "after": {
+          "count": 33,
+          "maxHP": 160,
+          "frontHP": 90,
+          "attack": [
+            17,
+            18
+          ],
+          "defense": [
+            17,
+            15
+          ],
+          "shots": null,
+          "speed": [
+            6,
+            6
+          ],
+          "source": "rust-control-after.png",
+          "sha256": "47d3dd58636e9139ea62b6a0a069a88e1e228a34b2bcffcec821335366275e5a"
+        },
+        "loss": 70
+      }
+    }
+  }
+}

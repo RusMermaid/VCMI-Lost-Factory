@@ -1,0 +1,52 @@
+{
+  "mod_tree_sha256": "86ec1b86910c43aad5358e41367d0f9493ecf0098bca9bd8efe8d781c4f25dae",
+  "checks": [
+    {
+      "name": "full-continuity",
+      "count": 24,
+      "log_sha256": "1cac5033b7b94107f8441dac7710b0b3405fa38036d9ed36fb5519a3160cf870",
+      "summary": [
+        "STATS hota.factory:hotaDreadnought Devourer id=180 18 19 200 30-40 gold=2100 crystal=1 mercury=0 gems=0 sulfur=0 spd=7 growth=1 double=1 AI=3810 fight=2900",
+        "STATS hota.factory:hotaJuggernaut Copperjaw id=182 21 22 275 35-45 gold=3500 crystal=2 mercury=0 gems=0 sulfur=0 spd=8 growth=1 double=1 AI=6320 fight=3950",
+        "STATS hota.factory:hotaCouatl Couatl id=179 17 17 160 25-45 gold=2000 crystal=0 mercury=0 gems=0 sulfur=0 spd=11 growth=1 double=1 AI=3574 fight=2521",
+        "STATS hota.factory:crimsonCouatl Crimson Couatl id=176 21 21 200 25-45 gold=3500 crystal=1 mercury=0 gems=0 sulfur=0 spd=15 growth=1 double=1 AI=5341 fight=3815",
+        "STATS core:boneDragon Bone Dragon id=68 17 15 150 25-50 gold=1800 crystal=0 mercury=0 gems=0 sulfur=0 spd=9 growth=1 double=1 AI=3388 fight=2420",
+        "STATS core:ghostDragon Ghost Dragon id=69 19 17 200 25-50 gold=3000 crystal=0 mercury=1 gems=0 sulfur=0 spd=14 growth=1 double=1 AI=4919 fight=3346",
+        "PASS Devourer L one holder, 1 Monk, one front HP, same slot and shots",
+        "PASS Devourer L one holder, 1000000 Monks, one front HP, same slot and shots",
+        "PASS Devourer L core:lich damaged the target and a neighbour, hidden neighbour stayed unharmed",
+        "PASS Devourer L core:magog damaged the target and a neighbour, hidden neighbour stayed unharmed",
+        "REBORN Devourer L rank=1 hp=180 attack=6 defense=4 shots=11",
+        "PASS Devourer L Resurrection after release retained 50% penalty",
+        "REBORN Devourer L rank=2 hp=180 attack=3 defense=2 shots=11",
+        "PASS Devourer L Resurrection after release retained 75% penalty",
+        "PASS Devourer R one holder, 1 Monk, one front HP, same slot and shots",
+        "PASS Devourer R one holder, 1000000 Monks, one front HP, same slot and shots",
+        "PASS Devourer R core:lich damaged the target and a neighbour, hidden neighbour stayed unharmed",
+        "PASS Devourer R core:magog damaged the target and a neighbour, hidden neighbour stayed unharmed",
+        "REBORN Devourer R rank=1 hp=180 attack=6 defense=4 shots=11",
+        "PASS Devourer R Resurrection after release retained 50% penalty",
+        "REBORN Devourer R rank=2 hp=180 attack=3 defense=2 shots=11",
+        "PASS Devourer R Resurrection after release retained 75% penalty",
+        "PASS Copperjaw L one holder, 1 Monk, one front HP, same slot and shots",
+        "PASS Copperjaw L one holder, 1000000 Monks, one front HP, same slot and shots",
+        "PASS Copperjaw L core:lich damaged the target and a neighbour, hidden neighbour stayed unharmed",
+        "PASS Copperjaw L core:magog damaged the target and a neighbour, hidden neighbour stayed unharmed",
+        "REBORN Copperjaw L rank=1 hp=180 attack=6 defense=4 shots=11",
+        "PASS Copperjaw L Resurrection after release retained 50% penalty",
+        "REBORN Copperjaw L rank=2 hp=180 attack=3 defense=2 shots=11",
+        "PASS Copperjaw L Resurrection after release retained 75% penalty",
+        "PASS Copperjaw R one holder, 1 Monk, one front HP, same slot and shots",
+        "PASS Copperjaw R one holder, 1000000 Monks, one front HP, same slot and shots",
+        "PASS Copperjaw R core:lich damaged the target and a neighbour, hidden neighbour stayed unharmed",
+        "PASS Copperjaw R core:magog damaged the target and a neighbour, hidden neighbour stayed unharmed",
+        "REBORN Copperjaw R rank=1 hp=180 attack=6 defense=4 shots=11",
+        "PASS Copperjaw R Resurrection after release retained 50% penalty",
+        "REBORN Copperjaw R rank=2 hp=180 attack=3 defense=2 shots=11",
+        "PASS Copperjaw R Resurrection after release retained 75% penalty",
+        "PASS COUNT 24"
+      ]
+    }
+  ],
+  "assertion_groups": 24
+}

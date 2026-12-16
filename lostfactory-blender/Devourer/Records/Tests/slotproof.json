@@ -1,0 +1,290 @@
+{
+ "canvas": [
+  800,
+  600
+ ],
+ "clip": [
+  170,
+  155,
+  100,
+  130
+ ],
+ "screens": {
+  "off-7a": "6548d60d660b62bdd829ac2b77cb402511c6d5ad2e6e1aa427a40734eba421d0",
+  "on-7a": "462012e770a8cae3ec8fa32da1766a650fd701575e63d20b58bac84ca97e66d0",
+  "off-7aup": "075a1cc34096c4b6975280d9e6a197126e9789b4c012e7824f1188b8adf15fd5",
+  "on-7aup": "d8e687a20ab1811a8733f9e19307a8dcecf867d8c1768527f9d6ee43a12f570c",
+  "on-recruit": "b1607f03c8cbfc1735c7dbd888b54ed928aecb425dbc08ba6dec78bcf17a557b",
+  "on-up-recruit": "96aba497ada895395cf39390e205655f9a7176dd4ef2c29fb9ef679822a0f2a4",
+  "stock-hall": "17dc694f59ea20440205026015bb9494d4848bb9e925d78792cbe4bd1aa5b4fd",
+  "day-hall": "190b2b58634a0922aad1b99a480de516dd6d009a83d4d1b07ae2a555f059b9a2",
+  "stock-d2-hall": "7c072b9598ef750e4704ed7663dff8f2e73aa8245b5bd2cbe773415624cfe937",
+  "day-d2-hall": "34a538245146ecf85270238ac533a3dd88a2b36640a7b87e9b164c2617531efe",
+  "stock-d2-price": "da5c0ca2801f777330fe54f238072d21feb86e5c709220c04750a07f78ae43a3",
+  "day-d2-price": "c45637790f8391b51008430b6842571511c1ac6b9d78227d3f95c16e9a71c975",
+  "stock-d3-hall": "43f862fa0aeb6a18cabfa8d9299f235e991bc8d86702f10d314dc5b94cfb59ba",
+  "day-d3-hall": "b071eb0d5c4faa8c3b6909802c1eb29c96fc31b18c5572e0755561edd42d2b3c",
+  "stock-d3-price": "da9e9be77ffb99716b9e1c9dde59fd94e136ced430f6642abdb3d25443865c94",
+  "day-d3-price": "cb6e566eb6306f1e2c820e511a2ed42cf9d6fb03ad3c54a9ac7ad62136b6dfaa"
+ },
+ "portraits": [
+  {
+   "screen": "off-7a",
+   "creature": "COUATL",
+   "x": 350,
+   "y": 81,
+   "defHash": "f7d9821a41ede914d99087b05ab73af3f9389ea4dcaf077d1ce8ee73a66b6346",
+   "matches": [
+    {
+     "group": 4,
+     "frame": 2,
+     "visible": 6674,
+     "body": 6719
+    }
+   ]
+  },
+  {
+   "screen": "on-7a",
+   "creature": "COUATL",
+   "x": 350,
+   "y": 81,
+   "defHash": "f7d9821a41ede914d99087b05ab73af3f9389ea4dcaf077d1ce8ee73a66b6346",
+   "matches": [
+    {
+     "group": 20,
+     "frame": 1,
+     "visible": 6633,
+     "body": 10110
+    }
+   ]
+  },
+  {
+   "screen": "off-7aup",
+   "creature": "COUATR",
+   "x": 290,
+   "y": 81,
+   "defHash": "ca267ba9df0bc437bc1e260a0e9b7816dd2669dc177a830cb54e4961e2204aa5",
+   "matches": [
+    {
+     "group": 3,
+     "frame": 2,
+     "visible": 5606,
+     "body": 6783
+    }
+   ]
+  },
+  {
+   "screen": "on-7aup",
+   "creature": "COUATR",
+   "x": 290,
+   "y": 81,
+   "defHash": "ca267ba9df0bc437bc1e260a0e9b7816dd2669dc177a830cb54e4961e2204aa5",
+   "matches": [
+    {
+     "group": 12,
+     "frame": 2,
+     "visible": 6257,
+     "body": 6808
+    }
+   ]
+  },
+  {
+   "screen": "off-7aup",
+   "creature": "COUATL",
+   "x": 410,
+   "y": 81,
+   "defHash": "f7d9821a41ede914d99087b05ab73af3f9389ea4dcaf077d1ce8ee73a66b6346",
+   "matches": [
+    {
+     "group": 20,
+     "frame": 2,
+     "visible": 6157,
+     "body": 7030
+    }
+   ]
+  },
+  {
+   "screen": "on-7aup",
+   "creature": "COUATL",
+   "x": 410,
+   "y": 81,
+   "defHash": "f7d9821a41ede914d99087b05ab73af3f9389ea4dcaf077d1ce8ee73a66b6346",
+   "matches": [
+    {
+     "group": 20,
+     "frame": 2,
+     "visible": 6157,
+     "body": 7030
+    }
+   ]
+  },
+  {
+   "screen": "on-recruit",
+   "creature": "DEVOUR",
+   "x": 350,
+   "y": 81,
+   "defHash": "b5746749d40ea747d0bdaa94f13284126b5e6a455275126c7ea5d259b8899428",
+   "matches": [
+    {
+     "group": 2,
+     "frame": 12,
+     "visible": 4080,
+     "body": 4080
+    }
+   ]
+  },
+  {
+   "screen": "on-up-recruit",
+   "creature": "COPJAW",
+   "x": 290,
+   "y": 81,
+   "defHash": "ac4e5aa109e7d97207ddb16841369125956577f41e369a8f23ab852a74866b16",
+   "matches": [
+    {
+     "group": 2,
+     "frame": 12,
+     "visible": 4372,
+     "body": 4372
+    }
+   ]
+  },
+  {
+   "screen": "on-up-recruit",
+   "creature": "DEVOUR",
+   "x": 410,
+   "y": 81,
+   "defHash": "b5746749d40ea747d0bdaa94f13284126b5e6a455275126c7ea5d259b8899428",
+   "matches": [
+    {
+     "group": 2,
+     "frame": 12,
+     "visible": 4080,
+     "body": 4080
+    }
+   ]
+  }
+ ],
+ "other7A": [
+  {
+   "screen": "7a",
+   "xywh": [
+    158,
+    18,
+    483,
+    388
+   ],
+   "compared": 174404,
+   "different": 0
+  },
+  {
+   "screen": "7aup",
+   "xywh": [
+    158,
+    18,
+    483,
+    388
+   ],
+   "compared": 161404,
+   "different": 0
+  }
+ ],
+ "hall": [
+  {
+   "screen": "hall",
+   "art": "Gantry",
+   "artHash": "108b9e44a99ce89ce2a71bdd0079588afa14faa0a05e8fb3cd669a73357059ef",
+   "locations": [
+    [
+     616,
+     453,
+     150,
+     70
+    ]
+   ],
+   "stockMarker": 126,
+   "exact": 10374,
+   "other": 429500,
+   "different": 0
+  },
+  {
+   "screen": "d2-hall",
+   "art": "Gantry",
+   "artHash": "108b9e44a99ce89ce2a71bdd0079588afa14faa0a05e8fb3cd669a73357059ef",
+   "locations": [
+    [
+     616,
+     453,
+     150,
+     70
+    ]
+   ],
+   "stockMarker": 0,
+   "exact": 10500,
+   "other": 429500,
+   "different": 0
+  },
+  {
+   "screen": "d2-price",
+   "art": "Gantry",
+   "artHash": "108b9e44a99ce89ce2a71bdd0079588afa14faa0a05e8fb3cd669a73357059ef",
+   "locations": [
+    [
+     616,
+     453,
+     150,
+     70
+    ],
+    [
+     328,
+     90,
+     150,
+     70
+    ]
+   ],
+   "stockMarker": 0,
+   "exact": 21000,
+   "other": 410289,
+   "different": 0
+  },
+  {
+   "screen": "d3-hall",
+   "art": "Gantry-Up",
+   "artHash": "4ec7e82161fdbe0ea34c0362d0a034595337d0f77a883db468341b992f97d97e",
+   "locations": [
+    [
+     616,
+     453,
+     150,
+     70
+    ]
+   ],
+   "stockMarker": 0,
+   "exact": 10500,
+   "other": 429500,
+   "different": 0
+  },
+  {
+   "screen": "d3-price",
+   "art": "Gantry-Up",
+   "artHash": "4ec7e82161fdbe0ea34c0362d0a034595337d0f77a883db468341b992f97d97e",
+   "locations": [
+    [
+     616,
+     453,
+     150,
+     70
+    ],
+    [
+     328,
+     90,
+     150,
+     70
+    ]
+   ],
+   "stockMarker": 0,
+   "exact": 21000,
+   "other": 410289,
+   "different": 0
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+PASS all 736 DEF frames (indices and palette)
+PASS all 17 PNGs (alpha, visible RGB)

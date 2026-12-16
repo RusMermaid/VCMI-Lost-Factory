@@ -1,0 +1,352 @@
+{
+ "editor": {
+  "mapSHA256": "0bc32283256f9eee09d3a1fb308504b58a15bc93b60a75f7a6b2d633312c1288",
+  "extent": [
+   96,
+   96
+  ],
+  "mapChanges": {
+   "map": [
+    {
+     "changed": 5188,
+     "extent": [
+      7,
+      0,
+      96,
+      96
+     ]
+    },
+    {
+     "changed": 5188,
+     "extent": [
+      7,
+      0,
+      96,
+      96
+     ]
+    }
+   ],
+   "red": [
+    {
+     "changed": 5096,
+     "extent": [
+      7,
+      0,
+      95,
+      95
+     ]
+    },
+    {
+     "changed": 5188,
+     "extent": [
+      7,
+      0,
+      96,
+      96
+     ]
+    }
+   ],
+   "blue": [
+    {
+     "changed": 5188,
+     "extent": [
+      7,
+      0,
+      96,
+      96
+     ]
+    },
+    {
+     "changed": 5096,
+     "extent": [
+      7,
+      0,
+      95,
+      95
+     ]
+    }
+   ],
+   "mask": [
+    {
+     "changed": 5188,
+     "extent": [
+      7,
+      0,
+      96,
+      96
+     ]
+    },
+    {
+     "changed": 5094,
+     "extent": [
+      7,
+      0,
+      95,
+      95
+     ]
+    }
+   ],
+   "plain": [
+    {
+     "changed": 5188,
+     "extent": [
+      7,
+      0,
+      96,
+      96
+     ]
+    },
+    {
+     "changed": 5096,
+     "extent": [
+      7,
+      0,
+      95,
+      95
+     ]
+    }
+   ],
+   "gantry": [
+    {
+     "changed": 5188,
+     "extent": [
+      7,
+      0,
+      96,
+      96
+     ]
+    },
+    {
+     "changed": 5096,
+     "extent": [
+      7,
+      0,
+      95,
+      95
+     ]
+    }
+   ],
+   "serpent": [
+    {
+     "changed": 5188,
+     "extent": [
+      7,
+      0,
+      96,
+      96
+     ]
+    },
+    {
+     "changed": 5096,
+     "extent": [
+      7,
+      0,
+      95,
+      95
+     ]
+    }
+   ]
+  },
+  "observedPassability": [
+   [
+    "VBV",
+    "VVV",
+    "VBA"
+   ],
+   [
+    "VVV",
+    "VVV",
+    "VBA"
+   ]
+  ],
+  "extraBlockedCell": "Cactus at 10, 6",
+  "inspectorEqualExceptHandle": true,
+  "serpentariumPreviewEqual": true,
+  "captures": {
+   "stock": {
+    "map": "8ab349179011d3bb50012a708e5dcec2f0aa1a166cdbcebe09b2b8bda119e76b",
+    "red": "dbe39e909b574d3fcc581df8e92111c0a6606a3a8f4ad0dcd435dded00f70fe1",
+    "blue": "4c560dec0d9fe8765b51d629c110a2dbd9955399723fcaf76d7ec1006c424ec2",
+    "mask": "2630b46dedef35c1027f6e203a745570982c65db45ccc04b74484250fc2e959f",
+    "plain": "f37f11aa3d87c1ed75d2b2ea6fa0e35243b098496a51784c64eee5933d71d377",
+    "gantry": "61a6689bffbe78e11579716b45eaa57080f3645c0d35dce935e3cfd371e2003a",
+    "serpent": "ffe93facdb98e74a77e6b7f2afbbec3282817b48a49a3a54851707ec8e0db84a"
+   },
+   "overlay": {
+    "map": "c04a0aa97fcdd2b7e671f7957cbdbfbfb870d75167c6cbf43b72fc27922ff9da",
+    "red": "2336f073cd9955a24cc2a5a4991f14e8f05c1ef724e25f8fa531b8cb85d5c987",
+    "blue": "52742bade535d015d06fa1c3aab2edfdc980c3bc3b025937d365697125684056",
+    "mask": "65f13ca1d21a4695c604a961f6d7a078f407b9feb711c38b6f178c1a8309f8d0",
+    "plain": "e720ae74d0776f16f45950393927f4879c3873e2cce08ba220baeb7497ae2fb3",
+    "gantry": "2978e2a013f18c27df9018b4b428f47b0669d9a4bbf94596c13d81655e2a8af6",
+    "serpent": "3631952edee05b6af140fde130c43e35cff77a57f69e119dd144253005d7dc1d"
+   }
+  }
+ },
+ "rmg": {
+  "maps": [
+   {
+    "seed": 41,
+    "checksums": {
+     "surface_terrain.json": "56e2bbb2535233c00646b4c04aa9599bde7c46cd7652801788b38017a63ed8c1",
+     "objects.json": "6a55bc515114e3e590d0c10c384a72721ca33182f0ca5a6acffe864d850bfde8",
+     "headerExceptTime": "b705be49ded9ea1b63c39b68e1c4eef8741e573a8e81a5939d5e9fb4f3c66efe"
+    },
+    "gantry": 4,
+    "serpentarium": 8
+   },
+   {
+    "seed": 42,
+    "checksums": {
+     "surface_terrain.json": "7d8b6294679b9b002b07359a32b0d531cc71297fb1a1970bafc714edac2b2cca",
+     "objects.json": "b386623420f04f491f4df79f0a71500b69f26008782d2012911cdbf378db5fe0",
+     "headerExceptTime": "9cca6b18788da5068397e4c16c5778b5ca0cfebe59951fccec2dd9cf4420c760"
+    },
+    "gantry": 7,
+    "serpentarium": 5
+   },
+   {
+    "seed": 43,
+    "checksums": {
+     "surface_terrain.json": "354e359e7744de30749d90829866ab6b9851c87b7a6b7d12d4adc6de1d104b82",
+     "objects.json": "feccfe85c9b0fa6c529895d7ace50e0f443d3584175baa56fbe93b0c9b566a49",
+     "headerExceptTime": "e9aeee2ffd76112bf90f86f2e88e252a6e9f56c06eafb6f44f9c2a4aac86f5cb"
+    },
+    "gantry": 6,
+    "serpentarium": 6
+   },
+   {
+    "seed": 44,
+    "checksums": {
+     "surface_terrain.json": "2cfbfa28b515216bdaca3cc1fbfa920d0ab95468111482936b6991a6f58ace15",
+     "objects.json": "756e95611ee07ea4f7517928160b409d36709681f7684b00d614f1b6b037a716",
+     "headerExceptTime": "3a2025640312498cdfa4cbcb5eaff3051d85bfc71c0a0f067e09418cff253873"
+    },
+    "gantry": 4,
+    "serpentarium": 8
+   },
+   {
+    "seed": 45,
+    "checksums": {
+     "surface_terrain.json": "2b6be715838d76fcf511d0a83d53f56770f74d4449f54c2acb793f33c40ffdb7",
+     "objects.json": "b8ce1d452c090b72115da15e124bf98f26107d89ad731ad5d428ad81b5c968af",
+     "headerExceptTime": "1ef2cbef026be6ab2437f87d2fee7ea3feb88212da5ddaee68b8612952801f13"
+    },
+    "gantry": 6,
+    "serpentarium": 6
+   },
+   {
+    "seed": 46,
+    "checksums": {
+     "surface_terrain.json": "6f2293bebc5433864d60fb5231a35be935484fe763487e9f53809431113cd024",
+     "objects.json": "7114b1187f40dfdc378b08351e25378b84d45fd43a6b6f0d487700b28e2925ff",
+     "headerExceptTime": "efd9b0755c6d05f3dd844be9945cd5faa8c522e71c2ecef5ec542c9a822fa7cd"
+    },
+    "gantry": 5,
+    "serpentarium": 7
+   },
+   {
+    "seed": 47,
+    "checksums": {
+     "surface_terrain.json": "4e8662e1ffe01d6c665a9de1cdaacedf255921264deb0f5d2795759fd946d3f4",
+     "objects.json": "e53633c84274d8a83b63522a9bfb7a418a7ef94855ab6b167291644c5d0a1203",
+     "headerExceptTime": "1f5671ed784f4d4b7809396c57b7bd08587513d17d9242bc01123deeff9bdd0c"
+    },
+    "gantry": 7,
+    "serpentarium": 5
+   },
+   {
+    "seed": 48,
+    "checksums": {
+     "surface_terrain.json": "cce1d49b95d8f18e8e333b51f8141b3a0381394db7de1827eb065c37ff7a63f8",
+     "objects.json": "e60e90d98678d2f920b0fa9eaee7ad42b2749981f088b2b69c32582d4c73fd6f",
+     "headerExceptTime": "bd80643b4f832651cb4710d7cb5577085213e1ef7d186c6c87c5bdef32ed1a5a"
+    },
+    "gantry": 4,
+    "serpentarium": 8
+   },
+   {
+    "seed": 49,
+    "checksums": {
+     "surface_terrain.json": "510968cf35e1ccf9f9db031c07c8ec7c10e9470a04880ace033ae793e84965de",
+     "objects.json": "91dabd028918d63bd22ec142d1cba679c257fa99a90ffa666453076065622ad7",
+     "headerExceptTime": "f98956674669813cf34cf55ae686f3934f39094dc455f04d2096d0b036c9e0f0"
+    },
+    "gantry": 4,
+    "serpentarium": 8
+   },
+   {
+    "seed": 50,
+    "checksums": {
+     "surface_terrain.json": "d590b2ab7aa09f64ff45b2f0c4790b85754799e6e2636ae437cecf5b2276eaae",
+     "objects.json": "8a62974ab8c68f7b13994d33ca5f03a53c9b1e7d5a9626a881191b3de5f5a8e3",
+     "headerExceptTime": "5194650918a5aa90bc192a3623a5e13bb034249ca09a5b35ee2407e1fa580988"
+    },
+    "gantry": 6,
+    "serpentarium": 6
+   },
+   {
+    "seed": 51,
+    "checksums": {
+     "surface_terrain.json": "c9ae87fec09d10a3dcc98f152291b2ef6adfc75a5af6da9b48f1fc105f922f43",
+     "objects.json": "5cc4c406f34b72daa4dae37367e8d5bb2e26aa1b29537f07a606b5735ba3e71c",
+     "headerExceptTime": "62045cae97ecdadc568ec00058c7c1e5444825297e47e7ba454bb0a568f9bfac"
+    },
+    "gantry": 5,
+    "serpentarium": 7
+   },
+   {
+    "seed": 52,
+    "checksums": {
+     "surface_terrain.json": "cf1fa743923ba1537099bc7cbe9994ce0f3fb213c0e8f22d962b494a8bd2dc98",
+     "objects.json": "ab516c6e39b1ccf72d73bfe4dd1ecfc3c4938ededabf7eb5230e2d7e66b44c05",
+     "headerExceptTime": "663556a8a26ba5b878b1dd1e98a6d45b9921bdb9a8327d66066179fbe2829d4b"
+    },
+    "gantry": 5,
+    "serpentarium": 7
+   },
+   {
+    "seed": 53,
+    "checksums": {
+     "surface_terrain.json": "2598693bc82d5ba33034d98aaff39ec498d356f770c62ac70d59883eb98c1079",
+     "objects.json": "d28a47ab0405d0953e00e4443a0534f983e24949b0227756c634c56e70aff416",
+     "headerExceptTime": "dfe08be9cbbf31855ad54f1cdd487e2e62e3ddcb0d68ca3bde4aeaf2877ee4ac"
+    },
+    "gantry": 6,
+    "serpentarium": 6
+   },
+   {
+    "seed": 54,
+    "checksums": {
+     "surface_terrain.json": "ef8764f651e5963d1fdebff7e76e8035abc9d2ac3f5ec7fa30a50518f50253c7",
+     "objects.json": "18a5ad230dd8e9aca162776905c6c5a256dca8168817e53c0ea06c802949cb69",
+     "headerExceptTime": "791bd8d7e0cb551f0cd05e777def65c546debd871259e7aa4af267e5381aa742"
+    },
+    "gantry": 8,
+    "serpentarium": 4
+   },
+   {
+    "seed": 55,
+    "checksums": {
+     "surface_terrain.json": "cffbbae4d77cd717f8e797b7dbb841eff3e2cdaca79a2fe652e9be8903934f85",
+     "objects.json": "fe60664892effca3a8238a6e6556625d7f4dcfa943836e400cb5b4edbef7da43",
+     "headerExceptTime": "1ef2cbef026be6ab2437f87d2fee7ea3feb88212da5ddaee68b8612952801f13"
+    },
+    "gantry": 5,
+    "serpentarium": 7
+   },
+   {
+    "seed": 56,
+    "checksums": {
+     "surface_terrain.json": "bd8d2e99c4e26b5d8314d95335666c6077abd26230d51f1a9759cf6137ba75a2",
+     "objects.json": "f5b7ab1502ddc61f920076997b6af826ee0118967646c6e28d077b4b83d9fe78",
+     "headerExceptTime": "cf35481c097ce5154e6939f7e136b8fe2ede99f76375284b04a828c9f849fa89"
+    },
+    "gantry": 5,
+    "serpentarium": 7
+   }
+  ],
+  "gantry": 87,
+  "serpentarium": 105
+ }
+}

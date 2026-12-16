@@ -1,0 +1,23 @@
+{
+  "version": "1.1.0",
+  "Linux": "4255aa318020bb0776a98705ab006f70588fd723",
+  "launcher_zip_sha256": "6fc9f8730031cd970433ab2e782b2ad3c31f1f39e6d0389aa9dcf37cc129486b",
+  "installed_file_count": 152,
+  "content_sha256": "add54d0fe2549b013f4a45e9322e722235d144455672a4c9f198c7f7a1caafa6",
+  "artRebuildDifferences": {
+    "indexed": 0,
+    "plates": 0
+  },
+  "filesMatchedToFinalByRun": {
+    "Final import and two concurrent captives": "All playable content",
+    "Paired clients A": "All playable content",
+    "Paired clients B": "All playable content",
+    "Surrender and retreat": "All playable content",
+    "Devourer recording": "All playable content",
+    "Copperjaw recording": "All playable content",
+    "Two towns": "All Glider gameplay, both 7B battle DEFs, Gantry art and town patch, and puzzle overlays",
+    "Recruitment": "All Glider gameplay, both 7B battle DEFs, Gantry art and town patch, and puzzle overlays",
+    "Adventure Gantry": "All Glider gameplay, both 7B battle DEFs, Gantry art and town patch, and puzzle overlays",
+    "Obelisks": "All Glider gameplay, both 7B battle DEFs, Gantry art and town patch, and puzzle overlays"
+  }
+}

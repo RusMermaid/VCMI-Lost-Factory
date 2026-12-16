@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; media-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none';">
+<title>Devourer &amp; Copperjaw · RusMermaid · Studio</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="sym-arm" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2">
+ <path d="M24 1l8 8 9 1-1 9 6 7-6 6-1 9-10-1-6 6-7-6-9 1 1-10-6-6 6-7-1-9 10 1z"/>
+ <circle cx="24" cy="24" r="15.5"/><path d="M18 19h12v10H18zM16 18h16m-15 12h14m-11-14q4-9 8 0"/><path d="m24 20 2 4-2 4-2-4z" fill="currentColor" stroke-width=".7"/>
+</g></symbol>
+<symbol id="sym-back" viewBox="0 0 24 24"><path d="M7 4v16M19 5 9 12l10 7z" fill="none" stroke="currentColor" stroke-width="1.65"/></symbol>
+<symbol id="sym-go" viewBox="0 0 24 24"><path d="M5 3.2V21L21 12z" fill="currentColor"/></symbol>
+<symbol id="sym-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4v16h5V4zm9 0v16h5V4z"/></symbol>
+<symbol id="sym-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6m-16-12h8m-4 4V6"/></g></symbol>
+<symbol id="sym-audio" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9zM16 8q3 4 0 8m2-11q6 7 0 14" stroke="currentColor" fill="none" stroke-width="1.7"/></symbol>
+<symbol id="sym-home" viewBox="0 0 24 24"><path d="M6.5 6.5A8 8 0 1 1 4 14M6.5 2v5H12" stroke="currentColor" stroke-width="1.7" fill="none"/></symbol>
+<symbol id="sym-open" viewBox="0 0 24 24"><path d="M2 9V3h6m8 0h6v6m0 6v6h-6m-8 0H2v-6" stroke="currentColor" stroke-width="1.7" fill="none"/></symbol>
+</svg>
+<header>
+<div class="headwidth">
+ <div class="mark"><svg><use href="#sym-arm"/></svg><div><strong>RusMermaid</strong><small data-t="series"></small></div></div>
+ <nav id="tabs"><button data-scene="spin" data-t="spin"></button><button data-scene="motion" data-t="motion"></button><button data-scene="pressure" data-t="pressure"></button><button data-scene="album" data-t="album"></button><button data-scene="works" data-t="works"></button></nav>
+ <div id="langs"><button id="en" lang="en">EN</button><button id="ru" lang="ru">RU</button></div>
+</div>
+</header>
+<main>
+<section class="bar">
+ <div class="title"><h1 id="name"></h1><span id="edition"></span></div>
+ <div class="seg" id="pick" role="group"><button data-mode="2"></button><button data-mode="0"></button><button data-mode="1"></button></div>
+</section>
+<div id="shelf" role="group" hidden aria-label="Camera"></div>
+<section id="stage" tabindex="0" aria-label="Studio">
+ <figure id="left"><div class="lens"><div class="panel"><img alt="" draggable="false" id="a"></div></div><figcaption><span class="fnum">01</span><strong></strong><em></em></figcaption></figure>
+ <figure id="right"><div class="lens"><div class="panel"><img alt="" draggable="false" id="b"></div></div><figcaption><span class="fnum">02</span><strong></strong><em></em></figcaption></figure>
+ <span id="fault" hidden role="alert"></span>
+</section>
+<section id="footerbar">
+ <div class="transport"><button id="previous"><svg><use href="#sym-back"/></svg></button><button id="play"><svg><use href="#sym-go"/></svg></button><button id="next"><svg><use href="#sym-back"/></svg></button></div>
+ <div id="rail"><input type="range" id="frame" value="0" min="0" max="119"><output id="spot" for="frame"></output></div>
+ <div id="info"></div>
+ <div class="tools">
+  <button id="audio" hidden><svg><use href="#sym-audio"/></svg><span></span></button>
+  <button id="plus"><svg><use href="#sym-plus"/></svg><span></span></button>
+  <button id="home"><svg><use href="#sym-home"/></svg></button>
+  <button id="expand"><svg><use href="#sym-open"/></svg></button>
+ </div>
+</section>
+<div id="how"><p id="instruction"></p><p id="stat"></p></div>
+<details hidden id="driveStudy">
+ <summary data-t="driveStudy"></summary>
+ <div id="chamberReadings"></div>
+ <p class="treadNote" data-t="driveNote"></p>
+</details>
+<details hidden id="rigStudy">
+ <summary data-t="rigStudy"></summary>
+ <div id="rigReadings"></div>
+ <div id="rigTread"></div>
+ <p class="treadNote" data-t="treadNote"></p>
+</details>
+<section class="study"><h2 id="topic"></h2><p id="remark"></p></section>
+<details id="notes"><summary data-t="controls"></summary><div id="notesText"></div></details>
+</main>
+<footer><span data-t="credit"></span><span id="tail"></span></footer>
+<audio id="motor" preload="none" loop></audio>
+<noscript>This private offline model viewer requires JavaScript.</noscript>
+<script id="dataset" type="application/json">@@DATA@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

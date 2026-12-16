@@ -1,0 +1,16 @@
+{
+  "basepath": "devourer/Purge/",
+  "sequences": [
+    {
+      "group": 0,
+      "frames": [
+        "14.png",
+        "16.png",
+        "18.png",
+        "20.png",
+        "22.png",
+        "24.png"
+      ]
+    }
+  ]
+}

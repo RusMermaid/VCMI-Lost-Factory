@@ -1,0 +1,23 @@
+{
+  "host": "27add7543a0b818653dd5cd449d97e329c62c558f14d18bba15801c559c79713",
+  "guest": "0ccb86646102558cb66af234a82e5fb64b61a9bc792df41847d6af5f33967f91",
+  "serverOrders": 72,
+  "messages": 100,
+  "console_sha256": "773c8d5a2cbb1054b7306506206ce2da13a04e57acbff43a9e8a8a6961403561",
+  "packetTypes": 375,
+  "packetSequence_sha256": "99c2f9fa6cd8ec2dbd381b14db306aff249d78bba607a39769396e2129cbda94",
+  "selectedPackets": {
+    "BattleAnimationPlayed": 2,
+    "BattleAttack": 12,
+    "BattleLogMessage": 79,
+    "BattleNextRound": 13,
+    "BattleResult": 1,
+    "BattleResultsApplied": 1,
+    "BattleSetActiveStack": 144,
+    "BattleSpellCast": 4,
+    "BattleStackMoved": 8,
+    "BattleUnitsChanged": 4,
+    "SetStackEffect": 97,
+    "StacksInjured": 10
+  }
+}

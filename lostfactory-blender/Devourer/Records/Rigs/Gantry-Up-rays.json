@@ -1,0 +1,813 @@
+[
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 0,
+  "centre": [
+   57.043,
+   126.165
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 1,
+  "centre": [
+   58.433,
+   124.341
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 2,
+  "centre": [
+   59.824,
+   122.516
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 3,
+  "centre": [
+   61.214,
+   120.692
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 4,
+  "centre": [
+   62.604,
+   118.867
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 5,
+  "centre": [
+   63.994,
+   117.043
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 6,
+  "centre": [
+   65.385,
+   115.218
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 7,
+  "centre": [
+   66.775,
+   113.394
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 8,
+  "centre": [
+   68.165,
+   111.57
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 9,
+  "centre": [
+   69.556,
+   109.745
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 10,
+  "centre": [
+   70.946,
+   107.921
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 11,
+  "centre": [
+   72.336,
+   106.096
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 12,
+  "centre": [
+   73.727,
+   104.272
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 13,
+  "centre": [
+   75.117,
+   102.447
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 14,
+  "centre": [
+   76.507,
+   100.623
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 15,
+  "centre": [
+   77.898,
+   98.799
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 16,
+  "centre": [
+   79.288,
+   96.974
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 17,
+  "centre": [
+   80.678,
+   95.15
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 18,
+  "centre": [
+   82.069,
+   93.325
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 19,
+  "centre": [
+   83.459,
+   91.501
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 20,
+  "centre": [
+   84.849,
+   89.676
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 21,
+  "centre": [
+   86.24,
+   87.852
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 22,
+  "centre": [
+   87.63,
+   86.027
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 23,
+  "centre": [
+   89.02,
+   84.203
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 24,
+  "centre": [
+   90.507,
+   82.592
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 25,
+  "centre": [
+   92.449,
+   81.936
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 26,
+  "centre": [
+   97.132,
+   81.134
+  ],
+  "witness": {
+   "clear": 25
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 27,
+  "centre": [
+   100.897,
+   80.49
+  ],
+  "witness": {
+   "clear": 5,
+   "Slot": 5,
+   "Dark chase": 5,
+   "Polished flashing": 10
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 28,
+  "centre": [
+   101.04,
+   80.465
+  ],
+  "witness": {
+   "clear": 5,
+   "Slot": 5,
+   "Dark chase": 5,
+   "Polished flashing": 10
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "ride",
+  "frame": 29,
+  "centre": [
+   101.04,
+   80.465
+  ],
+  "witness": {
+   "Arrowhead moulding": 1,
+   "Slot": 5,
+   "Dark chase": 5,
+   "Polished flashing": 10,
+   "Pivot boss \u2022 socket": 1,
+   "Pivot boss \u2022 insert": 3
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 0,
+  "centre": [
+   101.04,
+   80.465
+  ],
+  "witness": {
+   "Arrowhead moulding": 2,
+   "Slot": 5,
+   "Dark chase": 5,
+   "Polished flashing": 10,
+   "Pivot boss \u2022 turned edge": 2,
+   "Pivot boss \u2022 pin \u2022 washers": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 1,
+  "centre": [
+   101.143,
+   80.479
+  ],
+  "witness": {
+   "Arrowhead moulding": 2,
+   "Slot": 5,
+   "Dark chase": 5,
+   "Polished flashing": 10,
+   "Pivot boss \u2022 socket": 2,
+   "Pivot boss \u2022 turned edge": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 2,
+  "centre": [
+   101.909,
+   80.538
+  ],
+  "witness": {
+   "Slot": 10,
+   "Dark chase": 5,
+   "Polished flashing": 10
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 3,
+  "centre": [
+   103.292,
+   80.448
+  ],
+  "witness": {
+   "Polished flashing": 10,
+   "Dark chase": 5,
+   "Slot": 5,
+   "Armoured pocket": 5
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 4,
+  "centre": [
+   105.098,
+   79.923
+  ],
+  "witness": {
+   "Polished flashing": 4,
+   "Slot": 4,
+   "Dark chase": 5,
+   "Armoured pocket": 5,
+   "Outer cheek": 5,
+   "Foundry hook": 2
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 5,
+  "centre": [
+   107.065,
+   78.715
+  ],
+  "witness": {
+   "Dark chase": 4,
+   "Armoured pocket": 10,
+   "Outer cheek": 10,
+   "Foundry hook": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 6,
+  "centre": [
+   108.893,
+   76.72
+  ],
+  "witness": {
+   "Armoured pocket": 5,
+   "Outer cheek": 13,
+   "Side lattice": 7
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 7,
+  "centre": [
+   110.304,
+   74.034
+  ],
+  "witness": {
+   "Outer cheek": 7,
+   "Side lattice": 7,
+   "Inner liner": 2,
+   "Girder \u2022 rolled web": 3,
+   "Girder \u2022 flange": 6
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 8,
+  "centre": [
+   111.123,
+   70.938
+  ],
+  "witness": {
+   "Girder \u2022 flange": 7,
+   "Outer cheek": 6,
+   "Girder \u2022 rolled web": 4,
+   "Side lattice": 6,
+   "Inner liner": 2
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 9,
+  "centre": [
+   111.332,
+   67.817
+  ],
+  "witness": {
+   "Side lattice": 10,
+   "Outer cheek": 4,
+   "Girder \u2022 flange": 1,
+   "Air pier": 3,
+   "Inner liner": 3,
+   "Polished edge": 2,
+   "clear": 2
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 10,
+  "centre": [
+   111.068,
+   65.046
+  ],
+  "witness": {
+   "Outer cheek": 3,
+   "Side lattice": 8,
+   "Inner liner": 2,
+   "Polished edge": 2,
+   "clear": 10
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 11,
+  "centre": [
+   110.573,
+   62.909
+  ],
+  "witness": {
+   "clear": 19,
+   "Side lattice": 4,
+   "Vertical track": 2
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 12,
+  "centre": [
+   110.125,
+   61.574
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 13,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 14,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 15,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 16,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 17,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 18,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 19,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 20,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "clear": 24,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 21,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 10,
+   "Hammer finish": 5,
+   "clear": 9,
+   "Side lattice": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 22,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 19,
+   "Side lattice": 1,
+   "Hammer finish": 5
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 23,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 19,
+   "Side lattice": 1,
+   "Hammer finish": 4,
+   "Vane edge": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 24,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 19,
+   "Side lattice": 1,
+   "Hammer finish": 4,
+   "Vane edge": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 25,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 19,
+   "Side lattice": 1,
+   "Hammer finish": 4,
+   "Vane edge": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 26,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 19,
+   "Side lattice": 1,
+   "Hammer finish": 4,
+   "Vane edge": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 27,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 19,
+   "Side lattice": 1,
+   "Hammer finish": 4,
+   "Vane edge": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 28,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 19,
+   "Side lattice": 1,
+   "Hammer finish": 4,
+   "Vane edge": 1
+  }
+ },
+ {
+  "lens": "Town \u2022 7B",
+  "stage": "rack",
+  "frame": 29,
+  "centre": [
+   109.957,
+   61.146
+  ],
+  "witness": {
+   "Louvre": 19,
+   "Side lattice": 1,
+   "Hammer finish": 4,
+   "Vane edge": 1
+  }
+ }
+]

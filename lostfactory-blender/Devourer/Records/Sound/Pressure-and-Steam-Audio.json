@@ -1,0 +1,315 @@
+{
+ "audio": {
+  "rate": 48000,
+  "seconds": 6.4,
+  "channels": 2,
+  "rms": [
+   -18.637,
+   -18.631
+  ],
+  "correlation": 0.1206,
+  "dBTP": -2.913,
+  "sha256": "1693acf2af4301918186d3560d35be1f8286aeb47d5242ab4996e74fe64fdd17",
+  "seam": 0.002695
+ },
+ "voice": {
+  "Devourer": {
+   "sha256": "1bc832515a2ebfa3e4a80bc4c95b8bf6d75dc0fdca617026d37275c1cebd3ea5",
+   "events": [
+    [
+     0.0,
+     "Blister 09 changes direction"
+    ],
+    [
+     0.2,
+     "Blister 04 changes direction"
+    ],
+    [
+     0.36667,
+     "Maximum compression inside sight glass"
+    ],
+    [
+     0.4,
+     "Blister 07 changes direction"
+    ],
+    [
+     0.41867,
+     "slime de-aeration"
+    ],
+    [
+     0.53333,
+     "Blister 02 changes direction"
+    ],
+    [
+     0.66667,
+     "Blister 10 changes direction"
+    ],
+    [
+     0.8,
+     "Blister 05 changes direction"
+    ],
+    [
+     1.0,
+     "Blister 08 changes direction"
+    ],
+    [
+     1.07967,
+     "slime de-aeration"
+    ],
+    [
+     1.13333,
+     "Blister 03 changes direction"
+    ],
+    [
+     1.26667,
+     "Blister 11 changes direction"
+    ],
+    [
+     1.4,
+     "Blister 06 changes direction"
+    ],
+    [
+     1.53333,
+     "Blister 01 changes direction"
+    ],
+    [
+     1.6,
+     "Blister 09 changes direction"
+    ],
+    [
+     1.8,
+     "Blister 04 changes direction"
+    ],
+    [
+     1.96667,
+     "Maximum compression inside sight glass"
+    ],
+    [
+     2.0,
+     "Blister 07 changes direction"
+    ],
+    [
+     2.01867,
+     "slime de-aeration"
+    ],
+    [
+     2.13333,
+     "Blister 02 changes direction"
+    ],
+    [
+     2.26667,
+     "Blister 10 changes direction"
+    ],
+    [
+     2.4,
+     "Blister 05 changes direction"
+    ],
+    [
+     2.6,
+     "Blister 08 changes direction"
+    ],
+    [
+     2.67967,
+     "slime de-aeration"
+    ],
+    [
+     2.73333,
+     "Blister 03 changes direction"
+    ],
+    [
+     2.86667,
+     "Blister 11 changes direction"
+    ],
+    [
+     3.0,
+     "Blister 06 changes direction"
+    ],
+    [
+     3.13333,
+     "Blister 01 changes direction"
+    ],
+    [
+     3.2,
+     "Blister 09 changes direction"
+    ],
+    [
+     3.4,
+     "Blister 04 changes direction"
+    ],
+    [
+     3.56667,
+     "Maximum compression inside sight glass"
+    ],
+    [
+     3.6,
+     "Blister 07 changes direction"
+    ],
+    [
+     3.61867,
+     "slime de-aeration"
+    ],
+    [
+     3.73333,
+     "Blister 02 changes direction"
+    ],
+    [
+     3.86667,
+     "Blister 10 changes direction"
+    ],
+    [
+     4.0,
+     "Blister 05 changes direction"
+    ],
+    [
+     4.2,
+     "Blister 08 changes direction"
+    ],
+    [
+     4.27967,
+     "slime de-aeration"
+    ],
+    [
+     4.33333,
+     "Blister 03 changes direction"
+    ],
+    [
+     4.46667,
+     "Blister 11 changes direction"
+    ],
+    [
+     4.6,
+     "Blister 06 changes direction"
+    ],
+    [
+     4.73333,
+     "Blister 01 changes direction"
+    ],
+    [
+     4.8,
+     "Blister 09 changes direction"
+    ],
+    [
+     5.0,
+     "Blister 04 changes direction"
+    ],
+    [
+     5.16667,
+     "Maximum compression inside sight glass"
+    ],
+    [
+     5.2,
+     "Blister 07 changes direction"
+    ],
+    [
+     5.21867,
+     "slime de-aeration"
+    ],
+    [
+     5.33333,
+     "Blister 02 changes direction"
+    ],
+    [
+     5.46667,
+     "Blister 10 changes direction"
+    ],
+    [
+     5.6,
+     "Blister 05 changes direction"
+    ],
+    [
+     5.8,
+     "Blister 08 changes direction"
+    ],
+    [
+     5.87967,
+     "slime de-aeration"
+    ],
+    [
+     5.93333,
+     "Blister 03 changes direction"
+    ],
+    [
+     6.06667,
+     "Blister 11 changes direction"
+    ],
+    [
+     6.2,
+     "Blister 06 changes direction"
+    ],
+    [
+     6.33333,
+     "Blister 01 changes direction"
+    ]
+   ]
+  },
+  "Copperjaw": {
+   "sha256": "118c8f2e069a0e0d46629bd5d042336ef98bc0daea3d13db2e7c165d3e05c10f",
+   "events": [
+    [
+     0.3,
+     "Cylinder L compression"
+    ],
+    [
+     0.7,
+     "Cylinder R exhaust"
+    ],
+    [
+     1.03333,
+     "Cylinder L exhaust"
+    ],
+    [
+     1.46667,
+     "Cylinder R compression"
+    ],
+    [
+     1.9,
+     "Cylinder L compression"
+    ],
+    [
+     2.3,
+     "Cylinder R exhaust"
+    ],
+    [
+     2.63333,
+     "Cylinder L exhaust"
+    ],
+    [
+     3.06667,
+     "Cylinder R compression"
+    ],
+    [
+     3.5,
+     "Cylinder L compression"
+    ],
+    [
+     3.9,
+     "Cylinder R exhaust"
+    ],
+    [
+     4.23333,
+     "Cylinder L exhaust"
+    ],
+    [
+     4.66667,
+     "Cylinder R compression"
+    ],
+    [
+     5.1,
+     "Cylinder L compression"
+    ],
+    [
+     5.5,
+     "Cylinder R exhaust"
+    ],
+    [
+     5.83333,
+     "Cylinder L exhaust"
+    ],
+    [
+     6.26667,
+     "Cylinder R compression"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Decode sRGB samples in the camera plate without changing the alpha channel.
+set -euo pipefail
+src=${1:?Rendered RGBA PNG}
+dst=${2:?Output plate}
+denoiser=${OIDN:-oidnDenoise}
+d=$(mktemp -d)
+trap 'rm -f -- "$d/in.pfm" "$d/out.pfm"; rmdir -- "$d"' EXIT
+magick "$src" -alpha off -set colorspace RGB -endian LSB -depth 32 -define quantum:format=floating-point "$d/in.pfm"
+"$denoiser" --device cpu --threads 2 --quality high --ldr "$d/in.pfm" --srgb -o "$d/out.pfm"
+# Keep a small amount of the original machined texture and fine edge highlights.
+magick "$d/out.pfm" -set colorspace sRGB \( "$src" -alpha off \) -define compose:args=12,88 -compose blend -composite \
+   \( "$src" -alpha extract \) -compose CopyOpacity -composite -strip -depth 8 -define png:exclude-chunks=date,time "PNG32:$dst"
+magick identify -format '%w × %h • %[channels]\n' "$dst"

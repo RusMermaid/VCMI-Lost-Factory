@@ -1,0 +1,386 @@
+{
+  "entry": "Hotseat / Battle Mode / Devourer, Russian game setting, 20%, no observer",
+  "fight": {
+    "logSHA256": "a2921bfabd1ef3692727b27f0898b887d44d29df7707140ee989a6ef5c32b37e",
+    "orders": [
+      [
+        0,
+        4294967295,
+        4,
+        15,
+        [
+          100
+        ]
+      ],
+      [
+        0,
+        0,
+        5,
+        -1,
+        [
+          58
+        ]
+      ],
+      [
+        1,
+        4294967295,
+        4,
+        41,
+        [
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        9,
+        -1,
+        [
+          58
+        ]
+      ],
+      [
+        0,
+        0,
+        5,
+        -1,
+        [
+          64
+        ]
+      ],
+      [
+        1,
+        1,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        0,
+        0,
+        6,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        0,
+        0,
+        6,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ]
+    ],
+    "lines": [
+      42733,
+      43082,
+      43360,
+      43768,
+      43996,
+      44239,
+      44452,
+      44725,
+      44928,
+      45161,
+      45374,
+      45708,
+      45848,
+      46234,
+      46467,
+      46679,
+      46998,
+      47139,
+      47534,
+      47767,
+      47979
+    ],
+    "openingDamage": 45,
+    "meleeDamage": [
+      62,
+      54,
+      66,
+      62,
+      11
+    ],
+    "captures": [
+      11,
+      16
+    ],
+    "release": [
+      13,
+      18
+    ],
+    "hex": 100,
+    "lossPercent": [
+      50,
+      75
+    ]
+  },
+  "fontSHA256": {
+    "NotoSerif-Medium.ttf": "f0268d101d9b5846e9f70860f2feae89bf6c60690246403f0215104b3db825cd",
+    "NotoSerif-Bold.ttf": "dc66ad95999afd20b0a2d76566550e36d74ec482687c2912747d0423b19aba5c",
+    "NotoSans-Medium.ttf": "deacd1a2242fdd248ca7625e0fb96fb5ecea86500af20be431647d8d9bbd3388"
+  },
+  "readings": 64,
+  "minCorrelation": 0.85313,
+  "minMargin": 0.02591,
+  "frames": {
+    "base-wounded": {
+      "sha256": "32a47ffa7332be03553261a3fb4443c85158fab8a718e0b61123475c1c6affd0",
+      "queue": "DMDMDMDMDM",
+      "count": 9,
+      "frontHP": 15,
+      "total": 255,
+      "shots": 11,
+      "bless": 3,
+      "attack": "12 (13)",
+      "defense": "7 (8)"
+    },
+    "base-ready": {
+      "sha256": "300c1d5bcd5e8c3020d89e4c5ac87047728a336c210920e36551028f62990a2a",
+      "queue": "DMDMDMDMDM"
+    },
+    "base2-free": {
+      "sha256": "c0a6355f997bc64c0ec29582a9b4f4a5b4cc3bd45ba5e9223c01dfb61a752577",
+      "queue": "MDMDMDMDMD",
+      "count": 7,
+      "frontHP": 13,
+      "total": 193,
+      "shots": 11,
+      "bless": 3,
+      "attack": "12 (13)",
+      "defense": "7"
+    },
+    "base5-free": {
+      "sha256": "a825013c52a28367aeac6a6143aa531c8c4879bea238ccdd1f0bdf36af18ee12",
+      "queue": "MDMDMDMDMD",
+      "count": 3,
+      "frontHP": 13,
+      "total": 73,
+      "shots": 11,
+      "bless": 0,
+      "attack": "12 (7)",
+      "defense": "7 (4)"
+    },
+    "base7-free": {
+      "sha256": "4c1e323ae54bd91a4490b8361fb6146582ace14b17296f1ac3bf2815e7677572",
+      "queue": "MDMDMDMDMD",
+      "count": 1,
+      "frontHP": 11,
+      "total": 11,
+      "shots": 11,
+      "bless": 0,
+      "attack": "12 (4)",
+      "defense": "7 (2)"
+    },
+    "base3-before": {
+      "sha256": "5db32d20b87c4f2d862da5108249bcb07cf4527b9d50d4ea65a26dc37dc744ee",
+      "queue": "DMDMDMDMDM",
+      "count": 5,
+      "frontHP": 19,
+      "total": 139,
+      "shots": 11,
+      "bless": 1,
+      "attack": "12 (13)",
+      "defense": "7 (8)"
+    },
+    "base3-strike": {
+      "sha256": "ca1e8e29e74bfe2777d4413414a704a1e0673843293749de4a95ede9dbd17e8e",
+      "queue": "DDDDDDDDDD"
+    },
+    "base3-wait": {
+      "sha256": "2694af6222a558ed560095abe7174e3af444f765939502d36e4ddb3fa2704d37",
+      "queue": "DDDDDDDDDD"
+    },
+    "base3-loaded": {
+      "sha256": "0200e4dee20db51bbaadf8bfed354e5d56b56269fad57481800c1db234a3bd84",
+      "queue": "DDDDDDDDDD",
+      "frontHP": 58,
+      "speed": 0,
+      "casts": 0,
+      "spent": 1
+    },
+    "base3-returned": {
+      "sha256": "f20ab6113037a278ba4b1789de36b3511b2e95b61a8aeaf35dd871f7511abcaa",
+      "queue": "DMDMDMDMDM"
+    },
+    "base3-card": {
+      "sha256": "908fd1247979b30062b45db33a734dd7e7238b72f20b87750d43421f76849b78",
+      "queue": "DMDMDMDMDM",
+      "count": 5,
+      "frontHP": 19,
+      "total": 139,
+      "shots": 11,
+      "bless": 0,
+      "attack": "12 (7)",
+      "defense": "7 (4)"
+    },
+    "base5-before": {
+      "sha256": "f708822370021f429f06b7b7f15a86147a0d11cf42318a7a429abe2fe3bd8681",
+      "queue": "DMDMDMDMDM",
+      "count": 3,
+      "frontHP": 13,
+      "total": 73,
+      "shots": 11,
+      "bless": 0,
+      "attack": "12 (7)",
+      "defense": "7 (5)"
+    },
+    "base5-strike": {
+      "sha256": "3b012f9a247122951cdc13e4b8e2c696b7959b31111f487759475e8255e7c7f6",
+      "queue": "DDDDDDDDDD"
+    },
+    "base5-wait": {
+      "sha256": "e26ff788b2874e224aa223cc6a3f3c1b9f43ef296f8887fcd61126381317da6d",
+      "queue": "DDDDDDDDDD"
+    },
+    "base5-loaded": {
+      "sha256": "907896253dee099f1a01dc927c15eae91a97e7e2101cd4f959da870e00581156",
+      "queue": "DDDDDDDDDD",
+      "frontHP": 47,
+      "speed": 0,
+      "casts": 0,
+      "spent": 3
+    },
+    "base5-returned": {
+      "sha256": "26327b045a9a496a3bce11a792cbb116dac5eee599e66f97f6687e301445b101",
+      "queue": "DMDMDMDMDM"
+    },
+    "base5-card": {
+      "sha256": "5931a78cdb0cbd7c7b26e7f8560fbc79e18117c93ef704ebc9232f0f39241364",
+      "queue": "DMDMDMDMDM",
+      "count": 3,
+      "frontHP": 13,
+      "total": 73,
+      "shots": 11,
+      "bless": 0,
+      "attack": "12 (4)",
+      "defense": "7 (3)"
+    },
+    "ru2-devourer": {
+      "sha256": "286cb81ab2b73c9b5043a0275576ba12bf25cf092b109e56dfa4a7cf0bd49ff9",
+      "attack": 19,
+      "defense": 19,
+      "health": 205,
+      "speed": 5
+    },
+    "ru2-copper": {
+      "sha256": "965c8c0f4fe2e4f751304b54ea4681060408040f59a62d290fcd0568bccf6c41",
+      "attack": 22,
+      "defense": 22,
+      "health": 260,
+      "speed": 7
+    }
+  }
+}

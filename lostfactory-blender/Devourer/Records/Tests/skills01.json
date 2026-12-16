@@ -1,0 +1,360 @@
+{
+  "hero": {
+    "before": {
+      "count": 37,
+      "maxHP": 30,
+      "frontHP": 30,
+      "attack": [
+        20,
+        40
+      ],
+      "defense": [
+        15,
+        32
+      ],
+      "shots": [
+        12,
+        12
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "c9e3f10ac9cec5c9560bea1ad69e7a705f32eb149f6c3392894167bd90c21e69"
+    },
+    "first": {
+      "count": 37,
+      "maxHP": 30,
+      "frontHP": 30,
+      "attack": [
+        20,
+        30
+      ],
+      "defense": [
+        15,
+        25
+      ],
+      "shots": [
+        12,
+        12
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "fb6593217d47f7c39d9f95e708ad23c9ef28783573fa28d5b0d2b2dc001d4c6b"
+    },
+    "second": {
+      "count": 37,
+      "maxHP": 30,
+      "frontHP": 30,
+      "attack": [
+        20,
+        25
+      ],
+      "defense": [
+        15,
+        21
+      ],
+      "shots": [
+        12,
+        12
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "881d13d1e50b8e67e352bfedda834ea17d3036181a815390f77a6aeb09a4e59b"
+    },
+    "third": {
+      "count": 37,
+      "maxHP": 30,
+      "frontHP": 30,
+      "attack": [
+        20,
+        25
+      ],
+      "defense": [
+        15,
+        21
+      ],
+      "shots": [
+        12,
+        12
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "22789736a6973824c16d9c6664f9088edce5fd443cb246e492cd5d806ed57d83"
+    }
+  },
+  "host": {
+    "before": {
+      "count": 38,
+      "maxHP": 30,
+      "frontHP": 10,
+      "attack": [
+        12,
+        13
+      ],
+      "defense": [
+        7,
+        8
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "71fb35be452c6775ff7a56c7c535f9eef55780c37a020fecdd61def9828c4aec"
+    },
+    "id": {
+      "count": 38,
+      "maxHP": 30,
+      "frontHP": 10,
+      "attack": [
+        12,
+        7
+      ],
+      "defense": [
+        7,
+        5
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "58ac7c4c03a7719600b53a7179fd802ea1f2b70250b11c485a46c4a68d744918"
+    },
+    "second-id": {
+      "count": 35,
+      "maxHP": 30,
+      "frontHP": 25,
+      "attack": [
+        12,
+        4
+      ],
+      "defense": [
+        7,
+        3
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "f1805652435193e2dee9af70233fdc205804497259f58dbd52d7371127195557"
+    },
+    "third-id": {
+      "count": 35,
+      "maxHP": 30,
+      "frontHP": 25,
+      "attack": [
+        12,
+        4
+      ],
+      "defense": [
+        7,
+        4
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "1e3010bdbc2e171fddaefabb5666f31bfc00792ada8e0d17dcf92a516405bc2d"
+    },
+    "plain-id": {
+      "count": 35,
+      "maxHP": 30,
+      "frontHP": 25,
+      "attack": [
+        12,
+        4
+      ],
+      "defense": [
+        7,
+        3
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "3c9708061b494303ae6965e9f5ab77107fb604c03e01ed1fa11f470d8181e68d"
+    },
+    "second-base": {
+      "count": 35,
+      "maxHP": 30,
+      "frontHP": 25,
+      "attack": [
+        12,
+        7
+      ],
+      "defense": [
+        7,
+        5
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "97d47dfa4678993e6c41b1f62b9f93039dd4bb1311662de2673b55ccb9790be2"
+    }
+  },
+  "guest": {
+    "before": {
+      "count": 38,
+      "maxHP": 30,
+      "frontHP": 10,
+      "attack": [
+        12,
+        13
+      ],
+      "defense": [
+        7,
+        8
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "3e55215c3765e15770bbae1e7b5d5d9477f69a48f22a3aaf5a503bdc61970971"
+    },
+    "id": {
+      "count": 38,
+      "maxHP": 30,
+      "frontHP": 10,
+      "attack": [
+        12,
+        7
+      ],
+      "defense": [
+        7,
+        5
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "2f21be88228870492fc447c7fd91fca66d455a548a6d19b0ba843efb2911d56f"
+    },
+    "second-id": {
+      "count": 35,
+      "maxHP": 30,
+      "frontHP": 25,
+      "attack": [
+        12,
+        4
+      ],
+      "defense": [
+        7,
+        3
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "c4b2bfda1c93adf4afec6bd22df310ce212e15f1a046d8fac699a67a4bf20a54"
+    },
+    "third-id": {
+      "count": 35,
+      "maxHP": 30,
+      "frontHP": 25,
+      "attack": [
+        12,
+        4
+      ],
+      "defense": [
+        7,
+        4
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "1cb8fabd9e861bea18b7437b45dcf82e1753099022295c5e8f7cf34dd1897662"
+    },
+    "plain-id": {
+      "count": 35,
+      "maxHP": 30,
+      "frontHP": 25,
+      "attack": [
+        12,
+        4
+      ],
+      "defense": [
+        7,
+        3
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "632cf0e087d43147ebe774749219c769f604760fd42beb046bff1a42b8d0f225"
+    },
+    "world": {
+      "count": 35,
+      "maxHP": 30,
+      "frontHP": null,
+      "attack": [
+        12,
+        13
+      ],
+      "defense": [
+        7,
+        8
+      ],
+      "shots": [
+        12,
+        12
+      ],
+      "speed": [
+        5,
+        5
+      ],
+      "sha256": "a67db4b15b2f0d4b8c3fd05c41ce4f4a44c1a1e9d6f37993c38789d639c79572"
+    }
+  }
+}

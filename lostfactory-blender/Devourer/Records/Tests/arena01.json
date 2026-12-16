@@ -1,0 +1,512 @@
+{
+  "entry": "Launcher / Hotseat / Battle Mode",
+  "profile": "Preflight0, development artwork, 30%, ordinary client",
+  "fight": {
+    "logSHA256": "37278827777cfc877cf565413036036b4c97c113e134e9aa03908c691e2835ba",
+    "orders": [
+      [
+        0,
+        4294967295,
+        4,
+        15,
+        [
+          100
+        ]
+      ],
+      [
+        0,
+        0,
+        5,
+        -1,
+        [
+          60
+        ]
+      ],
+      [
+        1,
+        4294967295,
+        4,
+        41,
+        [
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        9,
+        -1,
+        [
+          60
+        ]
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        0,
+        0,
+        6,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        0,
+        0,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ],
+      [
+        1,
+        1,
+        7,
+        -1,
+        []
+      ],
+      [
+        0,
+        0,
+        8,
+        -1,
+        [
+          99,
+          100
+        ]
+      ]
+    ],
+    "lines": [
+      42390,
+      42739,
+      43016,
+      43425,
+      43649,
+      44016,
+      44156,
+      44538,
+      44783,
+      44988,
+      45290,
+      45682,
+      45916,
+      46118,
+      46351,
+      46554
+    ],
+    "openingDamage": 45,
+    "meleeDamage": [
+      71,
+      84,
+      77,
+      23
+    ],
+    "returnedAt": [
+      100,
+      100
+    ],
+    "lossPercent": [
+      50,
+      75
+    ]
+  },
+  "frames": {
+    "mode-ready": {
+      "sha256": "90097c4a051a9201e0d07efdacdd2a89a64343673f360c43697403670b26954a",
+      "queue": "CMCMCMCMCM",
+      "counts": [
+        1,
+        9,
+        1,
+        9,
+        1,
+        9,
+        1,
+        9,
+        1,
+        9
+      ]
+    },
+    "mode-wounded": {
+      "sha256": "a4e72d1a6131826a4e448c48971966719d8705f574f72a71edf716d474403781",
+      "queue": "CMCMCMCMCM",
+      "counts": [
+        1,
+        9,
+        1,
+        9,
+        1,
+        9,
+        1,
+        9,
+        1,
+        9
+      ],
+      "card": {
+        "count": 9,
+        "maxHP": 30,
+        "frontHP": 15,
+        "attack": [
+          12,
+          13
+        ],
+        "defense": [
+          7,
+          7
+        ],
+        "shots": [
+          12,
+          11
+        ],
+        "speed": [
+          5,
+          5
+        ],
+        "bless": 4,
+        "total": 255
+      }
+    },
+    "mode-after": {
+      "sha256": "25410d74a8bb655fbec81683de1142cc050ab5debed002a89d7ed755399f0e99",
+      "queue": "CCCCCCCCCC",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "mode-loaded": {
+      "sha256": "3bf9120dfdd55769a9ff60b241a42762dddc67d10ab9d41d1bab02c27416753d",
+      "queue": "CCCCCCCCCC",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "mode-wait": {
+      "sha256": "4b600e7e6d0717521f1aec0d34d5cba9e767f0ec8bd50e26ec7fc09670066c49",
+      "queue": "CCCCCCCCCC",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "mode-returned": {
+      "sha256": "404c473c2eb58c2f60a9af854abbde09f505fa8e674752d18758c355fa4605f4",
+      "queue": "CMCMCMCMCM",
+      "counts": [
+        1,
+        9,
+        1,
+        9,
+        1,
+        9,
+        1,
+        9,
+        1,
+        9
+      ]
+    },
+    "mode-card": {
+      "sha256": "a7c2273134546f1db584b660d5053a0100647a0d22b7ed6cf05e6bc26461fe2a",
+      "queue": "CMCMCMCMCM",
+      "counts": [
+        1,
+        9,
+        1,
+        9,
+        1,
+        9,
+        1,
+        9,
+        1,
+        9
+      ],
+      "card": {
+        "count": 9,
+        "maxHP": 30,
+        "frontHP": 15,
+        "attack": [
+          12,
+          7
+        ],
+        "defense": [
+          7,
+          4
+        ],
+        "shots": [
+          12,
+          11
+        ],
+        "speed": [
+          5,
+          5
+        ],
+        "bless": 2,
+        "total": 255
+      }
+    },
+    "mode2-counter": {
+      "sha256": "110a9ee84c376ee316cc9f8ebea0a159aad42a773e44499e561c0edb38a7cb7c",
+      "queue": "MCMCMCMCMC",
+      "counts": [
+        7,
+        1,
+        7,
+        1,
+        7,
+        1,
+        7,
+        1,
+        7,
+        1
+      ],
+      "card": {
+        "count": 7,
+        "maxHP": 30,
+        "frontHP": 4,
+        "attack": [
+          12,
+          7
+        ],
+        "defense": [
+          7,
+          4
+        ],
+        "shots": [
+          12,
+          11
+        ],
+        "speed": [
+          5,
+          5
+        ],
+        "bless": 2,
+        "total": 184
+      }
+    },
+    "mode3-after": {
+      "sha256": "a04322872c3bf53539fa5a059ff3a501ef2f8c360978ab8d65f6fb5215a87630",
+      "queue": "CCCCCCCCCC",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "mode3-card": {
+      "sha256": "195d76f1a8502d65cc3b6358450155d71ccddc54f29b0c6d4e04c17986e2ef68",
+      "queue": "CMCMCMCMCM",
+      "counts": [
+        1,
+        7,
+        1,
+        7,
+        1,
+        7,
+        1,
+        7,
+        1,
+        7
+      ],
+      "card": {
+        "count": 7,
+        "maxHP": 30,
+        "frontHP": 4,
+        "attack": [
+          12,
+          4
+        ],
+        "defense": [
+          7,
+          3
+        ],
+        "shots": [
+          12,
+          11
+        ],
+        "speed": [
+          5,
+          5
+        ],
+        "bless": 0,
+        "total": 184
+      }
+    },
+    "mode4-free": {
+      "sha256": "c83e9034f2086c0f4156cc7c9af59255cc37e5346af6d48ca4d47b315fa1aaf2",
+      "queue": "MCMCMCMCMC",
+      "counts": [
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1
+      ],
+      "card": {
+        "count": 4,
+        "maxHP": 30,
+        "frontHP": 10,
+        "attack": [
+          12,
+          4
+        ],
+        "defense": [
+          7,
+          2
+        ],
+        "shots": [
+          12,
+          11
+        ],
+        "speed": [
+          5,
+          5
+        ],
+        "bless": 0,
+        "total": 100
+      }
+    },
+    "mode5-free": {
+      "sha256": "69e756eaf23998d438d3b619293b7937a1888fead4f59cd9947d217569a4c239",
+      "queue": "MCMCMCMCMC",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "card": {
+        "count": 1,
+        "maxHP": 30,
+        "frontHP": 23,
+        "attack": [
+          12,
+          4
+        ],
+        "defense": [
+          7,
+          2
+        ],
+        "shots": [
+          12,
+          11
+        ],
+        "speed": [
+          5,
+          5
+        ],
+        "bless": 0,
+        "total": 23
+      }
+    }
+  }
+}

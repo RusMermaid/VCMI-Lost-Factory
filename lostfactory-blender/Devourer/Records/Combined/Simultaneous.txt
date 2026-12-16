@@ -1,0 +1,89 @@
+13:59:34.528 CONSOLE Next round begins.
+13:59:56.639 ORDER {BattleAction: side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}}
+13:59:56.649 CONSOLE The Sapper Gliders take a defensive stance,
+14:00:20.287 ORDER {BattleAction: side '0', stackNumber '0', actionType '5', actionSubtype '-1', target {26,}}
+14:00:45.118 ORDER {BattleAction: side '0', stackNumber '3', actionType '5', actionSubtype '-1', target {111,}}
+14:01:04.749 ORDER {BattleAction: side '0', stackNumber '2', actionType '5', actionSubtype '-1', target {42,}}
+14:01:21.645 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:01:21.654 CONSOLE The Fire Elementals take a defensive stance,
+14:01:22.589 ORDER {BattleAction: side '1', stackNumber '6', actionType '7', actionSubtype '-1', target {}}
+14:01:22.596 CONSOLE The Centaurs take a defensive stance,
+14:01:23.535 ORDER {BattleAction: side '1', stackNumber '7', actionType '7', actionSubtype '-1', target {}}
+14:01:23.537 CONSOLE The Monks take a defensive stance,
+14:01:24.480 ORDER {BattleAction: side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}}
+14:01:24.485 CONSOLE The Zombies take a defensive stance,
+14:01:24.487 CONSOLE Next round begins.
+14:01:27.084 ORDER {BattleAction: side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}}
+14:01:27.093 CONSOLE The Sapper Gliders take a defensive stance,
+14:01:28.027 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:01:28.036 CONSOLE The Gliders take a defensive stance,
+14:01:55.371 ORDER {BattleAction: side '0', stackNumber '3', actionType '8', actionSubtype '-1', target {14,15,}}
+14:02:00.204 CONSOLE The Copperjaws do 342 damage to the Zombies.
+14:02:00.204 CONSOLE 17 Zombies perish.
+14:02:00.926 CONSOLE The Zombies do 32 damage to the Copperjaws.
+14:02:03.787 ORDER {BattleAction: side '0', stackNumber '2', actionType '8', actionSubtype '-1', target {66,83,}}
+14:02:08.236 CONSOLE The Devourers do 251 damage to the Fire Elementals.
+14:02:08.236 CONSOLE 7 Fire Elementals perish.
+14:02:09.151 CONSOLE The Fire Elementals do 134 damage to the Devourers.
+14:02:17.291 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:02:17.296 CONSOLE The Fire Elementals take a defensive stance,
+14:02:18.076 ORDER {BattleAction: side '1', stackNumber '6', actionType '7', actionSubtype '-1', target {}}
+14:02:18.077 ORDER {BattleAction: side '1', stackNumber '7', actionType '12', actionSubtype '-1', target {}}
+14:02:18.082 CONSOLE The Centaurs take a defensive stance,
+14:02:19.084 CONSOLE Low morale causes the Monks to freeze in panic.
+14:02:19.659 ORDER {BattleAction: side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}}
+14:02:19.665 CONSOLE The Zombies take a defensive stance,
+14:02:19.668 CONSOLE Next round begins.
+14:02:20.427 ORDER {BattleAction: side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}}
+14:02:20.432 CONSOLE The Sapper Gliders take a defensive stance,
+14:02:21.227 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:02:21.244 CONSOLE The Gliders take a defensive stance,
+14:02:23.855 ORDER {BattleAction: side '0', stackNumber '3', actionType '8', actionSubtype '-1', target {14,15,}}
+14:02:24.604 CONSOLE The Copperjaws do 351 damage to the Zombies.
+14:02:24.604 CONSOLE 17 Zombies perish.
+14:02:25.325 CONSOLE The Zombies do 7 damage to the Copperjaws.
+14:02:29.278 ORDER {BattleAction: side '0', stackNumber '2', actionType '8', actionSubtype '-1', target {66,83,}}
+14:02:29.285 CONSOLE The Devourers casts Devour
+14:02:29.288 CONSOLE Devour holds Fire Elementals inside Devourers for two turns.
+14:02:38.539 ORDER {BattleAction: side '1', stackNumber '6', actionType '7', actionSubtype '-1', target {}}
+14:02:38.550 CONSOLE The Centaurs take a defensive stance,
+14:02:39.387 ORDER {BattleAction: side '1', stackNumber '7', actionType '7', actionSubtype '-1', target {}}
+14:02:39.394 CONSOLE The Monks take a defensive stance,
+14:02:40.311 ORDER {BattleAction: side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}}
+14:02:40.321 CONSOLE The Zombies take a defensive stance,
+14:02:40.323 CONSOLE Next round begins.
+14:02:41.147 ORDER {BattleAction: side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}}
+14:02:41.153 CONSOLE The Sapper Gliders take a defensive stance,
+14:02:41.994 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:02:41.999 CONSOLE The Gliders take a defensive stance,
+14:02:46.412 ORDER {BattleAction: side '0', stackNumber '3', actionType '8', actionSubtype '-1', target {14,15,}}
+14:02:46.416 CONSOLE The Copperjaws casts Devour
+14:02:46.416 CONSOLE Devour holds Zombies inside Copperjaws for two turns.
+14:03:05.675 ORDER {BattleAction: side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+14:03:05.680 CONSOLE The Devourers take a defensive stance,
+14:03:06.539 ORDER {BattleAction: side '1', stackNumber '6', actionType '7', actionSubtype '-1', target {}}
+14:03:06.545 CONSOLE The Centaurs take a defensive stance,
+14:03:07.423 ORDER {BattleAction: side '1', stackNumber '7', actionType '7', actionSubtype '-1', target {}}
+14:03:07.429 CONSOLE The Monks take a defensive stance,
+14:03:07.433 CONSOLE Next round begins.
+14:03:08.282 ORDER {BattleAction: side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}}
+14:03:08.287 CONSOLE The Sapper Gliders take a defensive stance,
+14:03:21.102 ORDER {BattleAction: side '0', stackNumber '0', actionType '5', actionSubtype '-1', target {83,}}
+14:03:39.627 ORDER {BattleAction: side '0', stackNumber '3', actionType '5', actionSubtype '-1', target {9,}}
+14:03:43.951 CONSOLE The Devourers casts Release valve
+14:03:46.161 CONSOLE The jaws open and release Fire Elementals.
+14:03:57.419 ORDER {BattleAction: side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+14:03:57.424 CONSOLE The Devourers take a defensive stance,
+14:03:58.314 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:03:58.317 CONSOLE The Fire Elementals take a defensive stance,
+14:03:59.226 ORDER {BattleAction: side '1', stackNumber '6', actionType '7', actionSubtype '-1', target {}}
+14:03:59.227 ORDER {BattleAction: side '1', stackNumber '7', actionType '12', actionSubtype '-1', target {}}
+14:03:59.233 CONSOLE The Centaurs take a defensive stance,
+14:04:00.261 CONSOLE Low morale causes the Monks to freeze in panic.
+14:04:00.267 CONSOLE Next round begins.
+14:04:01.033 ORDER {BattleAction: side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}}
+14:04:01.040 CONSOLE The Sapper Gliders take a defensive stance,
+14:04:01.929 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:04:01.934 CONSOLE The Gliders take a defensive stance,
+14:04:01.937 CONSOLE The Copperjaws casts Release valve
+14:04:04.139 CONSOLE The jaws open and release Zombies.

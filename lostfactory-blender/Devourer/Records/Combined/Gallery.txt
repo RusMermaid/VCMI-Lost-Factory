@@ -1,0 +1,21 @@
+1 screenshots/Glider-Studio.png 1.621679663658142 18.965539932250977
+2 screenshots/Sapper-Glider-Studio.png 0.9802817106246948 17.422922134399414
+3 screenshots/Glider-EN.png 13.422232627868652 22.943056106567383
+4 screenshots/Sapper-Glider-EN.png 14.383536338806152 22.799175262451172
+5 screenshots/Glider-RU.png 13.093761444091797 23.334501266479492
+6 screenshots/Sapper-Glider-RU.png 13.62375545501709 23.47052764892578
+7 screenshots/Sapper-Glider-Chokepoint.png 8.635931015014648 45.23634719848633
+8 screenshots/Lost-Factory-Devourer-Reveal.png 2.2857799530029297 12.744851112365723
+9 screenshots/Lost-Factory-Copperjaw-Reveal.png 2.2296714782714844 12.736379623413086
+10 screenshots/Devourer-Studio.png 2.2976629734039307 16.905227661132812
+11 screenshots/Copperjaw-Studio.png 2.2637767791748047 16.81443977355957
+12 screenshots/Devourer-EN.png 13.383891105651855 13.801783561706543
+13 screenshots/Copperjaw-EN.png 13.58041763305664 13.940594673156738
+14 screenshots/Devourer-RU.png 12.94170093536377 13.840532302856445
+15 screenshots/Copperjaw-RU.png 13.064163208007812 13.989640235900879
+16 screenshots/Combined-Battle.png 10.388930320739746 37.96841049194336
+PASS all 16 opened launcher images including EN/RU pairs. Closest sampled RGB match in order.
+PASS 48 real obelisk panels, 6 unchanged overlay hashes, no covered pixels left
+PASS Devourer chomp raw and master hashes. Reopened separate pose, packed textures, 100 samples, feet on floor, zero flagged contacts.
+PASS Copperjaw predator raw and master hashes. Reopened separate pose, packed textures, 100 samples, feet on floor, zero flagged contacts.
+PASS presentation checks

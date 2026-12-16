@@ -1,0 +1,60 @@
+Run full-carry
+PASS full-carry 36
+Run zero-roll-0
+PASS zero-roll-0 1
+Run full-roll-100
+PASS full-roll-100 1
+Run full-all
+PASS full-all 16
+Run full-limits
+PASS full-limits 14
+Run full-edge
+PASS full-edge 12
+Run full-hazards
+PASS full-hazards 8
+Run full-placement
+PASS full-placement 8
+Run full-weaken
+PASS full-weaken 10
+Run full-mines
+PASS full-mines 16
+Run full-extra
+PASS full-extra 12
+Run full-removal
+PASS full-removal 4
+Run full-concurrent
+PASS full-concurrent 20
+Run full-roster
+PASS full-roster 4
+Run full-continuity
+PASS full-continuity 24
+Run full-durations
+PASS full-durations 30
+Run full-mass
+PASS full-mass 13
+Run full-landing
+PASS full-landing 56
+Run stock-traits
+ROSTER stock Factory optional icons True, 17 non-7B and control stat lines, 184 gameplay entries, 0 local icon assignments, Couatl special targets 2
+PASS stock-traits 1
+Run normal-traits-revised
+ROSTER normal Factory optional icons True, 17 non-7B and control stat lines, 184 gameplay entries, 14 local icon assignments, Couatl special targets 0
+PASS normal-traits-revised 1
+Run bare-traits-revised
+ROSTER bare Factory optional icons False, 17 non-7B and control stat lines, 184 gameplay entries, 14 local icon assignments, Couatl special targets 0
+PASS bare-traits-revised 1
+Run stock-works
+PASS stock-works 7
+Run normal-works-art
+PASS normal-works-art 7
+Run normal-art
+PASS normal-art 14
+Run normal-rates
+PASS normal-rates 2
+Run normal-split
+PASS normal-split 1
+Run stock-venom-stock
+PASS stock-venom-stock 1
+Run normal-venom-normal
+PASS normal-venom-normal 1
+PASS 28 runs, 321 test groups. Mod source unchanged.

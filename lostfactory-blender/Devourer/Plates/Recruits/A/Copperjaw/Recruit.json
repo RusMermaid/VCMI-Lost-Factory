@@ -1,0 +1,30 @@
+{
+  "unit": "Copperjaw",
+  "source": "f1220662b9f62a12983cc7fb350e9bcf9ba5df59f8c84f460ccb4f2fccf7d40d",
+  "sha": "97f4b5ad51c95aeb977d6bd72a931897170bba11b3c1c57c1dbc1be9cae3601e",
+  "shot": "A",
+  "camera": "Portrait",
+  "setup": [
+    60.7,
+    10.4,
+    4.47,
+    [
+      0.265,
+      0.0,
+      3.189
+    ]
+  ],
+  "focus": [
+    23.281,
+    23.342
+  ],
+  "lamp": [
+    45.59,
+    20.656
+  ],
+  "size": [
+    696,
+    768
+  ],
+  "samples": 16
+}

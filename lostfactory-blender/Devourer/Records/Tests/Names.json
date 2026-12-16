@@ -1,0 +1,681 @@
+{
+  "scope": "Hotseat, Russian game setting, English retail data. Read actual queue, numeric fields, commands and messages.",
+  "nativeNameProof": "All complete titles fitted against SDL2_ttf using the game fonts.",
+  "modSHA256": "bc87e7f9ed710494767defdc1f043ebc6ef4567f8d4fc38ef1ebc85c2598b6a0",
+  "localeSHA256": "4fc6c9515cc73041b490ffd20ce8dd7e221aba47c0cb51db30f791249cb53f75",
+  "statsSHA256": "8a947e8ddd7aa4c335fdc8805edb977c05a5428d6a07c100dbee27bb0219a114",
+  "fonts": {
+    "NotoSerif-Medium.ttf": "f0268d101d9b5846e9f70860f2feae89bf6c60690246403f0215104b3db825cd",
+    "NotoSerif-Bold.ttf": "dc66ad95999afd20b0a2d76566550e36d74ec482687c2912747d0423b19aba5c",
+    "NotoSans-Medium.ttf": "deacd1a2242fdd248ca7625e0fb96fb5ecea86500af20be431647d8d9bbd3388"
+  },
+  "checks": 40,
+  "minimumCorrelation": 0.85313,
+  "minLead": 0.02591,
+  "images": {
+    "ru2-single-base": {
+      "sha256": "e3372af8ca365139d77662eb6a542c9c9da9c3e32c25501b2942933c3c1858ea",
+      "name": "Удильщик-пожиратель",
+      "correlation": 0.97749,
+      "box": [
+        328,
+        153,
+        463,
+        168
+      ]
+    },
+    "atrium-g3": {
+      "sha256": "b960b25060bebcb3f2416b024b548a94590ace3bd35c40f7e3868010ccba67a4",
+      "name": "Удильщики-пожиратели",
+      "correlation": 0.97732,
+      "box": [
+        324,
+        153,
+        468,
+        168
+      ]
+    },
+    "ru2-base-price": {
+      "sha256": "3c2fc6918eca8552ff65e438bafeae73eea95cdbcde4341b5d2265ac77faea62",
+      "name": "Recruit Удильщики-пожиратели",
+      "correlation": 0.96661,
+      "box": [
+        247,
+        36,
+        555,
+        61
+      ]
+    },
+    "ru2-devourer": {
+      "sha256": "b476ddd46f1ccabe85bd408ab7eee2d6ba1d2a2c8537a7e247ecf011962556a4",
+      "name": "Удильщик-пожиратель",
+      "correlation": 0.97749,
+      "box": [
+        328,
+        153,
+        463,
+        168
+      ],
+      "attack": 18,
+      "defense": 19,
+      "health": 200,
+      "speed": 7
+    },
+    "ru2-single-up": {
+      "sha256": "9171ffccca1fdc399126a80d1ebf18f225b91fd2ac363d8b24d10ce491c5c6a7",
+      "name": "Удильщик-медночелюст",
+      "correlation": 0.97676,
+      "box": [
+        324,
+        153,
+        467,
+        168
+      ]
+    },
+    "atrium-g4": {
+      "sha256": "1fd39b4d1cc1037bb9d0ecbec87fd913f42242b25324fde0093ace09f8f63fe5",
+      "name": "Удильщики-медночелюсты",
+      "correlation": 0.97628,
+      "box": [
+        316,
+        153,
+        476,
+        168
+      ]
+    },
+    "ru2-ready": {
+      "sha256": "8ed2dda0b32c325856bcc0729dd85e6b35b0ecb71f3af6d1f3cb30e539cc289c",
+      "name": "Recruit Удильщики-медночелюсты",
+      "correlation": 0.96583,
+      "box": [
+        233,
+        36,
+        568,
+        61
+      ]
+    },
+    "ru2-copper": {
+      "sha256": "06e20512fb22c6520643418b19d92de7e1b08b85bcd44c383c7630b8ec0d7a52",
+      "name": "Удильщик-медночелюст",
+      "correlation": 0.97676,
+      "box": [
+        324,
+        153,
+        467,
+        168
+      ],
+      "attack": 21,
+      "defense": 22,
+      "health": 275,
+      "speed": 8
+    },
+    "angD2-before": {
+      "sha256": "f14f6fb33805a28f7fbbb37341de23698edb10f9bccdbba1d50a06569646a735",
+      "count": 7,
+      "frontHP": 12,
+      "total": 192,
+      "shots": 11,
+      "bless": 3,
+      "attack": "12 (13)",
+      "defense": "7 (8)",
+      "queue": "HMHMHMHMHM"
+    },
+    "angD2-card": {
+      "sha256": "43facb729038309ce9cb53b41f47f74c88c03167c5dea6d394263d8bea9f93b5",
+      "count": 7,
+      "frontHP": 12,
+      "total": 192,
+      "shots": 11,
+      "bless": 1,
+      "attack": "12 (7)",
+      "defense": "7 (4)",
+      "queue": "HMHMHMHMHM"
+    },
+    "angD2-loaded": {
+      "sha256": "b2e85defcabe628cda91d1c50b09f6648af52871b57f0b86ae99a35ae8f2e38a",
+      "frontHP": 77,
+      "speed": 0,
+      "casts": 0,
+      "queue": "HHHHHHHHHH"
+    },
+    "angD2-strike": {
+      "sha256": "2ded30aa572448a79027966a209de30d4a5010ee7c97a2fba36826a40986a0d8",
+      "queue": "HHHHHHHHHH"
+    },
+    "angD2-wait": {
+      "sha256": "d28460e7c563819a8bfcabbdaebbfb88fd4ae363a24c397622849bfaa563d710",
+      "queue": "HHHHHHHHHH"
+    },
+    "angD2-returned": {
+      "sha256": "b1844d55dc7a721422b217e3f119557563be3ea0ff9a5c8f05d7e2f61d6cb308",
+      "queue": "HMHMHMHMHM"
+    },
+    "angB-wounded": {
+      "sha256": "5dcfd0b178eeaab249f275ad42168a9b855a9553aa6c34fd4d549f4b339431f8",
+      "count": 9,
+      "frontHP": 15,
+      "total": 255,
+      "shots": 11,
+      "bless": 4,
+      "attack": "12 (13)",
+      "defense": "7",
+      "queue": "HMHMHMHMHM"
+    },
+    "angB-card": {
+      "sha256": "1620c6d803150cb5c20aa1b00b73e75cfa03cd1b4768f1ef0eababa911cb0438",
+      "count": 9,
+      "frontHP": 15,
+      "total": 255,
+      "shots": 11,
+      "bless": 2,
+      "attack": "12 (7)",
+      "defense": "7 (4)",
+      "queue": "HMHMHMHMHM"
+    },
+    "angB-loaded": {
+      "sha256": "2e65e0e3277a17532bf9b1f979e4318ff114e5f354702180492899fb567e41ab",
+      "frontHP": 194,
+      "speed": 0,
+      "casts": 0,
+      "queue": "HHHHHHHHHH"
+    },
+    "angB-after": {
+      "sha256": "a416f040ed9fec8d5f5ae7a8f4a6db3e5c1f6b1a5a44d0ad892914b1edf4126a",
+      "queue": "HHHHHHHHHH"
+    },
+    "angB-wait": {
+      "sha256": "bb7f64f25789c6944b32ffa74a5db3d1e5b9f09c7ee14d10672a990fe2eafc23",
+      "queue": "HHHHHHHHHH"
+    },
+    "angB-returned": {
+      "sha256": "9a2d68bc11b389b691808140c742d4d78f9124bd645195ccad5950c3901d991a",
+      "queue": "HMHMHMHMHM"
+    }
+  },
+  "battles": [
+    {
+      "logSHA256": "031ed41dd3f64b1d70963c7e959a41488ad543a05d1a17a48ce01c9debb4fec2",
+      "skipLines": 0,
+      "name": "Удильщик-пожиратель",
+      "orderLines": [
+        42475,
+        42824,
+        43104,
+        43512,
+        43738,
+        44017,
+        44230,
+        44565,
+        44705,
+        45089,
+        45322,
+        45534,
+        45767,
+        45980,
+        46214,
+        46426
+      ],
+      "commands": [
+        [
+          0,
+          4294967295,
+          4,
+          15,
+          [
+            100
+          ]
+        ],
+        [
+          0,
+          0,
+          5,
+          -1,
+          [
+            60
+          ]
+        ],
+        [
+          1,
+          4294967295,
+          4,
+          41,
+          [
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          9,
+          -1,
+          [
+            60
+          ]
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          0,
+          0,
+          6,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ]
+      ],
+      "openingDamage": 45,
+      "chance": 20,
+      "abilityChecks": 6,
+      "normalMelee": [
+        63,
+        60,
+        59,
+        54,
+        19
+      ],
+      "captures": [
+        {
+          "order": 2,
+          "rank": 1,
+          "before": "angD2-before",
+          "loaded": "angD2-loaded",
+          "after": "angD2-card",
+          "hp": 192,
+          "loss": 50,
+          "shots": 11,
+          "actionLine": 44230,
+          "releaseLine": 44705
+        }
+      ],
+      "hex": 100
+    },
+    {
+      "logSHA256": "52d51089ef130eb0cda18f55933f5dcc4bcf87b98d66e1c8ff18b469647cb984",
+      "skipLines": 0,
+      "name": "Удильщик-медночелюст",
+      "orderLines": [
+        42483,
+        42831,
+        43111,
+        43519,
+        43745,
+        44022,
+        44235,
+        44471,
+        44683,
+        44916,
+        45128
+      ],
+      "commands": [
+        [
+          0,
+          4294967295,
+          4,
+          15,
+          [
+            100
+          ]
+        ],
+        [
+          0,
+          0,
+          5,
+          -1,
+          [
+            60
+          ]
+        ],
+        [
+          1,
+          4294967295,
+          4,
+          41,
+          [
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          9,
+          -1,
+          [
+            60
+          ]
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ]
+      ],
+      "openingDamage": 45,
+      "chance": 30,
+      "abilityChecks": 4,
+      "normalMelee": [
+        75,
+        75,
+        66,
+        39
+      ],
+      "captures": [],
+      "hex": 100
+    },
+    {
+      "logSHA256": "286e1f9b967b5d39ca33c86259f89225c8535f94d58831baaf4c6f713848d8ad",
+      "skipLines": 45298,
+      "name": "Удильщик-медночелюст",
+      "orderLines": [
+        48303,
+        48652,
+        48929,
+        49337,
+        49563,
+        49936,
+        50077,
+        50477,
+        50750,
+        50962,
+        51257,
+        51469,
+        51704,
+        51916
+      ],
+      "commands": [
+        [
+          0,
+          4294967295,
+          4,
+          15,
+          [
+            100
+          ]
+        ],
+        [
+          0,
+          0,
+          5,
+          -1,
+          [
+            60
+          ]
+        ],
+        [
+          1,
+          4294967295,
+          4,
+          41,
+          [
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          9,
+          -1,
+          [
+            60
+          ]
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          0,
+          0,
+          6,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            82,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ],
+        [
+          1,
+          1,
+          7,
+          -1,
+          []
+        ],
+        [
+          0,
+          0,
+          8,
+          -1,
+          [
+            99,
+            100
+          ]
+        ]
+      ],
+      "openingDamage": 45,
+      "chance": 30,
+      "abilityChecks": 5,
+      "normalMelee": [
+        76,
+        72,
+        75,
+        32
+      ],
+      "captures": [
+        {
+          "order": 1,
+          "rank": 1,
+          "before": "angB-wounded",
+          "loaded": "angB-loaded",
+          "after": "angB-card",
+          "hp": 255,
+          "loss": 50,
+          "shots": 11,
+          "actionLine": 49563,
+          "releaseLine": 50077
+        }
+      ],
+      "hex": 100
+    }
+  ]
+}

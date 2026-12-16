@@ -1,0 +1,386 @@
+[
+  {
+    "step": 1,
+    "covered": 316794,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "09285b5103c9a443e902267e1ac618a451ee1904d696900f84f09e0f058d77b1"
+  },
+  {
+    "step": 2,
+    "covered": 311115,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "2ac6cd68c3d63838e631b647a892b7a960789616f9a624abdfcd0c15eb8e7778"
+  },
+  {
+    "step": 3,
+    "covered": 305242,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "e0e7bdb6d69df55495def0ff2a160972a1fde7efcf1c793b73bd540ab1247575"
+  },
+  {
+    "step": 4,
+    "covered": 301710,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "2d78fff90b2ec15aae5f87d3f12480b7132f8dd2c8de62715f7a6d9e8106968f"
+  },
+  {
+    "step": 5,
+    "covered": 294481,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "a56015ef0d9001052cd7891a5daf3f01b763ff5eeee06b5efc4067a48e9275a5"
+  },
+  {
+    "step": 6,
+    "covered": 286121,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "d35b404b41bc3cacf5db61f56d7fd1d82fd87a2db7eaf76d3ea6e286f3c13d76"
+  },
+  {
+    "step": 7,
+    "covered": 280214,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "a854eee31292c4c268f39f88c31d6997802a53adfedb027faa46f30f12bbe18d"
+  },
+  {
+    "step": 8,
+    "covered": 271284,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "070618f5b8959dcf44dd4bf004eac34742636a0c71e3b8355bd44be1e045beaf"
+  },
+  {
+    "step": 9,
+    "covered": 264867,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "64d6ca53b8cacf066944b60f0315c6efcf809a5a1cffef2ed1024d9c94e6c851"
+  },
+  {
+    "step": 10,
+    "covered": 258030,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "4de87d87d6ed4750c5b56d8c2c430229ee630ce47781f6cebb514057f7afeca9"
+  },
+  {
+    "step": 11,
+    "covered": 253759,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "fb051369cc55a3c3e16826d10ebb6308c7e7e3a0422546f74a1ebe08372836ba"
+  },
+  {
+    "step": 12,
+    "covered": 249165,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "8449b5f588442b6c364c9cfaf24c64dd4984c983090164ce5f4d7f2f3f996172"
+  },
+  {
+    "step": 13,
+    "covered": 242405,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "23e380852f9d80571524605465bf91f480f7578eaa7abfd7d3bd65fd8abbd971"
+  },
+  {
+    "step": 14,
+    "covered": 234239,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "f1eb46e4214acbf26ad92a5fe40e0836c50d11df65d15cd2ac112f632cc9d32f"
+  },
+  {
+    "step": 15,
+    "covered": 230041,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "a0f1177aad2fcafd2e5e37a0c8cffb50383ae2e8595d62ff2b27e98537a38670"
+  },
+  {
+    "step": 16,
+    "covered": 218521,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "993b6971b9b5f8eb84e4918f166f5510e9bda14ee9948b5f67430ddc2ff2b7f0"
+  },
+  {
+    "step": 17,
+    "covered": 213272,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "bb1a6498e48279a6bc44835b64ffa8099f372f7c70fb49b5bcd9cca79355f42d"
+  },
+  {
+    "step": 18,
+    "covered": 206576,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "a5b7c54dfeb497f38934a83cabc6fd4301620e2701e759882c96f2efb36fc39b"
+  },
+  {
+    "step": 19,
+    "covered": 199646,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "b075b8bc6322a1fce4d48cdc3f7c6898d288684415cc022765d7b6f83d7ada5e"
+  },
+  {
+    "step": 20,
+    "covered": 193553,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "70fdc26290cfb754af8dc29c7ba84f39654269ec9032da4f5fa6a576a9c41164"
+  },
+  {
+    "step": 21,
+    "covered": 183470,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "75ac2e0622b5e02223e551181277519942ecf9570d71118a74c68d353baa8c3b"
+  },
+  {
+    "step": 22,
+    "covered": 175090,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "027b1db83c5116d174f619aff0cefd1da0ac0c334caa9fea120804bd0f9d131f"
+  },
+  {
+    "step": 23,
+    "covered": 166895,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "618fe4ff3de4e1b6659d5cfde3a34dc6e9c1e2e41d443159e22dd977225b7a16"
+  },
+  {
+    "step": 24,
+    "covered": 160190,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "f9ace7a78c63ed16649071402c819748a51095408897ec853aba7b183bf51042"
+  },
+  {
+    "step": 25,
+    "covered": 152071,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "bb3d5ce8156ad5b684586c11a9dc2eb9d658f7157820a80e433589c7dd8b3870"
+  },
+  {
+    "step": 26,
+    "covered": 144286,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "bc9680841f4fe794b2c764ee2db4be5f6bb35c8a96ec05fb12509a6780b44702"
+  },
+  {
+    "step": 27,
+    "covered": 138091,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "d2cf61d711eda312694095a631b04b4b553313e54ccbf1b9d96fdf184cd3ae21"
+  },
+  {
+    "step": 28,
+    "covered": 129866,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "92524998384aaaeb5156f190870d244a3ebdc68358e4d1fad538b910c9c9ab92"
+  },
+  {
+    "step": 29,
+    "covered": 121386,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "0ae162523b5c404bcad8820411c12e5586d768dca83e456a515d90c0d4790b4c"
+  },
+  {
+    "step": 30,
+    "covered": 116176,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "219cfe294f3e5bcc76c547015a5791ceafb62578430794ea64f57307b87245f0"
+  },
+  {
+    "step": 31,
+    "covered": 108867,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "3dad950fdcc1ab1d0d3d798d29b8fc692756d14584bf737a91672beb21657d4c"
+  },
+  {
+    "step": 32,
+    "covered": 100884,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "f6a421f9c629343fd109e6d3d058314f96f850fb94a0bc03a5f2d8df139a04f4"
+  },
+  {
+    "step": 33,
+    "covered": 95422,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "782737941ea62e4c70a9c205efec5ac1797d12423b39e194ab6549db3c8a7453"
+  },
+  {
+    "step": 34,
+    "covered": 91960,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "e919eaf3036f88154335052cb44c1c55a46c71673ba7eb24e160ffac97b95696"
+  },
+  {
+    "step": 35,
+    "covered": 84208,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "8187eca523aaddf4cfa85349fc0c11ebec69432c4301577587169b5ebf80fa74"
+  },
+  {
+    "step": 36,
+    "covered": 78346,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "ef35c2bd7b2daec05a5005065f80dbf1f41f382a9a1b3f05d8620ade1a95dc5e"
+  },
+  {
+    "step": 37,
+    "covered": 70547,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "7ccebb3d63b8578585f18d95e7c392fbee525cfa4bdd722afb54a5b72c6d1469"
+  },
+  {
+    "step": 38,
+    "covered": 65513,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "1e0deafe59dcef03b5c32e1a257160f328635ed0d6c96b4b9de73277bb16c44a"
+  },
+  {
+    "step": 39,
+    "covered": 56751,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "2975e82b4fca8154cce60747c6b1457cf1c5ebb8943f6ac14f61826168f7d98e"
+  },
+  {
+    "step": 40,
+    "covered": 49651,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "3e7c33070559bb26ebe6c6ec4dce3f0252fdc3e411086795720df84b3b36a97f"
+  },
+  {
+    "step": 41,
+    "covered": 42717,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "4126baff93f6b97958cf9c204122023fdaae30a043ff027a6a661074c46cda49"
+  },
+  {
+    "step": 42,
+    "covered": 36935,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "ecc284f5122999eb4116047b309cb44a59a1ea9a3bfe1813aa012276510c4ed9"
+  },
+  {
+    "step": 43,
+    "covered": 33089,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "3b7eff7652e7b63ea70553c5bf01d797f1eac0ee03403381ff52be6ad5b8bf50"
+  },
+  {
+    "step": 44,
+    "covered": 24488,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "4cac54d6b65f958e4647da6ce57f82a802386a9001660464add81f811ec70cde"
+  },
+  {
+    "step": 45,
+    "covered": 18599,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "4b6fe75b142486def6b7078b121763ac03e39b332f425e9abf139d1feb846379"
+  },
+  {
+    "step": 46,
+    "covered": 12123,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "62fd740de377a27eef96b7f55d5e27ca33a378aa300323939c5d2512a008748d"
+  },
+  {
+    "step": 47,
+    "covered": 7458,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "e7564d3be9f2aa0726981181bda5da7d6b73222961a3d9763a30b57ccb76f746"
+  },
+  {
+    "step": 48,
+    "covered": 0,
+    "changes_outside_cut": 0,
+    "piece_errors": 0,
+    "terrain_errors": 0,
+    "panel_rgb_sha256": "bbeecab2c0412916b0e12b1aca261d03fe8039d97e6d75a2a1ccbd40685952ae"
+  }
+]

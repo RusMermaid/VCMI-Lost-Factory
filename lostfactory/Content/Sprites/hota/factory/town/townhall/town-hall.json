@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "group": 0,
+      "frame": 150,
+      "file": "devourer/works/Gantry-hall.png"
+    },
+    {
+      "group": 0,
+      "frame": 151,
+      "file": "devourer/works/Gantry-Up-hall.png"
+    }
+  ]
+}

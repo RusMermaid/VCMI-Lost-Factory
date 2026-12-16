@@ -1,0 +1,396 @@
+{
+  "pcm_sha256": "7b1e323a6e3db82346804e62ace3e626949c6f9c6d7d52c90708f9f65c3c2432",
+  "stereo_frames": 14844928,
+  "rate_hz": 44100,
+  "wave_sha256": {
+    "copperjaw/attack.wav": "2db39e636b18a18195d2a01aa36521d7096cc211032e3aacd37df24d6fd600fd",
+    "copperjaw/cast.wav": "5970657e873f344b28955725ae3def8471226655471b9ef1dcde05dd47877da0",
+    "copperjaw/defend.wav": "2ee1d5d73f48b6c3253496cddcdcb39d0bb12347f469769ba6406265a9c0c1e7",
+    "copperjaw/endMoving.wav": "cdd4645d7b417468e45395ce02abc4cc79aad2f42d668457aee9fa5a6f57ea9b",
+    "copperjaw/killed.wav": "1882ac6357e8545358c0dc2320208ff9fe724df011b0789d6d1447fae957c763",
+    "copperjaw/move.wav": "da1b0cc0e5108d93ae9aa81ceee11b3311961329b447b69023286fdebcc50403",
+    "copperjaw/startMoving.wav": "3974e0da98a5231a9b164ab31b06b8bdc5b08188acc7b885c8978be15204e049",
+    "copperjaw/wince.wav": "b7ca8ccf933679958c0828527f9f4b4a6110280c032db8df9449a99ca190af44",
+    "devourer/attack.wav": "a556e34784cee65b1cf7837f5fc13d281ce106633045a9f51f6fd469901501b4",
+    "devourer/cast.wav": "ee0574ae26af9b8b946a55a78beb72cde0a01b7f02660df7b84e3466869fd744",
+    "devourer/defend.wav": "dc92887398315900419d2555ef47f52cc8c8e1c66a6ea0f793137982eac37cf8",
+    "devourer/endMoving.wav": "862eea7558d16e5b2b6f28bb3f7887f2af8a0e85a17816d38bc973655319c640",
+    "devourer/killed.wav": "79107165fef6f5b30a935ddf3e68c026c3c83d1b1d6bc69c2d20a1de2480ca2a",
+    "devourer/move.wav": "3ee3220c237922ec84e976e93a6bae254a1347499202b4016c916cede630ceee",
+    "devourer/startMoving.wav": "5dc8c42dae0bdb7ac222a250fc1a3a2d00a329e22ce8997fb3c44970ff64879d",
+    "devourer/wince.wav": "f3c570806dbac213aaf90e8f22cb239cfc269cf354003ea2355d294b0ca417f4",
+    "latch.wav": "fdbd0e4107ec23553cf22147df404efbb799324b5e70ca4d56080f327cb100b0",
+    "release.wav": "dd4fcbd278e46c0cb7543613f760c9d48e21e8bbf3700408a61490f4af8438c8"
+  },
+  "correlation_threshold": 0.425,
+  "gain_threshold": 0.075,
+  "move_prefix_seconds": 0.329,
+  "windows": {
+    "control": {
+      "seconds": [
+        1,
+        41
+      ],
+      "searched": 18,
+      "samples": []
+    },
+    "copperjaw": {
+      "seconds": [
+        45,
+        164
+      ],
+      "searched": 18,
+      "samples": [
+        {
+          "at_frame": 2604032,
+          "seconds": 59.048345,
+          "cue": "copperjaw/startMoving.wav",
+          "samples": 20418,
+          "correlation": 0.790842,
+          "gain": 0.875381
+        },
+        {
+          "at_frame": 2618368,
+          "seconds": 59.373424,
+          "cue": "copperjaw/move.wav",
+          "samples": 14509,
+          "correlation": 0.97594,
+          "gain": 0.874928
+        },
+        {
+          "at_frame": 2652546,
+          "seconds": 60.148435,
+          "cue": "copperjaw/move.wav",
+          "samples": 14509,
+          "correlation": 0.999994,
+          "gain": 0.873184
+        },
+        {
+          "at_frame": 2686724,
+          "seconds": 60.923447,
+          "cue": "copperjaw/move.wav",
+          "samples": 14509,
+          "correlation": 0.999994,
+          "gain": 0.873184
+        },
+        {
+          "at_frame": 2725888,
+          "seconds": 61.811519,
+          "cue": "copperjaw/endMoving.wav",
+          "samples": 22756,
+          "correlation": 0.999988,
+          "gain": 0.873085
+        },
+        {
+          "at_frame": 3031040,
+          "seconds": 68.731066,
+          "cue": "copperjaw/startMoving.wav",
+          "samples": 20418,
+          "correlation": 0.875851,
+          "gain": 0.879238
+        },
+        {
+          "at_frame": 3047424,
+          "seconds": 69.102585,
+          "cue": "copperjaw/move.wav",
+          "samples": 14509,
+          "correlation": 0.990332,
+          "gain": 0.87769
+        },
+        {
+          "at_frame": 3081602,
+          "seconds": 69.877596,
+          "cue": "copperjaw/move.wav",
+          "samples": 14509,
+          "correlation": 0.999994,
+          "gain": 0.873184
+        },
+        {
+          "at_frame": 3111936,
+          "seconds": 70.565442,
+          "cue": "copperjaw/endMoving.wav",
+          "samples": 22756,
+          "correlation": 0.986097,
+          "gain": 0.873186
+        },
+        {
+          "at_frame": 3133440,
+          "seconds": 71.053061,
+          "cue": "copperjaw/cast.wav",
+          "samples": 72192,
+          "correlation": 0.871039,
+          "gain": 0.866161
+        },
+        {
+          "at_frame": 3168256,
+          "seconds": 71.84254,
+          "cue": "latch.wav",
+          "samples": 31178,
+          "correlation": 0.668693,
+          "gain": 0.851494
+        },
+        {
+          "at_frame": 3367936,
+          "seconds": 76.370431,
+          "cue": "copperjaw/cast.wav",
+          "samples": 72192,
+          "correlation": 0.837757,
+          "gain": 0.876657
+        },
+        {
+          "at_frame": 3404800,
+          "seconds": 77.206349,
+          "cue": "release.wav",
+          "samples": 33164,
+          "correlation": 0.746156,
+          "gain": 0.881523
+        },
+        {
+          "at_frame": 4435968,
+          "seconds": 100.588844,
+          "cue": "copperjaw/defend.wav",
+          "samples": 28710,
+          "correlation": 0.549744,
+          "gain": 0.862446
+        },
+        {
+          "at_frame": 4455424,
+          "seconds": 101.030023,
+          "cue": "copperjaw/attack.wav",
+          "samples": 41366,
+          "correlation": 0.829432,
+          "gain": 0.863228
+        },
+        {
+          "at_frame": 5097472,
+          "seconds": 115.588934,
+          "cue": "copperjaw/wince.wav",
+          "samples": 22932,
+          "correlation": 0.599608,
+          "gain": 0.85381
+        },
+        {
+          "at_frame": 5118976,
+          "seconds": 116.076553,
+          "cue": "copperjaw/attack.wav",
+          "samples": 41366,
+          "correlation": 0.868676,
+          "gain": 0.851089
+        },
+        {
+          "at_frame": 6649856,
+          "seconds": 150.790385,
+          "cue": "copperjaw/killed.wav",
+          "samples": 67384,
+          "correlation": 0.881783,
+          "gain": 0.87405
+        }
+      ],
+      "distinct": 10,
+      "cast_to_effect_ms": [
+        789.48,
+        835.92
+      ]
+    },
+    "devourer": {
+      "seconds": [
+        216,
+        336
+      ],
+      "searched": 18,
+      "samples": [
+        {
+          "at_frame": 10337280,
+          "seconds": 234.405442,
+          "cue": "devourer/startMoving.wav",
+          "samples": 20418,
+          "correlation": 0.915727,
+          "gain": 0.871274
+        },
+        {
+          "at_frame": 10354688,
+          "seconds": 234.800181,
+          "cue": "devourer/move.wav",
+          "samples": 14509,
+          "correlation": 0.994968,
+          "gain": 0.87206
+        },
+        {
+          "at_frame": 10388866,
+          "seconds": 235.575193,
+          "cue": "devourer/move.wav",
+          "samples": 14509,
+          "correlation": 0.999996,
+          "gain": 0.873224
+        },
+        {
+          "at_frame": 10423044,
+          "seconds": 236.350204,
+          "cue": "devourer/move.wav",
+          "samples": 14509,
+          "correlation": 0.827701,
+          "gain": 0.704146
+        },
+        {
+          "at_frame": 10434560,
+          "seconds": 236.611338,
+          "cue": "devourer/endMoving.wav",
+          "samples": 22756,
+          "correlation": 0.999987,
+          "gain": 0.873094
+        },
+        {
+          "at_frame": 10809344,
+          "seconds": 245.109841,
+          "cue": "devourer/startMoving.wav",
+          "samples": 20418,
+          "correlation": 0.935069,
+          "gain": 0.870241
+        },
+        {
+          "at_frame": 10827776,
+          "seconds": 245.5278,
+          "cue": "devourer/move.wav",
+          "samples": 14509,
+          "correlation": 0.998321,
+          "gain": 0.871333
+        },
+        {
+          "at_frame": 10861954,
+          "seconds": 246.302812,
+          "cue": "devourer/move.wav",
+          "samples": 14509,
+          "correlation": 0.999996,
+          "gain": 0.873224
+        },
+        {
+          "at_frame": 10896132,
+          "seconds": 247.077823,
+          "cue": "devourer/move.wav",
+          "samples": 14509,
+          "correlation": 0.999996,
+          "gain": 0.873224
+        },
+        {
+          "at_frame": 10923008,
+          "seconds": 247.687256,
+          "cue": "devourer/endMoving.wav",
+          "samples": 22756,
+          "correlation": 0.99101,
+          "gain": 0.873108
+        },
+        {
+          "at_frame": 10944512,
+          "seconds": 248.174875,
+          "cue": "devourer/cast.wav",
+          "samples": 72192,
+          "correlation": 0.872412,
+          "gain": 0.87201
+        },
+        {
+          "at_frame": 10980352,
+          "seconds": 248.987574,
+          "cue": "latch.wav",
+          "samples": 31178,
+          "correlation": 0.678151,
+          "gain": 0.870112
+        },
+        {
+          "at_frame": 11170816,
+          "seconds": 253.306485,
+          "cue": "devourer/cast.wav",
+          "samples": 72192,
+          "correlation": 0.838678,
+          "gain": 0.879605
+        },
+        {
+          "at_frame": 11205632,
+          "seconds": 254.095964,
+          "cue": "release.wav",
+          "samples": 33164,
+          "correlation": 0.727699,
+          "gain": 0.887589
+        },
+        {
+          "at_frame": 12193792,
+          "seconds": 276.50322,
+          "cue": "devourer/cast.wav",
+          "samples": 72192,
+          "correlation": 0.873415,
+          "gain": 0.876017
+        },
+        {
+          "at_frame": 12228608,
+          "seconds": 277.292698,
+          "cue": "latch.wav",
+          "samples": 31178,
+          "correlation": 0.674912,
+          "gain": 0.88294
+        },
+        {
+          "at_frame": 12550144,
+          "seconds": 284.583764,
+          "cue": "devourer/cast.wav",
+          "samples": 72192,
+          "correlation": 0.83459,
+          "gain": 0.86593
+        },
+        {
+          "at_frame": 12581888,
+          "seconds": 285.303583,
+          "cue": "release.wav",
+          "samples": 33164,
+          "correlation": 0.693887,
+          "gain": 0.855777
+        },
+        {
+          "at_frame": 12942336,
+          "seconds": 293.477007,
+          "cue": "devourer/defend.wav",
+          "samples": 28710,
+          "correlation": 0.5601,
+          "gain": 0.891701
+        },
+        {
+          "at_frame": 12960768,
+          "seconds": 293.894966,
+          "cue": "devourer/attack.wav",
+          "samples": 41366,
+          "correlation": 0.823399,
+          "gain": 0.881735
+        },
+        {
+          "at_frame": 13580288,
+          "seconds": 307.943039,
+          "cue": "devourer/wince.wav",
+          "samples": 22932,
+          "correlation": 0.604581,
+          "gain": 0.881425
+        },
+        {
+          "at_frame": 13600768,
+          "seconds": 308.407438,
+          "cue": "devourer/attack.wav",
+          "samples": 41366,
+          "correlation": 0.866676,
+          "gain": 0.860825
+        },
+        {
+          "at_frame": 14283776,
+          "seconds": 323.895147,
+          "cue": "devourer/killed.wav",
+          "samples": 67384,
+          "correlation": 0.87318,
+          "gain": 0.873205
+        }
+      ],
+      "distinct": 10,
+      "cast_to_effect_ms": [
+        812.7,
+        789.48,
+        789.48,
+        719.82
+      ]
+    }
+  }
+}

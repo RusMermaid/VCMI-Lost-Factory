@@ -1,0 +1,21 @@
+{
+  "devourer.action.preview": "Devour %NAME intact (%RATE% chance).",
+  "devourer.action.miss": "On failure, %DAMAGE damage. Return blow %RETURN.",
+  "devourer.action.release": "The jaws open and release %s.",
+  "devourer.action.escape": "The broken jaws free %s.",
+  "devourer.action.blocked": "No free hex. The jaws will open on the next turn.",
+  "devourer.action.capture": "Devour holds %s inside %s for two turns.",
+  "devourer.status.mechanical": "{Mechanical}\nRepaired by Mechanics and Engineers. No morale.",
+  "creatures.hota.factory.hotaDreadnought.name.singular": "Devourer",
+  "creatures.hota.factory.hotaDreadnought.name.plural": "Devourers",
+  "creatures.hota.factory.hotaJuggernaut.name.singular": "Copperjaw",
+  "creatures.hota.factory.hotaJuggernaut.name.plural": "Copperjaws",
+  "devourer.status.mines": "{Mine immunity}\nCan cross land mines without triggering them.",
+  "building.hota.factory.factory.dwellingLvl7.description": "Recruit Couatls. This choice closes the Gantry in this town.",
+  "building.hota.factory.factory.dwellingLvl8.description": "Recruit Devourers. This choice closes the Serpentarium in this town.",
+  "building.hota.factory.factory.dwellingUpLvl8.description": "The Upg. Gantry allows you to recruit Copperjaws.",
+  "devourer.status.devourer": "{Devour} (20%)\nDevourer swallows any\none-hex enemy stack and\nspits it out after two turns.",
+  "devourer.status.copperjaw": "{Devour} (30%)\nCopperjaw swallows any\none-hex enemy stack and\nspits it out after two turns.",
+  "devourer.status.devoured": "{Devoured}",
+  "devourer.status.expert": "{Expert King}\nReceives additional damage from units under Expert Slayer spell."
+}

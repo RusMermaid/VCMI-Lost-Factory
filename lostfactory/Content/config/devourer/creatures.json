@@ -1,0 +1,158 @@
+{
+  "hota.factory:hotaDreadnought": {
+    "name": {
+      "singular": "Devourer",
+      "plural": "Devourers"
+    },
+    "attack": 18,
+    "defense": 19,
+    "hitPoints": 200,
+    "damage": {
+      "min": 30,
+      "max": 40
+    },
+    "speed": 7,
+    "cost": {
+      "gold": 2100,
+      "crystal": 1
+    },
+    "growth": 1,
+    "level": 7,
+    "doubleWide": true,
+    "aiValue": 3810,
+    "fightValue": 2900,
+    "abilities": {
+      "heatStroke": null,
+      "casts": null,
+      "noSpellcastByDefault": null,
+      "mechanical": {
+        "type": "MECHANICAL",
+        "description": "@devourer.status.mechanical",
+        "icon": "devourer/Mechanical.png"
+      },
+      "devouring": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "lostfactory:devouring",
+        "val": 20,
+        "icon": "devourer/MawBase.png",
+        "description": "@devourer.status.devourer"
+      },
+      "KING_3": {
+        "type": "KING",
+        "val": 3,
+        "icon": "devourer/King3.png",
+        "description": "@devourer.status.expert"
+      },
+      "mineImmunity": {
+        "type": "SPELL_IMMUNITY",
+        "subtype": "core:landMineTrigger",
+        "addInfo": 1,
+        "icon": "devourer/MineGuard.png",
+        "description": "@devourer.status.mines"
+      }
+    },
+    "graphics": {
+      "animation": "devourer/DEVOUR.def",
+      "map": "devourer/ADEVOUR.def",
+      "timeBetweenFidgets": 1,
+      "mapAttackFromRight": "devourer/ADEVOURR",
+      "mapAttackFromLeft": "devourer/ADEVOURL",
+      "animationTime": {
+        "walk": 1.55,
+        "attack": 1.45,
+        "idle": 13
+      },
+      "iconSmall": "devourer/devourer-small.png",
+      "iconLarge": "devourer/devourer-large.png"
+    },
+    "sound": {
+      "startMoving": "devourer/devourer/startMoving.wav",
+      "move": "devourer/devourer/move.wav",
+      "endMoving": "devourer/devourer/endMoving.wav",
+      "attack": "devourer/devourer/attack.wav",
+      "defend": "devourer/devourer/defend.wav",
+      "wince": "devourer/devourer/wince.wav",
+      "killed": "devourer/devourer/killed.wav",
+      "cast": "devourer/devourer/cast.wav",
+      "shoot": "devourer/devourer/cast.wav"
+    }
+  },
+  "hota.factory:hotaJuggernaut": {
+    "name": {
+      "singular": "Copperjaw",
+      "plural": "Copperjaws"
+    },
+    "attack": 21,
+    "defense": 22,
+    "hitPoints": 275,
+    "damage": {
+      "min": 35,
+      "max": 45
+    },
+    "speed": 8,
+    "cost": {
+      "gold": 3500,
+      "crystal": 2
+    },
+    "growth": 1,
+    "level": 7,
+    "doubleWide": true,
+    "aiValue": 6320,
+    "fightValue": 3950,
+    "abilities": {
+      "heatStroke": null,
+      "casts": null,
+      "noSpellcastByDefault": null,
+      "mechanical": {
+        "type": "MECHANICAL",
+        "description": "@devourer.status.mechanical",
+        "icon": "devourer/Mechanical.png"
+      },
+      "devouring": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "lostfactory:devouring",
+        "val": 30,
+        "icon": "devourer/MawGilt.png",
+        "description": "@devourer.status.copperjaw"
+      },
+      "KING_3": {
+        "type": "KING",
+        "val": 3,
+        "icon": "devourer/King3.png",
+        "description": "@devourer.status.expert"
+      },
+      "mineImmunity": {
+        "type": "SPELL_IMMUNITY",
+        "subtype": "core:landMineTrigger",
+        "addInfo": 1,
+        "icon": "devourer/MineGuard.png",
+        "description": "@devourer.status.mines"
+      }
+    },
+    "graphics": {
+      "animation": "devourer/COPJAW.def",
+      "map": "devourer/ACOPJAW.def",
+      "timeBetweenFidgets": 1,
+      "mapAttackFromRight": "devourer/ACOPJAWR",
+      "mapAttackFromLeft": "devourer/ACOPJAWL",
+      "animationTime": {
+        "walk": 1.55,
+        "attack": 1.45,
+        "idle": 13
+      },
+      "iconSmall": "devourer/copperjaw-small.png",
+      "iconLarge": "devourer/copperjaw-large.png"
+    },
+    "sound": {
+      "startMoving": "devourer/copperjaw/startMoving.wav",
+      "move": "devourer/copperjaw/move.wav",
+      "endMoving": "devourer/copperjaw/endMoving.wav",
+      "attack": "devourer/copperjaw/attack.wav",
+      "defend": "devourer/copperjaw/defend.wav",
+      "wince": "devourer/copperjaw/wince.wav",
+      "killed": "devourer/copperjaw/killed.wav",
+      "cast": "devourer/copperjaw/cast.wav",
+      "shoot": "devourer/copperjaw/cast.wav"
+    }
+  }
+}

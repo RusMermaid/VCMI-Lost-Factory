@@ -1,0 +1,69 @@
+14:09:43.253 CONSOLE Next round begins.
+14:10:06.515 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:10:06.524 CONSOLE The Sapper Gliders take a defensive stance,
+14:10:20.548 ORDER {BattleAction: side '0', stackNumber '0', actionType '5', actionSubtype '-1', target {28,}}
+14:10:22.645 CONSOLE The Sapper Gliders casts Drilling
+14:10:30.275 ORDER {BattleAction: side '1', stackNumber '3', actionType '5', actionSubtype '-1', target {29,}}
+14:10:45.348 ORDER {BattleAction: side '0', stackNumber '1', actionType '5', actionSubtype '-1', target {94,}}
+14:10:52.293 ORDER {BattleAction: side '0', stackNumber '2', actionType '5', actionSubtype '-1', target {127,}}
+14:11:00.052 ORDER {BattleAction: side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}}
+14:11:00.059 CONSOLE The Monks take a defensive stance,
+14:11:00.062 CONSOLE Next round begins.
+14:11:00.931 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:11:00.936 CONSOLE The Sapper Gliders take a defensive stance,
+14:11:01.827 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:11:01.831 CONSOLE The Sapper Gliders take a defensive stance,
+14:11:04.294 ORDER {BattleAction: side '1', stackNumber '3', actionType '7', actionSubtype '-1', target {}}
+14:11:04.299 CONSOLE The Gliders take a defensive stance,
+14:11:15.251 ORDER {BattleAction: side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {99,100,}}
+14:11:18.980 CONSOLE The Copperjaw does 74 damage to the Monks.
+14:11:18.980 CONSOLE 2 Monks perish.
+14:11:19.700 CONSOLE The Monks do 141 damage to the Copperjaw.
+14:11:42.530 ORDER {BattleAction: side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+14:11:42.535 CONSOLE The Devourer takes a defensive stance,
+14:11:43.491 ORDER {BattleAction: side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}}
+14:11:43.497 CONSOLE The Monks take a defensive stance,
+14:11:43.501 CONSOLE Next round begins.
+14:11:47.723 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:11:47.737 CONSOLE The Sapper Gliders take a defensive stance,
+14:11:48.673 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:11:48.688 CONSOLE The Sapper Gliders take a defensive stance,
+14:11:49.633 ORDER {BattleAction: side '1', stackNumber '3', actionType '7', actionSubtype '-1', target {}}
+14:11:49.638 CONSOLE The Gliders take a defensive stance,
+14:12:01.091 ORDER {BattleAction: side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {83,100,}}
+14:12:03.666 CONSOLE The Copperjaw does 76 damage to the Monks.
+14:12:03.666 CONSOLE 3 Monks perish.
+14:12:04.436 CONSOLE The Monks do 131 damage to the Copperjaw.
+14:12:17.843 ORDER {BattleAction: side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+14:12:17.849 CONSOLE The Devourer takes a defensive stance,
+14:12:19.202 ORDER {BattleAction: side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}}
+14:12:19.215 CONSOLE The Monks take a defensive stance,
+14:12:19.219 CONSOLE Next round begins.
+14:12:20.819 CONSOLE The Land Mine does 100 damage to the Gliders.
+14:12:20.819 CONSOLE 4 Gliders perish.
+14:12:28.434 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:12:28.443 CONSOLE The Sapper Gliders take a defensive stance,
+14:12:29.232 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:12:29.236 CONSOLE The Sapper Gliders take a defensive stance,
+14:12:32.161 ORDER {BattleAction: side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {99,100,}}
+14:12:36.131 CONSOLE The Copperjaw does 66 damage to the Monks.
+14:12:36.131 CONSOLE 2 Monks perish.
+14:12:37.490 CONSOLE The Monks do 3 damage to the Copperjaws.
+14:12:37.490 CONSOLE One Copperjaw perishes.
+14:12:47.607 ORDER {BattleAction: side '0', stackNumber '2', actionType '8', actionSubtype '-1', target {99,100,}}
+14:12:51.298 CONSOLE The Devourers casts Devour
+14:12:51.300 CONSOLE Devour holds Monks inside Devourer for two turns.
+14:12:53.080 CONSOLE Next round begins.
+14:12:59.778 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:12:59.785 CONSOLE The Sapper Gliders take a defensive stance,
+14:13:00.657 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:13:00.663 CONSOLE The Sapper Gliders take a defensive stance,
+14:13:03.154 ORDER {BattleAction: side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+14:13:03.160 CONSOLE The Devourer takes a defensive stance,
+14:13:03.166 CONSOLE Next round begins.
+14:13:05.698 ORDER {BattleAction: side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}}
+14:13:05.711 CONSOLE The Sapper Gliders take a defensive stance,
+14:13:06.592 ORDER {BattleAction: side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+14:13:06.597 CONSOLE The Sapper Gliders take a defensive stance,
+14:13:06.601 CONSOLE The Devourers casts Release valve
+14:13:06.601 CONSOLE The jaws open and release Monks.

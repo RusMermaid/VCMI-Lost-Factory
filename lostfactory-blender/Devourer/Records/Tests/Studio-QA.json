@@ -1,0 +1,43 @@
+{
+ "studio": "6d877d77e174b9d2ecf6b5cd67ada1f59294ee7ccffc22b7aea24117d83d7d71",
+ "pilot": true,
+ "chromium": "156.0.8078.79",
+ "decoded": 606,
+ "rig": "de65b4fdbdd8532d4f215bdb6f0dbf3fd89d07700bfa6e5094c8030561c6d2da",
+ "rig_frames": 131,
+ "walk_columns": 20,
+ "motion_frames": 235,
+ "motion_tracks": [
+  "Devourer",
+  "Copperjaw",
+  "Pair"
+ ],
+ "pressure_views": 33,
+ "drive_tracks": [
+  "Devourer",
+  "Copperjaw",
+  "Pair"
+ ],
+ "errors": [],
+ "external": [],
+ "views": {
+  "Pair": "ffde79668f6bf711ab3f6381677a69733a0c7db2c6a8ce75f8ba311a013c75f9",
+  "Magnified": "61073130de5ff85f33f3365ef60240cb1f3dc046e4aadc57a46dc6cc5a750bfe",
+  "Support": "7903c804c72036e215953a2516ae288f60c0e8d54fdde4c7f3714a8e731c7572",
+  "Motion": "39510ccdd777b090a43e716f1b8d8ae8fe0e1818bea2ce032bd4d16eca6570ff",
+  "Drives": "b7a941d179e44aef15e74a21ae54d02424dedbe8ad76c0381a9c03d7c6cd21f0",
+  "Reveal": "7d496d3c25c1032e8c0acf947b7587799ed64c2b0b7f83cf98584efb3d87796e",
+  "Mouth": "558c36dde267641a9d82d6db59195eae39aed556ac7f2b32c55e457ea410df34",
+  "Valve": "7a30a8b3001d713312e2e725479a65b92ed7e708f7ef5028974072ea4bd64907",
+  "Lamp": "ff753b9ed5f2ed3fd5e72c9d9133358d63a8803ac4bca9b864349028354af6ee",
+  "Cycle": "ade457a515a7fc66864f5795aac76bee8560028d26b6a1d7486e80f7416f3c4b",
+  "Russian-pair": "e1f463236fa31c04c059f1a1434d7e3feaf251b2eab80457f97beac089e2d42a",
+  "Russian-small": "42863569a23d1600f23959a7c9a0d5d9c34e46e46c644bdd11ec870508c690e8",
+  "Phone": "8016842254029e82ef3648867bff870e01c99a3ce5ae3283ccfaeae21ad823da",
+  "Phone-wire": "dd7f9182168f00ac06e58dad5d215df7a662cb30350a5add8fe83b693d7d113b",
+  "Phone-motion": "eb6d74d66c4c653c9ef7e78f5313fcb6409f05d24e4915b073a3f98bc5446228",
+  "Phone-support": "5a27cded348a22eab8a69f95ad5e58b49d1d2042892395c0beb461af693a1146",
+  "Phone-Drives": "db0ce9fcabeb6257f1974c8af80a222e03fbbb0e2bc16faea82572acac928731",
+  "Phone-works": "18a3534af22a545bce63f92fb90856d336598f3ec195fb527483a81cf6e47b53"
+ }
+}

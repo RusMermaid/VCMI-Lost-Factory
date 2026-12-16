@@ -1,0 +1,225 @@
+VCMI 1.8.0 • 4255aa3 • Linux Hotseat / private
+SHA-256 of original client log 10a86e61217e4281924104eb2c5c857e53727a5fe717f36e85f3fa672702ec7e
+Time and physical line numbers from the client log. Diagnostic copies can also record observer samples.
+ORDER and RECEIVE are trace entries. CONSOLE records game text.
+
+The log has no observer samples for rolls or stack identity. Check the commands, packets and console below.
+ 64328  11:08:41.421  ROUND START
+ 65272  11:08:42.370  RECEIVE BattleNextRound
+ 65300  11:08:49.398  CONSOLE Next round begins.
+ 65302  11:08:49.398  RECEIVE BattleSetActiveStack
+ 65306  11:08:49.398  RECEIVE BattleSetActiveStack
+ 65491  11:09:04.564  ORDER side '0', stackNumber '4294967295', actionType '4', actionSubtype '15', target {100,}
+ 65659  11:09:04.582  RECEIVE BattleLogMessage
+ 65662  11:09:04.583  CONSOLE Ciele casts 'Magic Arrow' on the Monks.
+ 65664  11:09:04.583  RECEIVE BattleSpellCast
+ 65668  11:09:04.584  RECEIVE StacksInjured
+ 65672  11:09:04.584  RECEIVE BattleLogMessage
+ 65675  11:09:04.584  CONSOLE The Magic Arrow does 45 damage to the Monks.
+ 65677  11:09:04.584  RECEIVE BattleLogMessage
+ 65680  11:09:04.584  CONSOLE One Monk perishes.
+ 65682  11:09:04.584  RECEIVE StacksInjured
+ 65702  11:09:06.425  RECEIVE BattleSetActiveStack
+ 65839  11:09:09.278  ORDER side '0', stackNumber '0', actionType '5', actionSubtype '-1', target {60,}
+ 65866  11:09:09.283  RECEIVE BattleStackMoved
+ 65929  11:09:13.416  RECEIVE BattleSetActiveStack
+ 65933  11:09:13.416  RECEIVE BattleSetActiveStack
+ 66119  11:10:28.766  ORDER side '1', stackNumber '4294967295', actionType '4', actionSubtype '41', target {100,}
+ 66319  11:10:28.792  RECEIVE BattleLogMessage
+ 66322  11:10:28.792  CONSOLE Adela casts 'Bless' on the Monks.
+ 66324  11:10:28.792  RECEIVE BattleSpellCast
+ 66328  11:10:28.818  RECEIVE SetStackEffect
+ 66333  11:10:28.818  RECEIVE StacksInjured
+ 66349  11:10:30.782  RECEIVE BattleSetActiveStack
+ 66529  11:10:34.229  ORDER side '1', stackNumber '1', actionType '9', actionSubtype '-1', target {60,}
+ 66542  11:10:34.231  ROUND START
+ 66563  11:10:34.386  RECEIVE BattleAttack
+ 66595  11:10:36.317  RECEIVE BattleLogMessage
+ 66598  11:10:36.317  CONSOLE The Monks do 81 damage to the Copperjaw.
+ 66604  11:10:36.322  RECEIVE BattleNextRound
+ 66607  11:10:36.322  CONSOLE Next round begins.
+ 66609  11:10:36.322  RECEIVE BattleSetActiveStack
+ 66613  11:10:36.322  RECEIVE BattleSetActiveStack
+ 66760  11:10:49.826  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {99,100,}
+ 66799  11:10:49.860  RECEIVE BattleStackMoved
+ 66826  11:10:53.191  RECEIVE BattleAttack
+ 66853  11:10:54.021  RECEIVE BattleLogMessage
+ 66856  11:10:54.021  CONSOLE The Copperjaw does 70 damage to the Monks.
+ 66857  11:10:54.021  CONSOLE 2 Monks perish.
+ 66859  11:10:54.021  RECEIVE BattleAttack
+ 66873  11:10:54.759  RECEIVE BattleLogMessage
+ 66876  11:10:54.759  CONSOLE The Monks do 31 damage to the Copperjaw.
+ 66882  11:10:54.775  RECEIVE BattleSetActiveStack
+ 66886  11:10:54.775  RECEIVE BattleSetActiveStack
+ 67052  11:11:35.790  ORDER side '1', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 67072  11:11:35.792  ROUND START
+ 67092  11:11:35.820  RECEIVE SetStackEffect
+ 67099  11:11:35.821  RECEIVE BattleLogMessage
+ 67102  11:11:35.821  CONSOLE The Monks take a defensive stance,
+ 67109  11:11:35.828  RECEIVE BattleNextRound
+ 67112  11:11:35.828  CONSOLE Next round begins.
+ 67114  11:11:35.857  RECEIVE BattleSetActiveStack
+ 67118  11:11:35.858  RECEIVE BattleSetActiveStack
+ 67264  11:11:41.039  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {99,100,}
+ 67299  11:11:41.064  RECEIVE BattleAttack
+ 67314  11:11:41.880  RECEIVE BattleLogMessage
+ 67317  11:11:41.881  CONSOLE The Copperjaw does 68 damage to the Monks.
+ 67318  11:11:41.881  CONSOLE 3 Monks perish.
+ 67320  11:11:41.881  RECEIVE BattleAttack
+ 67333  11:11:42.608  RECEIVE BattleLogMessage
+ 67336  11:11:42.608  CONSOLE The Monks do 18 damage to the Copperjaw.
+ 67342  11:11:42.614  RECEIVE BattleSetActiveStack
+ 67346  11:11:42.614  RECEIVE BattleSetActiveStack
+ 67497  11:12:02.069  ORDER side '1', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 67517  11:12:02.071  ROUND START
+ 67537  11:12:02.088  RECEIVE SetStackEffect
+ 67544  11:12:02.089  RECEIVE BattleLogMessage
+ 67547  11:12:02.089  CONSOLE The Monks take a defensive stance,
+ 67554  11:12:02.096  RECEIVE BattleNextRound
+ 67557  11:12:02.096  CONSOLE Next round begins.
+ 67559  11:12:02.096  RECEIVE BattleSetActiveStack
+ 67563  11:12:02.096  RECEIVE BattleSetActiveStack
+ 67709  11:12:07.872  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {99,100,}
+ 67743  11:12:07.880  RECEIVE SetStackEffect
+ 67780  11:12:07.882  ROUND START
+ 67806  11:12:07.886  RECEIVE SetStackEffect
+ 67816  11:12:07.886  RECEIVE BattleLogMessage
+ 67819  11:12:07.887  CONSOLE The Copperjaws casts Devour
+ 67821  11:12:07.887  RECEIVE BattleSpellCast
+ 67825  11:12:07.887  RECEIVE SetStackEffect
+ 67829  11:12:07.887  RECEIVE BattleUnitsChanged
+ 67833  11:12:07.887  RECEIVE StacksInjured
+ 67837  11:12:07.887  RECEIVE SetStackEffect
+ 67843  11:12:07.887  RECEIVE SetStackEffect
+ 67849  11:12:07.887  RECEIVE SetStackEffect
+ 67855  11:12:07.887  RECEIVE BattleLogMessage
+ 67858  11:12:07.887  CONSOLE Devour holds Monks inside Copperjaw for two turns.
+ 67860  11:12:07.888  RECEIVE StacksInjured
+ 67864  11:12:07.888  RECEIVE StacksInjured
+ 67903  11:12:09.779  RECEIVE BattleNextRound
+ 67906  11:12:09.780  CONSOLE Next round begins.
+ 67908  11:12:09.780  RECEIVE SetStackEffect
+ 67912  11:12:09.780  RECEIVE SetStackEffect
+ 67918  11:12:09.780  RECEIVE SetStackEffect
+ 67923  11:12:09.780  RECEIVE BattleSetActiveStack
+ 67927  11:12:09.780  RECEIVE BattleSetActiveStack
+ 68044  11:12:33.308  ORDER side '0', stackNumber '0', actionType '6', actionSubtype '-1', target {}
+ 68070  11:12:33.327  RECEIVE BattleLogMessage
+ 68073  11:12:33.327  CONSOLE The Copperjaw pauses, and waits for a better time to act.
+ 68079  11:12:33.335  RECEIVE BattleSetActiveStack
+ 68083  11:12:33.335  RECEIVE BattleSetActiveStack
+ 68184  11:12:39.172  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 68204  11:12:39.174  ROUND START
+ 68285  11:12:39.191  RECEIVE SetStackEffect
+ 68292  11:12:39.191  RECEIVE BattleLogMessage
+ 68295  11:12:39.191  CONSOLE The Copperjaw takes a defensive stance,
+ 68302  11:12:39.203  RECEIVE BattleNextRound
+ 68305  11:12:39.203  CONSOLE Next round begins.
+ 68307  11:12:39.203  RECEIVE SetStackEffect
+ 68311  11:12:39.203  RECEIVE SetStackEffect
+ 68317  11:12:39.203  RECEIVE SetStackEffect
+ 68323  11:12:39.203  RECEIVE BattleSetActiveStack
+ 68331  11:12:39.203  RECEIVE BattleLogMessage
+ 68334  11:12:39.204  CONSOLE The Copperjaws casts Release valve
+ 68336  11:12:39.204  RECEIVE BattleSpellCast
+ 68340  11:12:39.204  RECEIVE SetStackEffect
+ 68344  11:12:39.204  RECEIVE BattleUnitsChanged
+ 68348  11:12:39.204  RECEIVE BattleLogMessage
+ 68351  11:12:39.204  CONSOLE The jaws open and release Monks.
+ 68353  11:12:39.204  RECEIVE SetStackEffect
+ 68359  11:12:39.204  RECEIVE SetStackEffect
+ 68365  11:12:39.204  RECEIVE BattleLogMessage
+ 68368  11:12:39.204  CONSOLE Devour reduces the base Attack and Defense of Monks by 50% for this battle.
+ 68370  11:12:39.204  RECEIVE StacksInjured
+ 68374  11:12:39.204  RECEIVE SetStackEffect
+ 68378  11:12:39.204  RECEIVE SetStackEffect
+ 68382  11:12:39.204  RECEIVE SetStackEffect
+ 68386  11:12:39.205  RECEIVE StacksInjured
+ 68390  11:12:39.205  RECEIVE BattleSetActiveStack
+ 68585  11:13:03.870  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {82,100,}
+ 68651  11:13:03.872  ROUND START
+ 68683  11:13:03.881  RECEIVE BattleStackMoved
+ 68705  11:13:05.279  RECEIVE SetStackEffect
+ 68711  11:13:05.280  RECEIVE SetStackEffect
+ 68715  11:13:05.280  RECEIVE SetStackEffect
+ 68725  11:13:05.280  RECEIVE BattleLogMessage
+ 68728  11:13:05.282  CONSOLE The Copperjaws casts Devour
+ 68730  11:13:05.286  RECEIVE BattleSpellCast
+ 68734  11:13:05.288  RECEIVE SetStackEffect
+ 68738  11:13:05.288  RECEIVE BattleUnitsChanged
+ 68742  11:13:05.288  RECEIVE StacksInjured
+ 68746  11:13:05.288  RECEIVE SetStackEffect
+ 68752  11:13:05.288  RECEIVE SetStackEffect
+ 68758  11:13:05.288  RECEIVE SetStackEffect
+ 68764  11:13:05.289  RECEIVE BattleLogMessage
+ 68767  11:13:05.289  CONSOLE Devour holds Monks inside Copperjaw for two turns.
+ 68769  11:13:05.289  RECEIVE StacksInjured
+ 68773  11:13:05.289  RECEIVE StacksInjured
+ 68811  11:13:07.066  RECEIVE BattleNextRound
+ 68814  11:13:07.066  CONSOLE Next round begins.
+ 68816  11:13:07.066  RECEIVE SetStackEffect
+ 68820  11:13:07.066  RECEIVE SetStackEffect
+ 68826  11:13:07.066  RECEIVE SetStackEffect
+ 68831  11:13:07.066  RECEIVE BattleSetActiveStack
+ 68835  11:13:07.066  RECEIVE BattleSetActiveStack
+ 68936  11:13:24.730  ORDER side '0', stackNumber '0', actionType '6', actionSubtype '-1', target {}
+ 68962  11:13:24.759  RECEIVE BattleLogMessage
+ 68965  11:13:24.759  CONSOLE The Copperjaw pauses, and waits for a better time to act.
+ 68971  11:13:24.767  RECEIVE BattleSetActiveStack
+ 68975  11:13:24.767  RECEIVE BattleSetActiveStack
+ 69076  11:13:29.610  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 69096  11:13:29.612  ROUND START
+ 69136  11:13:29.627  RECEIVE SetStackEffect
+ 69149  11:13:29.628  RECEIVE BattleLogMessage
+ 69152  11:13:29.628  CONSOLE The Copperjaw takes a defensive stance,
+ 69200  11:13:29.658  RECEIVE BattleNextRound
+ 69203  11:13:29.659  CONSOLE Next round begins.
+ 69205  11:13:29.659  RECEIVE SetStackEffect
+ 69209  11:13:29.659  RECEIVE SetStackEffect
+ 69215  11:13:29.659  RECEIVE SetStackEffect
+ 69221  11:13:29.659  RECEIVE BattleSetActiveStack
+ 69229  11:13:29.659  RECEIVE BattleLogMessage
+ 69232  11:13:29.660  CONSOLE The Copperjaws casts Release valve
+ 69234  11:13:29.660  RECEIVE BattleSpellCast
+ 69238  11:13:29.660  RECEIVE SetStackEffect
+ 69242  11:13:29.660  RECEIVE BattleUnitsChanged
+ 69246  11:13:29.661  RECEIVE BattleLogMessage
+ 69249  11:13:29.661  CONSOLE The jaws open and release Monks.
+ 69251  11:13:29.661  RECEIVE SetStackEffect
+ 69255  11:13:29.661  RECEIVE SetStackEffect
+ 69259  11:13:29.661  RECEIVE SetStackEffect
+ 69265  11:13:29.661  RECEIVE SetStackEffect
+ 69271  11:13:29.661  RECEIVE BattleLogMessage
+ 69274  11:13:29.661  CONSOLE Devour reduces the base Attack and Defense of Monks by 75% for this battle.
+ 69276  11:13:29.661  RECEIVE StacksInjured
+ 69280  11:13:29.661  RECEIVE SetStackEffect
+ 69284  11:13:29.661  RECEIVE SetStackEffect
+ 69288  11:13:29.661  RECEIVE SetStackEffect
+ 69292  11:13:29.661  RECEIVE StacksInjured
+ 69296  11:13:29.661  RECEIVE BattleSetActiveStack
+ 69487  11:13:57.160  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {82,100,}
+ 69522  11:13:57.183  RECEIVE BattleAttack
+ 69550  11:13:57.992  RECEIVE BattleLogMessage
+ 69553  11:13:57.992  CONSOLE The Copperjaw does 80 damage to the Monks.
+ 69554  11:13:57.992  CONSOLE 2 Monks perish.
+ 69556  11:13:57.992  RECEIVE BattleAttack
+ 69569  11:13:58.770  RECEIVE BattleLogMessage
+ 69572  11:13:58.770  CONSOLE The Monks do 5 damage to the Copperjaw.
+ 69578  11:13:58.774  RECEIVE BattleSetActiveStack
+ 69582  11:13:58.774  RECEIVE BattleSetActiveStack
+ 69734  11:14:33.468  ORDER side '1', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 69754  11:14:33.478  ROUND START
+ 69774  11:14:33.494  RECEIVE SetStackEffect
+ 69781  11:14:33.494  RECEIVE BattleLogMessage
+ 69784  11:14:33.494  CONSOLE The Monks take a defensive stance,
+ 69791  11:14:33.497  RECEIVE BattleNextRound
+ 69795  11:14:33.524  CONSOLE Next round begins.
+ 69797  11:14:33.524  RECEIVE BattleSetActiveStack
+ 69801  11:14:33.524  RECEIVE BattleSetActiveStack
+ 69947  11:14:38.966  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {99,100,}
+ 70019  11:14:38.980  RECEIVE BattleStackMoved
+ 70059  11:14:41.109  RECEIVE BattleAttack
+ 70078  11:14:42.865  RECEIVE BattleLogMessage
+ 70081  11:14:42.865  CONSOLE The Copperjaw does 37 damage to the Monks.
+ 70082  11:14:42.865  CONSOLE 2 Monks perish.
+ 70089  11:14:42.901  RECEIVE BattleResult

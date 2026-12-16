@@ -1,0 +1,35 @@
+{
+  "master": "Gantry-Up.blend",
+  "sha256": "bc8630e41d374d1b4231e1728550cc138eeb54ab86b4af674e8dc06b632a912d",
+  "samples": 141,
+  "new_hardware": 20,
+  "static_touch": [
+    [
+      "Cast lip",
+      "Bed return"
+    ],
+    [
+      "Cast lip",
+      "Side firewall"
+    ],
+    [
+      "Draft cover seat",
+      "Side firewall"
+    ],
+    [
+      "Firebrick neck",
+      "Bed return"
+    ],
+    [
+      "Firebrick neck",
+      "Engine plate"
+    ],
+    [
+      "Firebrick neck",
+      "Side firewall"
+    ]
+  ],
+  "chain_clearance_x": 0.20657992362976074,
+  "moving_contacts": [],
+  "moving_objects": 434
+}

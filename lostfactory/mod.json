@@ -1,51 +1,90 @@
 {
-  "name": "Lost Factory Ideas",
+  "name": "Lost Factory",
   "modType": "Creatures",
-  "description": "A lost Factory concept brought to VCMI: Glider and Sapper Glider replace the Manufactory tier-IV recruits. Todd specializes in both flyers; Frederick empowers their Drilling mines.",
+  "description": "Glider and Sapper Glider replace the Manufactory recruits. Todd specializes in both flyers. Frederick empowers their mines. Each Factory town chooses either the Serpentarium for Couatls or the Gantry for Devourers and Copperjaws.",
   "author": "RusMermaid",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "compatibility": {
-    "min": "1.8.0"
+    "min": "1.8.0",
+    "max": "1.8.99"
   },
   "depends": [
     "hota.factory"
   ],
   "creatures": [
-    "config/glider/airframes.json"
+    "config/glider/airframes.json",
+    "config/devourer/creatures.json",
+    "config/devourer/factory.json"
   ],
   "factions": [
-    "config/glider/factory.json"
+    "config/glider/factory.json",
+    "config/devourer/works.json"
   ],
   "objects": [
     "config/glider/manufactory.json"
   ],
   "russian": {
     "name": "Фабрика, которую мы потеряли",
-    "description": "В Мануфактуре планёры и планёры-сапёры заменяют автоматонов. Тодд специализируется на обоих планёрах, а Фредерик усиливает мины планёров-сапёров.",
+    "description": "В Мануфактуре планёры и планёры-сапёры заменяют автоматонов. Тодд специализируется на обоих планёрах, а Фредерик усиливает мины планёров-сапёров. В каждом городе Фабрики можно выбрать серпентарий с коатлями или стапель с удильщиками.",
     "translations": [
-      "translation/russian.json"
-    ]
+      "translation/russian.json",
+      "config/devourer/russian.json"
+    ],
+    "changelog": {
+      "1.1.0": [
+        "Добавлены удильщик-пожиратель и удильщик-медночелюст, новые стапели и карта-загадка. В каждом городе Фабрики можно построить только одно из двух жилищ седьмого уровня."
+      ]
+    }
   },
   "spells": [
-    "config/glider/ability.json"
+    "config/glider/ability.json",
+    "config/devourer/valve.json"
   ],
   "scripts": [
-    "config/glider/scripts.json"
+    "config/glider/scripts.json",
+    "config/devourer/scripts.json"
   ],
   "bonuses": [
     "config/glider/bonuses.json"
   ],
   "translations": [
-    "translation/english.json"
+    "translation/english.json",
+    "config/devourer/english.json"
   ],
   "conflicts": [
     "glider",
-    "gliderlab"
+    "gliderlab",
+    "devourer"
   ],
   "softDepends": [
-    "hota.gamebalance.heroes"
+    "hota.gamebalance.heroes",
+    "hota.gamebalance.creatures",
+    "hota.factory.bonuses icons"
   ],
   "heroes": [
     "config/glider/lostFactoryHeroes.json"
+  ],
+  "changelog": {
+    "1.1.0": [
+      "Added Devourer and Copperjaw as the alternative tier VII line, the Gantry assembly works and the Copperjaw puzzle. Choose one tier VII line per Factory town."
+    ]
+  },
+  "screenshots": [
+    "screenshots/Glider-Studio.png",
+    "screenshots/Sapper-Glider-Studio.png",
+    "screenshots/Glider-EN.png",
+    "screenshots/Sapper-Glider-EN.png",
+    "screenshots/Glider-RU.png",
+    "screenshots/Sapper-Glider-RU.png",
+    "screenshots/Sapper-Glider-Chokepoint.png",
+    "screenshots/Lost-Factory-Devourer-Reveal.png",
+    "screenshots/Lost-Factory-Copperjaw-Reveal.png",
+    "screenshots/Devourer-Studio.png",
+    "screenshots/Copperjaw-Studio.png",
+    "screenshots/Devourer-EN.png",
+    "screenshots/Copperjaw-EN.png",
+    "screenshots/Devourer-RU.png",
+    "screenshots/Copperjaw-RU.png",
+    "screenshots/Combined-Battle.png"
   ]
 }

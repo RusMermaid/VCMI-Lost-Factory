@@ -1,0 +1,64 @@
+{
+  "images": {
+    "Copper-patina.png": "af254c06bc95fb2a0eebd7019b9c513c3ef4e3182f0a6bd41fe7260abdfc3471",
+    "Planished-metal.png": "b824937edc40a55b85befea5455d64ca577e737428a2450da34970c204a61cb0",
+    "Raised-sheet.png": "608167baeeabfca26158c8b3b817e3c5b94a23a4b8ed1071a8a0cf4c5d52e5de",
+    "Sand-casting.png": "0e614372ab0c2033363ef2658147d9bfd9af2c34ec1eae02d5477c906411c131"
+  },
+  "scenes": {
+    "MineGuard": {
+      "camera": "Reveal",
+      "objects": 27,
+      "vertices": 4532,
+      "materials": [
+        "02   |   Blackened metal",
+        "05   |   Hardened silver tooth",
+        "06   |   Raised copper",
+        "07   |   Annealed copper",
+        "09   |   Yellow gold",
+        "10   |   Blackened gilding",
+        "12   |   Burnished bronze",
+        "15d  |   Arc mantle",
+        "Amber inlay",
+        "Amber rim",
+        "Clinker",
+        "Gilt top",
+        "Sable",
+        "Steelblue",
+        "Vitreous blue"
+      ],
+      "layers": [
+        "00   Motion controls",
+        "01  Edge and enamel",
+        "02  Ground sigil",
+        "95   Workshop softboxes",
+        "96   Cameras"
+      ]
+    },
+    "valve": {
+      "camera": "Reveal.001",
+      "objects": 36,
+      "vertices": 9930,
+      "materials": [
+        "01   |   Furnace black",
+        "02   |   Blackened metal.001",
+        "03   |   Cool silver steel",
+        "04   |   Silver piston rods",
+        "06   |   Raised copper.001",
+        "08   |   Rolled copper lip",
+        "09   |   Yellow gold.001",
+        "10   |   Blackened gilding.001",
+        "13b  |   Polished black metal"
+      ],
+      "layers": [
+        "00   Motion controls.001",
+        "01   Return pipe and flanges",
+        "02   Cast iron handwheel",
+        "03   Sprung outlet",
+        "95   Workshop softboxes.001",
+        "96   Cameras.001"
+      ]
+    }
+  },
+  "sha256": "16fd3c6b130d06178078f9570dea7e94151a479cc42ebdddb7f01834f528d014"
+}

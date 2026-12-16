@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data: blob:;script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>Copperjaw · The Factory puzzle</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141211;color:#efdebc;font:16px/1.5 system-ui,Arial,sans-serif;--gold:#e1b26b;--line:#5d4832}main{width:min(1072px,calc(100% - 56px));margin:auto;padding:20px 0}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:11px}
+header{padding-bottom:16px;border-bottom:1px solid var(--line)}b{letter-spacing:2.2px;text-transform:uppercase;color:var(--gold);font-size:12px}button{font:inherit;font-size:14px;cursor:pointer;color:#f4e1c0;border-radius:3px;border:1px solid #6f5233;background:#2b211a;padding:9px 13px;touch-action:manipulation}button:disabled{opacity:.4;cursor:default}button:enabled:hover,button[aria-pressed=true]{border-color:#eeb970;background:#573920;color:#ffe1a5}button:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #ffa44e;outline-offset:3px}
+article{display:grid;grid-template-columns:minmax(0,592px) minmax(295px,1fr);gap:clamp(26px,4vw,54px);align-items:start;margin:32px auto}
+#art{align-self:center;text-align:center}canvas{display:block;width:100%;height:auto;image-rendering:pixelated;background:#271e1a;outline:1px solid #886643;outline-offset:4px;touch-action:manipulation}canvas.allow{cursor:pointer}figcaption{margin-top:15px;font-size:13px;min-height:20px;color:#c3a98c}
+#right{display:grid;gap:14px}h1{margin:0 0 7px;font:normal clamp(31px,4vw,52px)/1.04 Georgia,serif;letter-spacing:-.75px;color:#fcf1da}p{font-size:15px;margin:0;color:#cdbba4}#head{margin:0 0 8px}
+.options,.cuts{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cuts{grid-template-columns:repeat(3,1fr)}.cuts button{display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:7px 2px;text-align:center}
+.icon{width:80px;height:84px;overflow:hidden;position:relative;background:none;image-rendering:pixelated;outline:none}
+nav{height:auto;display:flex;align-items:center;justify-content:space-between;gap:8px}#count{font:normal 24px Georgia,serif;color:#fad295;min-width:82px;text-align:right;font-variant-numeric:tabular-nums}#scrub{min-width:45px;flex:1;accent-color:#dfa455;width:100%;cursor:pointer}
+hr{border:0;border-top:1px solid var(--line);margin:3px 0 2px}#status{min-height:46px;font-size:14px;color:#d6c8ae}#show{color:#241813;background:#e3b26f;font-weight:650;flex:1}footer{font-size:12px;color:#b19b83;border-top:1px solid var(--line);padding-top:13px;flex-wrap:wrap}
+@media(max-width:950px){main{max-width:610px;width:calc(100% - 34px);padding:12px 0}article{grid-template-columns:1fr;gap:19px;margin-top:22px}h1{font-size:36px}#right{gap:12px}#status{min-height:0}header b{font-size:10px;letter-spacing:1.1px}footer{line-height:1.25}#title{font-size:32px}button{min-height:43px;padding:7px}#art{max-width:592px;margin:auto;width:100%}}
+</style>
+</head><body><main><header><b>RUSMERMAID　/　FACTORY　7B</b><button id="language">Русский</button></header>
+<article><div id="art"><canvas width="592" height="544" id="board" tabindex="0"></canvas><figcaption id="caption"></figcaption></div>
+<div id="right"><div><b id="series"></b><h1 id="title"></h1><p id="info"></p></div>
+<div class="options"><button id="artwork"></button><button id="game"></button></div>
+<div><div class="row"><b id="mode"></b><span id="count"></span></div>
+<nav><button id="prev" title="Previous">−</button><input id="scrub" type="range" value="0" min="0" max="50"><button id="next" title="Next">+</button></nav></div>
+<p id="status" aria-live="polite"></p>
+<div class="row"><button id="show"></button><button id="focus"></button><button id="save">PNG ↓</button></div>
+<hr><div class="row"><b id="split"></b></div>
+<div class="cuts" id="tiles"></div>
+</div></article><footer><span id="credits"></span><span>VCMI 1.8　/　0.16.2</span></footer></main>
+<script>
+const pack=/*DATA*/;
+const $=id=>document.getElementById(id),w=592,h=544,ids=new Uint8Array(w*h);
+const raw=atob(pack.mask);let cursor=0;
+for(let i=0;i<raw.length;i+=3){
+ const n=raw.charCodeAt(i),len=raw.charCodeAt(i+1)+raw.charCodeAt(i+2)*256;
+ if(!len||n>=50||cursor+len>w*h)throw Error("Shape");
+ ids.fill(n,cursor,cursor+len);cursor+=len;
+}
+if(cursor!==w*h)throw Error("Coverage");
+const board=$("board"),ctx=board.getContext("2d"),hidden=new Set();
+const order=Array.from({length:50},(_,i)=>i).sort((a,b)=>pack.map[a]-pack.map[b]||a-b);
+const parts=[48,49,47],action=[45,43,48];
+const native=document.createElement("canvas");native.width=w;native.height=h;const pen=native.getContext("2d",{willReadFrequently:true});
+let en=true,game=false,detail=false,steps=0,custom=false,ink,land,front,back,output;
+const label=(a,b)=>en?a:b,put=(s,t)=>$(s).textContent=t;
+function word(i){return label(["Crane","Jaws","Chassis"][i],["Кран","Челюсти","Корпус"][i])}
+function mode(n){
+ steps=Math.max(0,Math.min(game?48:50,n));custom=false;hidden.clear();
+ for(let i=0;i<50;i++)if(game?pack.map[i]<steps:i<steps)hidden.add(game?i:order[i]);
+ paint();
+}
+function switchView(v){game=v;mode(0)}
+function removePart(id){
+ if(game)return;
+ if(hidden.has(id))hidden.delete(id);else hidden.add(id);
+ steps=hidden.size;custom=true;paint();
+}
+function paint(){
+ if(!output)return;
+ const pixels=new Uint32Array(output.data.buffer);
+ for(let i=0;i<pixels.length;i++)pixels[i]=hidden.has(ids[i])?back[i]:front[i];
+ pen.putImageData(output,0,0);ctx.imageSmoothingEnabled=false;
+ if(detail)ctx.drawImage(native,257,207,148,136,0,0,w,h);
+ else ctx.drawImage(native,0,0);
+ board.className=game?"":"allow";
+ let max=game?48:50;
+ $("scrub").max=max;$("scrub").value=steps;$("prev").disabled=!steps;$("next").disabled=steps===max;
+ put("count",steps+" / "+max);
+ $("artwork").setAttribute("aria-pressed",String(!game));$("game").setAttribute("aria-pressed",String(game));
+ let message=game?label("Two pairs of background pieces clear together. Each part of Copperjaw has its own step.","Две пары фоновых деталей исчезают попарно. Части медночелюста открываются раздельно."):
+ label("Click any piece to lift it. Click the empty space to put it back. The slider follows the full sequence.","Щёлкните по фрагменту, чтобы снять его. Повторный щелчок вернёт его на место. Ползунок задаёт порядок.");
+ if(steps===max)message=label("The terrain and Grail marker match the final in-game screen.","Видны местность и метка Грааля, как в финальном кадре игры.");
+ else if(game&&steps===43)message=label("The jaws and the eye have lifted. The lantern still hangs over the street.","Челюсти и глаз уже сняты. Фонарь всё ещё висит над улицей.");
+ else if(game&&steps===45)message=label("The crane and lantern are gone. The two steam pipes belong to the rear mechanism.","Кран и фонарь сняты. Обе паровые трубы остаются на корпусе.");
+ else if(game&&steps===47)message=label("The rear mechanism is the last piece. Its edge follows the machine’s back.","Остался корпус. Его край повторяет контур спины машины.");
+ put("status",message);
+ put("caption",detail?label("Hinge and jaw detail · 4×","Шарнир и челюсти · 4×"):label("Factory puzzle · 592 × 544","Загадка Фабрики · 592 × 544"));
+ for(const [i,id]of parts.entries()){
+   const b=$("piece"+id);
+   b.setAttribute("aria-pressed",String(game?steps===action[i]:hidden.has(id)));
+   b.lastElementChild.textContent=word(i)+(game?" · "+action[i]:"");
+   b.title=game?label("Go to step ","Перейти к шагу ")+action[i]:label("Toggle ","Снять или вернуть ")+word(i);
+ }
+}
+function labels(){
+ document.documentElement.lang=en?"en":"ru";
+ put("series",label("The Factory puzzle","Загадка Фабрики"));put("title",label("Copperjaw","Медночелюст"));
+ put("info",label("The lantern crane, the jaws and the boiler lift away separately. Try the drawing or replay the 48 visits from the game.","Кран с фонарём, челюсти и котёл снимаются по отдельности. Откройте рисунок или повторите 48 посещений в игре."));
+ put("artwork",label("50 pieces","50 фрагментов"));put("game",label("48 game steps","48 этапов игры"));
+ put("mode",game?label("Obelisks visited","Обелисков посещено"):label("Pieces lifted","Снято фрагментов"));
+ put("show",label("Restore all","Вернуть всё"));put("focus",detail?label("Full map","Вся карта"):label("Zoom 4×","Увеличить"));
+ put("split",game?label("Jump to a reveal","Перейти к этапу"):label("Lift a section","Снять деталь"));
+ put("language",en?"Русский":"English");put("credits",label("Original scene · HotA team　/　Private fan artwork for RusMermaid","Оригинал · команда HotA　/　Частная работа для RusMermaid"));
+ $("scrub").setAttribute("aria-label",$("mode").textContent);board.setAttribute("aria-label",label("Factory puzzle. Use left or right to change steps.","Карта-загадка. Переключайте шаги стрелками влево и вправо."));
+ $("prev").title=label("Previous","Назад");$("next").title=label("Next","Далее");$("save").title=label("Download full board","Скачать карту");
+ paint()
+}
+async function draw(){
+ const read=async (src,x)=>{let m=new Image();m.src=src;await m.decode();pen.drawImage(m,-x,-x);return pen.getImageData(0,0,w,h)};
+ ink=await read(pack.ink,0);land=await read(pack.end,8);
+ front=new Uint32Array(ink.data.buffer);back=new Uint32Array(land.data.buffer);output=pen.createImageData(w,h);
+ for(const [i,id]of parts.entries()){
+    const b=document.createElement("button");b.id="piece"+id;
+    const thumb=document.createElement("canvas");thumb.width=80;thumb.height=84;thumb.className="icon";
+    const view=thumb.getContext("2d");view.imageSmoothingEnabled=true;view.imageSmoothingQuality="high";
+    const temp=pen.createImageData(w,h),arr=new Uint32Array(temp.data.buffer);
+    let X=w,Y=h,R=0,B=0;
+    for(let j=0;j<ids.length;j++)if(ids[j]===id){arr[j]=front[j];let x=j%w,y=Math.floor(j/w);X=Math.min(X,x);Y=Math.min(Y,y);R=Math.max(R,x);B=Math.max(B,y)}
+    pen.putImageData(temp,0,0);
+    let a=R-X+1,c=B-Y+1,z=Math.min(74/a,77/c);
+    view.drawImage(native,X,Y,a,c,Math.round(40-a*z/2),Math.round(42-c*z/2),Math.round(a*z),Math.round(c*z));
+    b.append(thumb,document.createElement("span"));b.onclick=()=>game?mode(action[i]):removePart(id);$("tiles").append(b);
+ }
+ $("prev").onclick=()=>mode(steps-1);$("next").onclick=()=>mode(steps+1);
+ $("scrub").oninput=e=>mode(+e.target.value);$("show").onclick=()=>mode(0);
+ $("artwork").onclick=()=>{switchView(false);labels()};$("game").onclick=()=>{switchView(true);labels()};
+ $("language").onclick=()=>{en=!en;labels()};$("focus").onclick=()=>{detail=!detail;labels()};
+ board.onclick=e=>{const r=board.getBoundingClientRect(),x=(e.clientX-r.x)/r.width,y=(e.clientY-r.y)/r.height;
+    const px=Math.floor(detail?257+x*148:x*w),py=Math.floor(detail?207+y*136:y*h);
+    if(px>=0&&px<w&&py>=0&&py<h)removePart(ids[py*w+px]);};
+ board.onkeydown=e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();mode(steps+(e.key==="ArrowRight"?1:-1))}};
+ $("save").onclick=()=>{const a=document.createElement("a");a.download="Copperjaw-"+(game?"visit-":"piece-")+steps+".png";a.href=native.toDataURL("image/png");a.click()};
+ labels();mode(0);window.ready=1;
+}
+draw();
+</script></body></html>

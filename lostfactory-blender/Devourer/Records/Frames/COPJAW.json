@@ -1,0 +1,7671 @@
+{
+ "definition": "COPJAW.def",
+ "unit": "Copperjaw",
+ "draft": false,
+ "signature": [
+  66,
+  450,
+  400
+ ],
+ "source_count": 237,
+ "palette_sha256": "ee40c7c7d633a7ec6b8c6296084b5a9cb3b30c47322e78200d154ad6bc9b6aaa",
+ "def_sha256": "ac4e5aa109e7d97207ddb16841369125956577f41e369a8f23ab852a74866b16",
+ "unique_views": 221,
+ "perceptual_error": [
+  0.0,
+  0.01861,
+  0.03217,
+  0.12298
+ ],
+ "frames": [
+  {
+   "group": 0,
+   "cel": 0,
+   "clip": "Walk",
+   "name": "BC00000.PCX",
+   "indices_sha256": "51e5f885081b17187cfafac0c68039c3d77746c2fa4aa6bf1fc3821a375444d5",
+   "frame": 55,
+   "plate": "c6477934cebd8cb0ccb8d9559a3d78a60cbdeb0482ef356b038e61a657efa117",
+   "projection": "bce37668616e369282ab5676d77caffae626d0b9028e9f16446c90b3e3b54064",
+   "bounds": [
+    172,
+    161,
+    263,
+    263
+   ],
+   "pixels": 4411,
+   "gold_pixels": 1150,
+   "copper_pixels": 1090,
+   "eyes": 1,
+   "steam": 169,
+   "light_W": 58.0,
+   "lamp": [
+    259.002,
+    189.728
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 1,
+   "clip": "Walk",
+   "name": "BC00001.PCX",
+   "indices_sha256": "554f058ca7feda68a314bbf5d0b36a7968fb6497152a5733089be6c9dd7d0320",
+   "frame": 57,
+   "plate": "4373c21daf25352fbc4177dad5f7e2eb98f45cc6a6969a338debab578b0faad3",
+   "projection": "9dd88f169de05fa00c3e6c445a0de483a019fb3284e6f8b4b640d30b822cb10c",
+   "bounds": [
+    180,
+    163,
+    268,
+    263
+   ],
+   "pixels": 4430,
+   "gold_pixels": 1170,
+   "copper_pixels": 1073,
+   "eyes": 1,
+   "steam": 182,
+   "light_W": 59.931,
+   "lamp": [
+    258.023,
+    191.494
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 2,
+   "clip": "Walk",
+   "name": "BC00002.PCX",
+   "indices_sha256": "c9da4235c7888a0148c5e8fa0b3e30fdcd560b1837391fcb909a6fe5c6ed779f",
+   "frame": 59,
+   "plate": "d102e7ab33c6d1cc6c218f7d58361f17e778135318c805a21a18add1e4e944e6",
+   "projection": "72df65f10e3afd39323169e972f3d62565fbfbfe4431d08c751f96c5513c28f0",
+   "bounds": [
+    175,
+    161,
+    259,
+    260
+   ],
+   "pixels": 4391,
+   "gold_pixels": 1125,
+   "copper_pixels": 1077,
+   "eyes": 1,
+   "steam": 164,
+   "light_W": 56.807,
+   "lamp": [
+    254.602,
+    188.43
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 3,
+   "clip": "Walk",
+   "name": "BC00003.PCX",
+   "indices_sha256": "cd7b66f22f87e7253e0906c310c581480657a51700e688dd27a90bdccd0a7244",
+   "frame": 61,
+   "plate": "a6c54169f0740fbdeecd56bbfdecac79dfa3458b7031ff85f8ffaf7e3b8ebf8a",
+   "projection": "5571086886bcae21f83613cf51e0ec42f0849aceb648ccb5f00939e295c3c7af",
+   "bounds": [
+    173,
+    162,
+    262,
+    259
+   ],
+   "pixels": 4305,
+   "gold_pixels": 1136,
+   "copper_pixels": 1034,
+   "eyes": 1,
+   "steam": 176,
+   "light_W": 56.807,
+   "lamp": [
+    258.001,
+    190.148
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 4,
+   "clip": "Walk",
+   "name": "BC00004.PCX",
+   "indices_sha256": "1054fc05d0fd01e901a2d50a1ffd5bce58acbd6832f408e34cc265b1e344fe30",
+   "frame": 63,
+   "plate": "1ec960ccc08df6aed471fd2521a0ebef957574e4152c48649c2f6b228f98ef2c",
+   "projection": "6594bd728ecfef6f2075eae8ef9ab96373a9f2ba1b0bbd22a7d57cfb76ed4d28",
+   "bounds": [
+    170,
+    162,
+    260,
+    263
+   ],
+   "pixels": 4309,
+   "gold_pixels": 1166,
+   "copper_pixels": 1061,
+   "eyes": 1,
+   "steam": 172,
+   "light_W": 59.931,
+   "lamp": [
+    255.549,
+    189.014
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 5,
+   "clip": "Walk",
+   "name": "BC00005.PCX",
+   "indices_sha256": "57df0f088ae41e19fd7b95ff39af7e9a4c0f6f23fcc6428c610def9fb949e160",
+   "frame": 65,
+   "plate": "7c4d0cea16fd6624a2dd9413cd6827a060f909d698180dde847242de2560e724",
+   "projection": "d4ecc5baddbcb8538d0425c6906387226faf0987308bc9c20a887464c00fa06e",
+   "bounds": [
+    172,
+    161,
+    261,
+    263
+   ],
+   "pixels": 4419,
+   "gold_pixels": 1145,
+   "copper_pixels": 1092,
+   "eyes": 1,
+   "steam": 185,
+   "light_W": 58.0,
+   "lamp": [
+    256.484,
+    189.74
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 6,
+   "clip": "Walk",
+   "name": "BC00006.PCX",
+   "indices_sha256": "2871b95c8d2eab9b4750a6cc6ac25db80798c17a8222d038572cb3fec383236b",
+   "frame": 67,
+   "plate": "cbd9026e572b7e5a2c925622ef96384af0a38ea6b066b1740d351588b59ee8d1",
+   "projection": "c9ccd19530acfc1f4e07da212caa6d2cc002aa530c853ac4d34374fbe8cb58af",
+   "bounds": [
+    180,
+    163,
+    268,
+    263
+   ],
+   "pixels": 4427,
+   "gold_pixels": 1174,
+   "copper_pixels": 1071,
+   "eyes": 1,
+   "steam": 172,
+   "light_W": 56.069,
+   "lamp": [
+    257.604,
+    191.488
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 7,
+   "clip": "Walk",
+   "name": "BC00007.PCX",
+   "indices_sha256": "ec2826287ec3037329d8c0284dc45e59024c49b68ec84274f689e0ecf85da7a4",
+   "frame": 69,
+   "plate": "dceae8fcf280e26c1230da18d822f7bbcfa19c43d0f84a5922485b2a246098a3",
+   "projection": "df2b4cb986b385f30e04ca559fd1b2679241d489fcffc2f46f1efe9cd738b91a",
+   "bounds": [
+    175,
+    161,
+    261,
+    260
+   ],
+   "pixels": 4394,
+   "gold_pixels": 1124,
+   "copper_pixels": 1081,
+   "eyes": 1,
+   "steam": 182,
+   "light_W": 59.193,
+   "lamp": [
+    256.777,
+    188.539
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 8,
+   "clip": "Walk",
+   "name": "BC00008.PCX",
+   "indices_sha256": "388c8744ec67cc058694a642507ee829a690a7fb2355fdcb3aa7e34ae4a7ded8",
+   "frame": 71,
+   "plate": "86be122998b0ee50cef10a966094f3194c63e543255fe070e148590d7f59b430",
+   "projection": "3a3f61a5c1a777403571afd320260389437bf2146f03a439a2c21927ac101803",
+   "bounds": [
+    173,
+    162,
+    266,
+    259
+   ],
+   "pixels": 4303,
+   "gold_pixels": 1142,
+   "copper_pixels": 1036,
+   "eyes": 1,
+   "steam": 175,
+   "light_W": 59.193,
+   "lamp": [
+    261.808,
+    190.376
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 9,
+   "clip": "Walk",
+   "name": "BC00009.PCX",
+   "indices_sha256": "cb90d28152a5e7a660d7c729114eb307a771ce023d220ab557b09e62cfe22aa0",
+   "frame": 73,
+   "plate": "3813838e373c0edc53985c7d3c6eafe82c464a620086957f9ddd45748445bc92",
+   "projection": "cea8fd62dad78f5675ffdb270087a102eb94372e414f472c8ba8d5ae73a848ab",
+   "bounds": [
+    170,
+    162,
+    263,
+    263
+   ],
+   "pixels": 4321,
+   "gold_pixels": 1172,
+   "copper_pixels": 1057,
+   "eyes": 1,
+   "steam": 189,
+   "light_W": 56.069,
+   "lamp": [
+    259.275,
+    189.072
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 0,
+   "clip": "Inspect",
+   "name": "BC01000.PCX",
+   "indices_sha256": "8d6c199e6ad3fe322a27fceea00e2e9ddf552bc9698258c6b62c45ae30326bdf",
+   "frame": 25,
+   "plate": "5e8de8728a8ce634513beac9ea28b1ef133f2c6c3832e4768a4ff735b3fbdee3",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4422,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 212,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ],
+   "relief_pass": "063985522e7014744c74d195818cb9b714e95b9b54dfda4d4014c63631d55119",
+   "relief_pixels": 60,
+   "plume_bounds": [
+    197,
+    152,
+    205,
+    177
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 1,
+   "clip": "Inspect",
+   "name": "BC01001.PCX",
+   "indices_sha256": "700e5586041e0853a4e8893471a82a8deb401b634ebda1232a4272e794a9eb03",
+   "frame": 26,
+   "plate": "d1b16c64454fe07c8316adf62e8fdeb2969f855c7c2049531aff38968d8e72c4",
+   "projection": "d4381ec0d214956cb6c10477250b8f9325dc6e4171379f34d478edc9775a18eb",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4559,
+   "gold_pixels": 1144,
+   "copper_pixels": 1056,
+   "eyes": 1,
+   "steam": 360,
+   "light_W": 59.642,
+   "lamp": [
+    258.172,
+    193.134
+   ],
+   "relief_pass": "2ee1135bf5572c9acf57967308e4eb37466b15f907042e70960de76fb6d3e6d1",
+   "relief_pixels": 194,
+   "plume_bounds": [
+    193,
+    133,
+    205,
+    177
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 2,
+   "clip": "Inspect",
+   "name": "BC01002.PCX",
+   "indices_sha256": "b17fe0dc08f15a36df7f147ed26454b4eba2f61cde40a99a77f20a05005a26ff",
+   "frame": 27,
+   "plate": "b5e849167f190ca3677f711dc66721f756e4fa38e99ea2fec4593041bb145476",
+   "projection": "bc6c57430e53bab1ce3923b0d64276c22a34a7b5ab8888eda64ecbba5dd040cb",
+   "bounds": [
+    172,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4759,
+   "gold_pixels": 1163,
+   "copper_pixels": 1068,
+   "eyes": 1,
+   "steam": 585,
+   "light_W": 59.931,
+   "lamp": [
+    258.145,
+    193.182
+   ],
+   "relief_pass": "9d55a85e0b5acb7c949c08caa81a35dd026d10ebc60ad5494c4b3bae7f7aedc9",
+   "relief_pixels": 425,
+   "plume_bounds": [
+    188,
+    117,
+    206,
+    187
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 3,
+   "clip": "Inspect",
+   "name": "BC01003.PCX",
+   "indices_sha256": "a416f3f79b0958eae1ef97be4a5acbafc749f88645251348b5a32adf8e7c040b",
+   "frame": 28,
+   "plate": "a9e7b2109d6439fdda4a98d756217a38281b9c754719f3cdec7553b38b175b68",
+   "projection": "2e657328c18bc12a12f3cc6d830e26109b52c752f442628d580014c338314260",
+   "bounds": [
+    172,
+    165,
+    262,
+    263
+   ],
+   "pixels": 5037,
+   "gold_pixels": 1143,
+   "copper_pixels": 1076,
+   "eyes": 1,
+   "steam": 877,
+   "light_W": 58.627,
+   "lamp": [
+    257.769,
+    193.146
+   ],
+   "relief_pass": "9ce33a54ae8b6774d8441cd4f6285b297ef44be81a6504b525b07984974e1da3",
+   "relief_pixels": 729,
+   "plume_bounds": [
+    183,
+    103,
+    206,
+    187
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 4,
+   "clip": "Inspect",
+   "name": "BC01004.PCX",
+   "indices_sha256": "5a4e2ca7f509487341856fe40c13ba8db56c8e048f37183f45b1b6a839eb97fe",
+   "frame": 29,
+   "plate": "0aa5f983033cbf2b9cf289b00e3008a0ed9b5cbc2039bf88b4c7a8b6f111ffae",
+   "projection": "8cc21192cfbadf74fe5325a85476685475d98ee668bdb17dfff8d745e01780c1",
+   "bounds": [
+    172,
+    165,
+    261,
+    263
+   ],
+   "pixels": 5274,
+   "gold_pixels": 1134,
+   "copper_pixels": 1068,
+   "eyes": 1,
+   "steam": 1148,
+   "light_W": 56.807,
+   "lamp": [
+    256.812,
+    193.025
+   ],
+   "relief_pass": "475c4fb3a0b16a8ad5b799b6273252330b230386dc307001e6b5bd5787b0eede",
+   "relief_pixels": 1004,
+   "plume_bounds": [
+    182,
+    93,
+    210,
+    187
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 5,
+   "clip": "Inspect",
+   "name": "BC01005.PCX",
+   "indices_sha256": "1d409be0c9a620f694fb765400964b8883407b0a335885b4bf8f3c80965b35b2",
+   "frame": 30,
+   "plate": "57af51a44e0a0fdbcde7630ad5a5a920c450f1c2c544b36f1fc0bdf4a99f332a",
+   "projection": "4cdcea1da655675f9ca6cac5200bcc39a0f4c31850c51452735d43f4d7a9c084",
+   "bounds": [
+    172,
+    165,
+    259,
+    263
+   ],
+   "pixels": 5504,
+   "gold_pixels": 1116,
+   "copper_pixels": 1084,
+   "eyes": 1,
+   "steam": 1427,
+   "light_W": 55.97,
+   "lamp": [
+    255.216,
+    192.784
+   ],
+   "relief_pass": "3d1adf99bb442cf109feb26f33cdd4c08596bb984bd54840c6b2b3e9255b877e",
+   "relief_pixels": 1268,
+   "plume_bounds": [
+    178,
+    82,
+    208,
+    188
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 6,
+   "clip": "Inspect",
+   "name": "BC01006.PCX",
+   "indices_sha256": "c0a3d687186af0b79cc87c19f9cbcf452c58e808bf664512eaf8502267b7eae1",
+   "frame": 31,
+   "plate": "2144ec2f19c4d159bb701d5e4693dde5ca19611db25976a36b09bad61b79fce2",
+   "projection": "83d67cefda900f892551c5b5a1f587b06eafcd22439146b7d46a564b95908e62",
+   "bounds": [
+    172,
+    165,
+    257,
+    263
+   ],
+   "pixels": 5615,
+   "gold_pixels": 1130,
+   "copper_pixels": 1080,
+   "eyes": 1,
+   "steam": 1553,
+   "light_W": 56.807,
+   "lamp": [
+    253.212,
+    192.31
+   ],
+   "relief_pass": "532cc7cfe94c1ba9bad5e5576e22628900dc1f30d0eb709658078efe310e092b",
+   "relief_pixels": 1392,
+   "plume_bounds": [
+    177,
+    82,
+    207,
+    187
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 7,
+   "clip": "Inspect",
+   "name": "BC01007.PCX",
+   "indices_sha256": "c032c9eb05460d3a6fe1af05c397d6eff523d383764ee02dd47f82b83788b748",
+   "frame": 32,
+   "plate": "7eb60bdcd7bffbff0619f2899173e879e96f58abc0c37a44768569d7f3d51075",
+   "projection": "4e83643a4dde5c4a8a8aafd99d5bb0339f8934e3c04b0d9035f9eb9ffc46c359",
+   "bounds": [
+    172,
+    164,
+    257,
+    263
+   ],
+   "pixels": 5658,
+   "gold_pixels": 1104,
+   "copper_pixels": 1071,
+   "eyes": 1,
+   "steam": 1604,
+   "light_W": 58.627,
+   "lamp": [
+    251.296,
+    191.513
+   ],
+   "relief_pass": "58301d68c8c41917c16aade34581749b5958303626df0641243e48054ded97a2",
+   "relief_pixels": 1451,
+   "plume_bounds": [
+    177,
+    77,
+    207,
+    187
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 8,
+   "clip": "Inspect",
+   "name": "BC01008.PCX",
+   "indices_sha256": "e5635950bd30c0540f604ad4282589d1137dc60862713ae4ba27d1fb5b9a8e25",
+   "frame": 33,
+   "plate": "f8a7d9fb1187ed26bd13ba9dd9a0bb37302b139e9a5f2fe99249679260eb821e",
+   "projection": "6e58d5b3154616d43c2d9380c71720361ea569bff2fc0b31ef905e826e68ce48",
+   "bounds": [
+    172,
+    164,
+    257,
+    263
+   ],
+   "pixels": 5695,
+   "gold_pixels": 1107,
+   "copper_pixels": 1079,
+   "eyes": 1,
+   "steam": 1590,
+   "light_W": 59.931,
+   "lamp": [
+    250.041,
+    190.419
+   ],
+   "relief_pass": "d1d7676f4cc3840cf6cb62b277407b58642eaecac413fa5bfc4605772876f1e3",
+   "relief_pixels": 1437,
+   "plume_bounds": [
+    179,
+    80,
+    208,
+    186
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 9,
+   "clip": "Inspect",
+   "name": "BC01009.PCX",
+   "indices_sha256": "ca0cc04cd1068e52ac69617f0003d62b8360831f236c17442c59105fe8309911",
+   "frame": 34,
+   "plate": "64cd3326bf4849f03ba1cf81093b71e8e8fffe0c4754a08f358bf6a52b723734",
+   "projection": "5e6bfe95ef197337fb508b0332529b2e179821efdde530cac944c728b38650ce",
+   "bounds": [
+    173,
+    163,
+    257,
+    263
+   ],
+   "pixels": 5717,
+   "gold_pixels": 1110,
+   "copper_pixels": 1050,
+   "eyes": 1,
+   "steam": 1580,
+   "light_W": 59.642,
+   "lamp": [
+    249.835,
+    189.34
+   ],
+   "relief_pass": "3250d759bb9bc8fc8ffd8b2bece5f95b3dc6d102049d9970ce87e33dfc5305f9",
+   "relief_pixels": 1418,
+   "plume_bounds": [
+    178,
+    81,
+    208,
+    184
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 10,
+   "clip": "Inspect",
+   "name": "BC01010.PCX",
+   "indices_sha256": "f550f926927f14a0c6dd43fb0aafd6aa8cb9c26859859f5f8b07d5701ec95997",
+   "frame": 35,
+   "plate": "6f87ed613a0e6a36fe9b37d7a8af73c29952d16c109b70eb7791d8f9305199b5",
+   "projection": "44be5b635fffd48e02f4eec51071e3e17ec762cc6be9c6c03620b003c1b1a99c",
+   "bounds": [
+    173,
+    162,
+    257,
+    263
+   ],
+   "pixels": 5760,
+   "gold_pixels": 1085,
+   "copper_pixels": 1036,
+   "eyes": 1,
+   "steam": 1597,
+   "light_W": 58.0,
+   "lamp": [
+    250.732,
+    188.532
+   ],
+   "relief_pass": "c55a3091f223230f94180aa6d0e37b121c9973f2d013ca8d797b56bd638533d9",
+   "relief_pixels": 1427,
+   "plume_bounds": [
+    178,
+    82,
+    208,
+    184
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 11,
+   "clip": "Inspect",
+   "name": "BC01011.PCX",
+   "indices_sha256": "d4aa5f8639572d122898cd36f920d9cff03b5ad07539c33f7ce6da75b0558fdb",
+   "frame": 36,
+   "plate": "945915d44c0fd5bcbf517406f77b82d4d95d8d7d351fca2e721c16bff15e93b3",
+   "projection": "0404c1605a812a0cf81652ef31da82e3a2b079ab6af6500f06e853e3b32befde",
+   "bounds": [
+    173,
+    161,
+    256,
+    263
+   ],
+   "pixels": 5803,
+   "gold_pixels": 1105,
+   "copper_pixels": 1018,
+   "eyes": 1,
+   "steam": 1614,
+   "light_W": 56.358,
+   "lamp": [
+    252.348,
+    188.119
+   ],
+   "relief_pass": "4981ba48a7697ffb6cf74a9b966afb5de509abeed2a83907074643e703e88738",
+   "relief_pixels": 1453,
+   "plume_bounds": [
+    178,
+    83,
+    207,
+    183
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 12,
+   "clip": "Inspect",
+   "name": "BC01012.PCX",
+   "indices_sha256": "a0bf8a899fbc872d5f4478a349641f51cdb688fe3a353306662bf5ec62db30cd",
+   "frame": 37,
+   "plate": "2019a3c963c5a1b93394c409230fa550579b907f9a5b85caad95d881664fca28",
+   "projection": "1b5f61caf1db6f22a75091cebf6528cd09f25b7ba1baca681bf8c35133d61b53",
+   "bounds": [
+    173,
+    161,
+    258,
+    263
+   ],
+   "pixels": 5738,
+   "gold_pixels": 1091,
+   "copper_pixels": 1032,
+   "eyes": 1,
+   "steam": 1537,
+   "light_W": 56.069,
+   "lamp": [
+    254.063,
+    188.176
+   ],
+   "relief_pass": "bb5658c31d30fc39355beac258a052b0e9a9f5a690f0c47d8a5b2c18522f616d",
+   "relief_pixels": 1381,
+   "plume_bounds": [
+    174,
+    82,
+    205,
+    184
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 13,
+   "clip": "Inspect",
+   "name": "BC01013.PCX",
+   "indices_sha256": "a4061dd93320afb5b5c6d2c2aa4bcd72cfa1b13eb59181fd400d37390c32386b",
+   "frame": 38,
+   "plate": "33deb4f1ef046912523fbee85f5140e1eeb40c15ae8c1533775c9c008d965e91",
+   "projection": "5b3cf29801c956523a71aecf7f65737069fede29e76e3d17be512b6577f26ab4",
+   "bounds": [
+    173,
+    161,
+    260,
+    263
+   ],
+   "pixels": 5557,
+   "gold_pixels": 1103,
+   "copper_pixels": 1020,
+   "eyes": 1,
+   "steam": 1357,
+   "light_W": 57.373,
+   "lamp": [
+    255.542,
+    188.593
+   ],
+   "relief_pass": "9f80f16d376d0d16c38812f02b1a6f1484745f39249973223cdb576feffac132",
+   "relief_pixels": 1187,
+   "plume_bounds": [
+    175,
+    75,
+    204,
+    184
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 14,
+   "clip": "Inspect",
+   "name": "BC01014.PCX",
+   "indices_sha256": "cbd46c5ab569109d6ddef2059082848e37e0e7e32f015b00832e3ec5ba3d1cdc",
+   "frame": 39,
+   "plate": "f4eb199d6bf31c1885fd960a6f7ce2ad4fc8cf334ee91f452a9bd914fea0c102",
+   "projection": "188938e61433b8e68d5b33a411b2e7711fbcc405991bee7e25cde51eee335697",
+   "bounds": [
+    173,
+    162,
+    261,
+    263
+   ],
+   "pixels": 5453,
+   "gold_pixels": 1110,
+   "copper_pixels": 1033,
+   "eyes": 1,
+   "steam": 1237,
+   "light_W": 59.193,
+   "lamp": [
+    256.625,
+    189.279
+   ],
+   "relief_pass": "cd363c38a32cd47b94f47bebeca6dd0275f00ffc1e50610f7df0753a05512845",
+   "relief_pixels": 1060,
+   "plume_bounds": [
+    176,
+    70,
+    205,
+    184
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 15,
+   "clip": "Inspect",
+   "name": "BC01015.PCX",
+   "indices_sha256": "da5f651242153456d149060dca0e443d82010e10d5a76a78ca09d21de30a4ff3",
+   "frame": 40,
+   "plate": "b98318df333ed4efa0d899deb0246bb01967de5672b32002d7ddf7a058f3ec6a",
+   "projection": "fa301e8413b1ec420a0df0b351b48714b29067eaf6b463719c37d9fc6857530a",
+   "bounds": [
+    173,
+    162,
+    261,
+    263
+   ],
+   "pixels": 5412,
+   "gold_pixels": 1120,
+   "copper_pixels": 1029,
+   "eyes": 1,
+   "steam": 1183,
+   "light_W": 60.03,
+   "lamp": [
+    257.247,
+    190.092
+   ],
+   "relief_pass": "12a7f2a64a5d945a4ab89ec0653fc816266594f4f6cb3a2bc3d6c01a6b407bac",
+   "relief_pixels": 1022,
+   "plume_bounds": [
+    172,
+    67,
+    205,
+    184
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 16,
+   "clip": "Inspect",
+   "name": "BC01016.PCX",
+   "indices_sha256": "8bfcb11f12aad8bd937ec54de071c058b2e483827d3e64ebe97a7e9c88199b96",
+   "frame": 41,
+   "plate": "5537ada9e0a24b4bdd74c1f22b747811aed02a4c3186b69e41fe4132dac2e51a",
+   "projection": "d7e55bdd85ffbe9585ddc34d754bef16f69b8566f7498b39074bc4175f9a1a7d",
+   "bounds": [
+    173,
+    163,
+    261,
+    263
+   ],
+   "pixels": 5225,
+   "gold_pixels": 1159,
+   "copper_pixels": 1022,
+   "eyes": 1,
+   "steam": 1005,
+   "light_W": 59.193,
+   "lamp": [
+    257.58,
+    190.873
+   ],
+   "relief_pass": "23f42996c2c26d9c77458700d6f1bfdf0b4a5797a4df8db1ec63f02d5f3bd2f7",
+   "relief_pixels": 840,
+   "plume_bounds": [
+    168,
+    66,
+    206,
+    168
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 17,
+   "clip": "Inspect",
+   "name": "BC01017.PCX",
+   "indices_sha256": "f304eaa722618e25e544d599a41da97be14af987d6c30860d457a8fac8a549c7",
+   "frame": 42,
+   "plate": "6257d1cdb8ee1f0ed705466cfeef258709abe50d44438a3fb8e1d8b8cb98def8",
+   "projection": "d448fd7b7c35f330b43ebdb2800d916df00240e403a9fb984015751ec77f6a9f",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4961,
+   "gold_pixels": 1165,
+   "copper_pixels": 1046,
+   "eyes": 1,
+   "steam": 758,
+   "light_W": 57.373,
+   "lamp": [
+    257.839,
+    191.594
+   ],
+   "relief_pass": "ac6332411e9d8937facdc1363df9d7410c9cf0753f3e9bf08693d6f5705e587c",
+   "relief_pixels": 595,
+   "plume_bounds": [
+    168,
+    57,
+    207,
+    147
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 18,
+   "clip": "Inspect",
+   "name": "BC01018.PCX",
+   "indices_sha256": "f7ba6521b5e0649b01404754748ce46d6ab6371b2e940e2d8571386971d5c4d2",
+   "frame": 43,
+   "plate": "be02e9f95cea68629724891b7524f6f61ef7f2ac4eae15866b95b1dbbcc1f52c",
+   "projection": "61d8bb737d7f16e9b1ccba00f1171a5eefc45972cae60a34738b0df943b181b6",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4756,
+   "gold_pixels": 1167,
+   "copper_pixels": 1063,
+   "eyes": 1,
+   "steam": 556,
+   "light_W": 56.069,
+   "lamp": [
+    257.973,
+    192.341
+   ],
+   "relief_pass": "ac193d0ba36039f66e8f8190a0e8b1cc4ac6898535ef53a82df3a0f4bbc351a7",
+   "relief_pixels": 391,
+   "plume_bounds": [
+    174,
+    48,
+    191,
+    125
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 19,
+   "clip": "Inspect",
+   "name": "BC01019.PCX",
+   "indices_sha256": "51740cbe5a46a2aae37c33f422747e0165c6002db9704f8c5aced3236c869bc2",
+   "frame": 44,
+   "plate": "227ad3c24e9fec7619a4f2e0458dfe0a9234a42d2f71e210230aabc18ce774b7",
+   "projection": "2e3d363fb4ea7ca0bd18edfd4ffd41996c3d8c46b3261a6b957182c78657a4b4",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4475,
+   "gold_pixels": 1173,
+   "copper_pixels": 1040,
+   "eyes": 1,
+   "steam": 266,
+   "light_W": 56.358,
+   "lamp": [
+    258.017,
+    192.9
+   ],
+   "relief_pass": "a95b48c3cfcab56802d2d70f8390bfcadaf0f3e9f25441b3cba25f0a2af171d3",
+   "relief_pixels": 108,
+   "plume_bounds": [
+    175,
+    49,
+    188,
+    101
+   ]
+  },
+  {
+   "group": 1,
+   "cel": 20,
+   "clip": "Inspect",
+   "name": "BC01020.PCX",
+   "indices_sha256": "59c67cc648d393356716f85ce1edcc4f3866c5f806a9dd18f0f89107a97878a8",
+   "frame": 45,
+   "plate": "062a3c118c388ebc99b1338c90527e2fe388e11b3ac5d1c4390b14f0bbe8326e",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ],
+   "relief_pass": "a63eb3f55eabe7953d99415f4a4402511a47243f864b5cb5b94c3fb90943122d"
+  },
+  {
+   "group": 2,
+   "cel": 0,
+   "clip": "Idle",
+   "name": "BC02000.PCX",
+   "indices_sha256": "c828f7d194acc9e936b79545c4a15297b196768fe40c8091e44ff38862d152b2",
+   "frame": 1,
+   "plate": "0e18f3727f1afb4e0a685e8dbac4450507cbe7199207f39c9ee7454e28ee6295",
+   "projection": "5976dc65716078ee98de86dec36a42c0349138f60f4b65a7b57ebc1a21b7dae8",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4365,
+   "gold_pixels": 1151,
+   "copper_pixels": 1040,
+   "eyes": 1,
+   "steam": 155,
+   "light_W": 58.0,
+   "lamp": [
+    258.178,
+    193.063
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 1,
+   "clip": "Idle",
+   "name": "BC02001.PCX",
+   "indices_sha256": "074fcae0922ed49b4755f1253de68b72e817c193233dd21cd9f78f7dbadba246",
+   "frame": 2,
+   "plate": "c1fa85f0bf67793d0ed90c82b8f4e5f3a6ac10843aada83c95e5d9069744cdde",
+   "projection": "f87fa5d3538cbc8c92e5d529d38390d646b17ee7b4a91edc12da307700cfe100",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4357,
+   "gold_pixels": 1155,
+   "copper_pixels": 1036,
+   "eyes": 1,
+   "steam": 159,
+   "light_W": 59.435,
+   "lamp": [
+    257.91,
+    192.921
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 2,
+   "clip": "Idle",
+   "name": "BC02002.PCX",
+   "indices_sha256": "7cfef4ae013592fd5663534fc49625f16bc24225b7e983f40ddbd87bedf71351",
+   "frame": 3,
+   "plate": "181d2714721f75a0bfa8e6787f8a676960b387df332e54309f7befb73c870dad",
+   "projection": "8c9d3a0fdc98ff11d5bf485994c8d641978b9f65e8416d219a2b8819f614802b",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4368,
+   "gold_pixels": 1161,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 161,
+   "light_W": 60.03,
+   "lamp": [
+    257.626,
+    192.728
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 3,
+   "clip": "Idle",
+   "name": "BC02003.PCX",
+   "indices_sha256": "ed11b9f6b048b257a959c03b66050b660a0c6455a7c9eb7bc01c7ac7082f4cae",
+   "frame": 4,
+   "plate": "ee78eab69cc7a15443a3cc6fde425600e64dbf990511b402c9304963069e1993",
+   "projection": "7a72a0a26858614d964e53a1714f77f59a5b2d2ffea420fbf2b55bf6a01cefc6",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4389,
+   "gold_pixels": 1156,
+   "copper_pixels": 1036,
+   "eyes": 1,
+   "steam": 162,
+   "light_W": 59.435,
+   "lamp": [
+    257.337,
+    192.471
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 4,
+   "clip": "Idle",
+   "name": "BC02004.PCX",
+   "indices_sha256": "2c1d8202df7f7ee7a91ae7af4e9379fe8d544fbe224a645d0a69b281564d944c",
+   "frame": 5,
+   "plate": "9bf82d3aa2653c3587e5d3455394b8de81d5aec63050964eb3baec15344c3a70",
+   "projection": "30e143ea9dc597c77abc00df3b12e2a6f1ca6dd86c33f370c315700aa6dcebbc",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4389,
+   "gold_pixels": 1167,
+   "copper_pixels": 1027,
+   "eyes": 1,
+   "steam": 153,
+   "light_W": 58.0,
+   "lamp": [
+    257.061,
+    192.162
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 5,
+   "clip": "Idle",
+   "name": "BC02005.PCX",
+   "indices_sha256": "f0b146a85f8f44a5a7170e0ecf084aef1ee101ebdc154060963cde335c1af765",
+   "frame": 6,
+   "plate": "85f7a9c46a2924342b9fe58120cd0d5cea44386da2dc80f1e1fc2f56bd5b362e",
+   "projection": "d23a6ea895a19e1602112ce0a445b7846bd1ef03621579dd93a66173151a4a16",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4389,
+   "gold_pixels": 1154,
+   "copper_pixels": 1033,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 56.565,
+   "lamp": [
+    256.823,
+    191.841
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 6,
+   "clip": "Idle",
+   "name": "BC02006.PCX",
+   "indices_sha256": "68292defdf09ff2132b9d08689e8e91926f551142e23c30b34e9a258f1adb3d7",
+   "frame": 7,
+   "plate": "90649b57b87879e1cba46d404e80695a1211966baaad353860cfa716e2ad5c72",
+   "projection": "ffa006a9cfe8ccbc9bbb321355bfc340b9b453ab6608d82d38664de60a3f4683",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4371,
+   "gold_pixels": 1163,
+   "copper_pixels": 1027,
+   "eyes": 1,
+   "steam": 159,
+   "light_W": 55.97,
+   "lamp": [
+    256.655,
+    191.563
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 7,
+   "clip": "Idle",
+   "name": "BC02007.PCX",
+   "indices_sha256": "9eafb3ff3d121f92061ecdd5f8c1cc5afefee8ab3d1d06fcaf7a9a5301e84396",
+   "frame": 8,
+   "plate": "884c13e669ec63f128d037854b51ac2b605d7ab208708b269d10167e2ce3292a",
+   "projection": "15aca4a20888cf92c5abeea1174cf0339eb0fd37ad329b6df401ad503d6c764a",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4382,
+   "gold_pixels": 1170,
+   "copper_pixels": 1034,
+   "eyes": 1,
+   "steam": 165,
+   "light_W": 56.565,
+   "lamp": [
+    256.588,
+    191.392
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 8,
+   "clip": "Idle",
+   "name": "BC02008.PCX",
+   "indices_sha256": "398567ef05d8aed5c676bb9cc9d506bd771906686b3fdfb41eec12666b261022",
+   "frame": 9,
+   "plate": "43ffc157695e542aad8428a56c767a2080f5b44d7be128eac34e023d1909d86a",
+   "projection": "09d82714d381385a85095d4091a3373e85db376965fabf7e5787980c6404ef6d",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4369,
+   "gold_pixels": 1159,
+   "copper_pixels": 1037,
+   "eyes": 1,
+   "steam": 159,
+   "light_W": 58.0,
+   "lamp": [
+    256.647,
+    191.381
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 9,
+   "clip": "Idle",
+   "name": "BC02009.PCX",
+   "indices_sha256": "0a73ba9b8b0a75c16d8cd583da75cc6bb34d02af57fac36eb7d17b0b2ff221d8",
+   "frame": 10,
+   "plate": "27cbcc731982ad0e6704631b96f382b999479e31691f0ed3ab641de5835f76fd",
+   "projection": "ebb205223a61e78357d0c3097d4b410c4a4c56bf09debb8d62e22e727b51e873",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4358,
+   "gold_pixels": 1153,
+   "copper_pixels": 1043,
+   "eyes": 1,
+   "steam": 155,
+   "light_W": 59.435,
+   "lamp": [
+    256.84,
+    191.56
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 10,
+   "clip": "Idle",
+   "name": "BC02010.PCX",
+   "indices_sha256": "af7ff2db5fb6717adb3558d6385de4dbe3abf7e1fa1192f3a4d7fc1a08cb99b3",
+   "frame": 11,
+   "plate": "194812314c6f57f608f9fafcce31d926b31b72de6578c3cbcd468cce4cf7eadc",
+   "projection": "1e6fea407e80c44c1c7409cdc787209baa7160fa997b815a3824a026436fe375",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4368,
+   "gold_pixels": 1147,
+   "copper_pixels": 1048,
+   "eyes": 1,
+   "steam": 154,
+   "light_W": 60.03,
+   "lamp": [
+    257.155,
+    191.929
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 11,
+   "clip": "Idle",
+   "name": "BC02011.PCX",
+   "indices_sha256": "1764a58147dfaaa49d90c8d9a698132a3e0a670f7fab1fabf261cf2223bce35b",
+   "frame": 12,
+   "plate": "3fdd3f5cc58ee593c4f6aaf3fa69df092004f71f6923eddcdf23155dbffa66ad",
+   "projection": "e8ee588e3c6195c92549d87d8455af249bb0de3c16307031435c1b3505989173",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4363,
+   "gold_pixels": 1159,
+   "copper_pixels": 1058,
+   "eyes": 1,
+   "steam": 164,
+   "light_W": 59.435,
+   "lamp": [
+    257.56,
+    192.451
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 12,
+   "clip": "Idle",
+   "name": "BC02012.PCX",
+   "indices_sha256": "a937a975ea7f3cdf20016e6a367eec5b52bd457ace99ba0232d8942c603efb2f",
+   "frame": 13,
+   "plate": "9b135b2f1d07d38bd4562464cfe4a5834e5d2a5150869829d34a8d15d0d872e1",
+   "projection": "2db012efecc30774e79c68a9d608d07f6ced21e182840dbac38eaf98f4714ee5",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4372,
+   "gold_pixels": 1141,
+   "copper_pixels": 1045,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 58.0,
+   "lamp": [
+    258.008,
+    193.058
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 13,
+   "clip": "Idle",
+   "name": "BC02013.PCX",
+   "indices_sha256": "67b2d2c54fc6b51d2b3046403fbc9c47541f073e3d81d18e6c4cf2ac0d86b65f",
+   "frame": 14,
+   "plate": "e8d072dca55287a30c2e8b0b6e17138286531609fa167b49775bc077bf622871",
+   "projection": "0611f905f5ccf9fdabe2aa08400a0dd526885aeeec712cb92d1b886cf73312ba",
+   "bounds": [
+    173,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4368,
+   "gold_pixels": 1146,
+   "copper_pixels": 1037,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 56.565,
+   "lamp": [
+    258.448,
+    193.662
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 14,
+   "clip": "Idle",
+   "name": "BC02014.PCX",
+   "indices_sha256": "06a5d112be23b2a4b28d9d09f52690dac3ff7b74630be7b517ccd7b9bac28755",
+   "frame": 15,
+   "plate": "2f890338045fd760781a7a71af999cba84b48fc753cbd4488a9f9fb4d720658a",
+   "projection": "18365f96ba07814c9a8e9b90607d360aa95aeaebe9134c996a41ae731f297cb6",
+   "bounds": [
+    173,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4351,
+   "gold_pixels": 1137,
+   "copper_pixels": 1051,
+   "eyes": 1,
+   "steam": 153,
+   "light_W": 55.97,
+   "lamp": [
+    258.832,
+    194.175
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 15,
+   "clip": "Idle",
+   "name": "BC02015.PCX",
+   "indices_sha256": "4e4bc24eb0d10d86bc80fad113f1dd00fb5aef5afd9d9b12f47c1308d90643aa",
+   "frame": 16,
+   "plate": "f8bb9709629dc99a3a04612d115f9d710b2e75fa2594a54fc611d5b407bfadfc",
+   "projection": "eeb245068afe570f0034d87d903b5f050b38a6c1454e7bedb252796ed57b23ed",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4359,
+   "gold_pixels": 1143,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 56.565,
+   "lamp": [
+    259.128,
+    194.525
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 16,
+   "clip": "Idle",
+   "name": "BC02016.PCX",
+   "indices_sha256": "7ddee380325c292625f8f3a03197d326939044e67afd31c692964ddc3fa613bd",
+   "frame": 17,
+   "plate": "9ac9bbb9ecef0a9be09e2a7a4ae0d554aa923a7f549acfbfb5d71a4b51685462",
+   "projection": "f0edd0924179ffbcfd254aa6e295d0ee336448dd91b4d9bf02ff068402469b81",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4350,
+   "gold_pixels": 1148,
+   "copper_pixels": 1052,
+   "eyes": 1,
+   "steam": 163,
+   "light_W": 58.0,
+   "lamp": [
+    259.315,
+    194.675
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 17,
+   "clip": "Idle",
+   "name": "BC02017.PCX",
+   "indices_sha256": "44749aa3276745b1b414e802babd7068011f4f3bdb8d0cefe8c947c78497b5b8",
+   "frame": 18,
+   "plate": "b5d4c07a62c2201da45a528438a97140c943b3fcaaa911521000f30576eab5c6",
+   "projection": "dc794e9cffd07cf8abc034e178ea2757a4ce74e64c6849a0ac8e3270017912c0",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4345,
+   "gold_pixels": 1147,
+   "copper_pixels": 1060,
+   "eyes": 1,
+   "steam": 165,
+   "light_W": 59.435,
+   "lamp": [
+    259.39,
+    194.627
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 18,
+   "clip": "Idle",
+   "name": "BC02018.PCX",
+   "indices_sha256": "7967fbfd6a5efb8d46592b491fb69a54033e3dacd04a450c156e81643e75005f",
+   "frame": 19,
+   "plate": "cdb9b7125f63afe87cc07a5e4fd5f0a290f8f8a2037b9ca268d7df8145dc7882",
+   "projection": "c7289717b126128a516178822bd360e66f2aeefb8d20cbde72c3112bcfb8aaaf",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4337,
+   "gold_pixels": 1142,
+   "copper_pixels": 1053,
+   "eyes": 1,
+   "steam": 159,
+   "light_W": 60.03,
+   "lamp": [
+    259.363,
+    194.425
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 19,
+   "clip": "Idle",
+   "name": "BC02019.PCX",
+   "indices_sha256": "2c70fb81aa5ceac94c7a10919694ae878e6c53c55a02a7595273ee344cc79abd",
+   "frame": 20,
+   "plate": "cf122e447d3a221d2fde6406fbd82d562e4e0ecdba9c675a2572928f76981643",
+   "projection": "3898b12c01e0210226c47dbeadd102eef8d3c379e1e8df17ea4fc4f10c43bdea",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4331,
+   "gold_pixels": 1149,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 151,
+   "light_W": 59.435,
+   "lamp": [
+    259.254,
+    194.134
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 20,
+   "clip": "Idle",
+   "name": "BC02020.PCX",
+   "indices_sha256": "bf1b00ae542dbbe910b6016d638890bfa30b9b591615245544bfb1ab69c75b71",
+   "frame": 21,
+   "plate": "fd1245b83326ac2753788e37ff070c01fbb0836fbb4d285434dd2f2702f38764",
+   "projection": "a17c67791cd94b7bc2c45683fb4f651d85c958f012105f856d72d473c8f8a655",
+   "bounds": [
+    172,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4339,
+   "gold_pixels": 1157,
+   "copper_pixels": 1032,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    259.087,
+    193.825
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 21,
+   "clip": "Idle",
+   "name": "BC02021.PCX",
+   "indices_sha256": "64792b0f9374476edd257b2dae8fead960afd06826a621a370d2b0ad2fff64bb",
+   "frame": 22,
+   "plate": "8f59f6a82cd8012219a7ca91277ea93307840c4542323de441f86685f7f527b9",
+   "projection": "6c27e8f872cde9ad0ef4c683b57b472478856f05c038af9b297dddaaa5adc25b",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4344,
+   "gold_pixels": 1151,
+   "copper_pixels": 1026,
+   "eyes": 1,
+   "steam": 159,
+   "light_W": 56.565,
+   "lamp": [
+    258.885,
+    193.552
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 22,
+   "clip": "Idle",
+   "name": "BC02022.PCX",
+   "indices_sha256": "604f1ff4f37c42ce1c6c9f2f32ae26b1a93c85bb8c35bcd4467421d459a45637",
+   "frame": 23,
+   "plate": "d6c4529e356753372da890ab9ebe60115f376fabda83e5cbb300e5e2d35dd28f",
+   "projection": "165a60f6ea7d6b22b900989e92bbb3aa350469bf4b19f865d119975c62813278",
+   "bounds": [
+    173,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4349,
+   "gold_pixels": 1166,
+   "copper_pixels": 1030,
+   "eyes": 1,
+   "steam": 159,
+   "light_W": 55.97,
+   "lamp": [
+    258.664,
+    193.343
+   ]
+  },
+  {
+   "group": 2,
+   "cel": 23,
+   "clip": "Idle",
+   "name": "BC02023.PCX",
+   "indices_sha256": "be44a5ed2ca9b6649342eb1c74f47d8f113602b5dd6dbc85c48ac50eb3ac0b54",
+   "frame": 24,
+   "plate": "74d9d4b5dea4f62e88ee1364d2a4b0589645d37c57092fb0e797def9ea08bee7",
+   "projection": "90ed7e26e26d2aee60fca08b3a8ec3b86449a50310b0b222873b57b39c099330",
+   "bounds": [
+    173,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4357,
+   "gold_pixels": 1150,
+   "copper_pixels": 1033,
+   "eyes": 1,
+   "steam": 155,
+   "light_W": 56.565,
+   "lamp": [
+    258.428,
+    193.19
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 0,
+   "clip": "Hit",
+   "name": "BC03000.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 144,
+   "plate": "5ebfc00f82643271d13427e0ce5885b045e2bd8f7c8200be14f97dba60b12844",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 1,
+   "clip": "Hit",
+   "name": "BC03001.PCX",
+   "indices_sha256": "df618a6a13f778a3506bae4479e6d9ed6448e700ff1d7c748dae1ef9fdb8d069",
+   "frame": 145,
+   "plate": "57ad61689b85b049405c632b1f210c0c875e15fb7463a676266f5535b0de81a4",
+   "projection": "6c90e45461d6a23e5801b147a54cdb19b24e2a53ccf1ce33d3342b818bbc3a87",
+   "bounds": [
+    172,
+    163,
+    261,
+    263
+   ],
+   "pixels": 4382,
+   "gold_pixels": 1126,
+   "copper_pixels": 1049,
+   "eyes": 1,
+   "steam": 167,
+   "light_W": 59.758,
+   "lamp": [
+    257.264,
+    189.819
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 2,
+   "clip": "Hit",
+   "name": "BC03002.PCX",
+   "indices_sha256": "bbc9194bd9d6cfd3c1a86644f1f8ff36cb53f7191258f61825cade6b06adebeb",
+   "frame": 146,
+   "plate": "f8f62eb36978e659a05c091029f055019e3c7e79c229bcf2015683df3e9a50c6",
+   "projection": "ec6a23ebb141fedfa14e18ae8adb19c493aebee6b8ef495350d6d44c126d998e",
+   "bounds": [
+    171,
+    160,
+    259,
+    263
+   ],
+   "pixels": 4424,
+   "gold_pixels": 1140,
+   "copper_pixels": 1057,
+   "eyes": 1,
+   "steam": 189,
+   "light_W": 56.242,
+   "lamp": [
+    255.379,
+    183.572
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 3,
+   "clip": "Hit",
+   "name": "BC03003.PCX",
+   "indices_sha256": "9b09173888d88b1eea37111800cc45e185e84a037acd230e91a5fcffe5f51220",
+   "frame": 147,
+   "plate": "f90d320a8fba12ae2efdc4cd20402a419d3e2b116b1ebfe1e7d3572bf065e292",
+   "projection": "e58d5137234c324369e18b1e53312238a76526893027b1a3c7f92085e640329f",
+   "bounds": [
+    170,
+    158,
+    258,
+    263
+   ],
+   "pixels": 4438,
+   "gold_pixels": 1110,
+   "copper_pixels": 1090,
+   "eyes": 1,
+   "steam": 205,
+   "light_W": 58.0,
+   "lamp": [
+    253.95,
+    179.562
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 4,
+   "clip": "Hit",
+   "name": "BC03004.PCX",
+   "indices_sha256": "54a7d4eb32e24506711445035c19daa999a51ba04a477c3ceba14f3bc131f575",
+   "frame": 148,
+   "plate": "ed2f034697d226f01a6790bd5e42495a215dbe9922929c2abaa0d48c75b46408",
+   "projection": "0a464e44b4af632e4c399c6e41ac67e5b63390dd84886d67234f21733f5f2f12",
+   "bounds": [
+    171,
+    158,
+    259,
+    263
+   ],
+   "pixels": 4436,
+   "gold_pixels": 1132,
+   "copper_pixels": 1056,
+   "eyes": 1,
+   "steam": 190,
+   "light_W": 59.758,
+   "lamp": [
+    254.333,
+    180.588
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 5,
+   "clip": "Hit",
+   "name": "BC03005.PCX",
+   "indices_sha256": "2436c4f433613b2e3fa2db00061aaa5f1b05104deba12f19c1a1e6336c8f2f07",
+   "frame": 149,
+   "plate": "6a67443cdf500b60212bb772192e1550c7d9a609b23c54e8a3a591052ffe8fce",
+   "projection": "5e7775d0974c3887401078a982bd885ad828a0e282724b063eb69dd7c0488665",
+   "bounds": [
+    171,
+    160,
+    260,
+    263
+   ],
+   "pixels": 4408,
+   "gold_pixels": 1106,
+   "copper_pixels": 1079,
+   "eyes": 1,
+   "steam": 193,
+   "light_W": 56.242,
+   "lamp": [
+    255.844,
+    185.331
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 6,
+   "clip": "Hit",
+   "name": "BC03006.PCX",
+   "indices_sha256": "9491410068427f6d0eadbe0aa212a472f17d1105212d4d5f2a01b7b6339dcbf9",
+   "frame": 150,
+   "plate": "56787f86bc52d986c99c380d0663dd9490a3a65701ffadb5f05f7737dba0e1ac",
+   "projection": "ef812c8dbe0465dba26ad7c077101c0ddc7e1d6632a0654bc6b62046ca0c7ea9",
+   "bounds": [
+    172,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4355,
+   "gold_pixels": 1148,
+   "copper_pixels": 1061,
+   "eyes": 1,
+   "steam": 178,
+   "light_W": 58.0,
+   "lamp": [
+    257.75,
+    192.362
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 7,
+   "clip": "Hit",
+   "name": "BC03007.PCX",
+   "indices_sha256": "80c4e106ed2bbf0617731d6e5441cfbacfa671eb22d87c8085fa3f96270b41df",
+   "frame": 151,
+   "plate": "94ae80e894f43c775210f17de58eb89894b4ff1a17e5374081c640c18ca28718",
+   "projection": "2fcdcfe41f490582a75921acf1097238d83661e5a3f153db5191dc31a18208c3",
+   "bounds": [
+    173,
+    167,
+    263,
+    263
+   ],
+   "pixels": 4314,
+   "gold_pixels": 1147,
+   "copper_pixels": 1054,
+   "eyes": 1,
+   "steam": 155,
+   "light_W": 59.758,
+   "lamp": [
+    258.744,
+    196.328
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 8,
+   "clip": "Hit",
+   "name": "BC03008.PCX",
+   "indices_sha256": "fb8cb820a353d711629f5ff1403d05836d676f3f2fdf500aec8135dfbbd9e633",
+   "frame": 152,
+   "plate": "53b3473c0ad7f55dff79a0e72fac12bbaec1dd3ab8637f86928679610c47f7d4",
+   "projection": "64235216ca4f256969a5904dfa07fd70563c8b19fd89a2789f20877be026d947",
+   "bounds": [
+    173,
+    166,
+    263,
+    263
+   ],
+   "pixels": 4332,
+   "gold_pixels": 1154,
+   "copper_pixels": 1050,
+   "eyes": 1,
+   "steam": 162,
+   "light_W": 56.242,
+   "lamp": [
+    258.508,
+    195.051
+   ]
+  },
+  {
+   "group": 3,
+   "cel": 9,
+   "clip": "Hit",
+   "name": "BC03009.PCX",
+   "indices_sha256": "2518a976885ce27dc9bedf59feb9e86ed71b04d9bfbfb4eb4cea6c51265431bf",
+   "frame": 153,
+   "plate": "bcabcfa4482ba31f14483672d555bc4bb7099d756bd3141c90372163d51f005c",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4367,
+   "gold_pixels": 1148,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 162,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 0,
+   "clip": "Guard",
+   "name": "BC04000.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 154,
+   "plate": "485ef46bcfedd1ea0bdef61e0ba137989f0e59fc89ee1d07bf6d6b4eb7d5a62d",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 1,
+   "clip": "Guard",
+   "name": "BC04001.PCX",
+   "indices_sha256": "e31cbb1869552910f5e226454f05d17a35ffc34ed985219c97a16d4d852ded0f",
+   "frame": 155,
+   "plate": "3d773fb920199ac1ed2561d4d17af844586a8e2f5adad981acb15deff05f58da",
+   "projection": "31981e84e7770003c110d3553c71061c30bff9f3f71e6242ae101c6f75e18c35",
+   "bounds": [
+    172,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4345,
+   "gold_pixels": 1167,
+   "copper_pixels": 1066,
+   "eyes": 1,
+   "steam": 174,
+   "light_W": 59.931,
+   "lamp": [
+    258.641,
+    194.302
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 2,
+   "clip": "Guard",
+   "name": "BC04002.PCX",
+   "indices_sha256": "3c770d2a64b8bdfb2a6d1b26faca677050142548854211ac3a2c7478a23ff135",
+   "frame": 156,
+   "plate": "675b65d3789c892034401a81ca6b6c0701fd8c0ac55206aa6185538d0c706bc9",
+   "projection": "647d67aba4bc86d50e1d5aa6c6566d66a0705fbec4d92d750858168616a49b9e",
+   "bounds": [
+    171,
+    167,
+    264,
+    263
+   ],
+   "pixels": 4284,
+   "gold_pixels": 1165,
+   "copper_pixels": 1079,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 56.807,
+   "lamp": [
+    259.746,
+    196.792
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 3,
+   "clip": "Guard",
+   "name": "BC04003.PCX",
+   "indices_sha256": "1045ce30c8b20b0c8bdc788f9d11f037b065ebcda8d0ef00a14aa749ad4870c0",
+   "frame": 157,
+   "plate": "7b534e47da7b3510bb523d79fc0a4ccfbd7e4e72431bc223001c016bb8a37c5e",
+   "projection": "fe8d5c1a859a99fd5ac737923a064ba450ef467635480abd6347b3cd2a530c32",
+   "bounds": [
+    170,
+    168,
+    265,
+    263
+   ],
+   "pixels": 4214,
+   "gold_pixels": 1151,
+   "copper_pixels": 1078,
+   "eyes": 1,
+   "steam": 184,
+   "light_W": 56.807,
+   "lamp": [
+    260.63,
+    198.791
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 4,
+   "clip": "Guard",
+   "name": "BC04004.PCX",
+   "indices_sha256": "96101a5ad1911f32c5f8e2a0fe2f97158e828ac26803af1868444dfff3a80c12",
+   "frame": 158,
+   "plate": "574ef94a7351bc62b6a8fa54364764d515633cf5dc2ab2ede2dce5c830745c29",
+   "projection": "919e88629d184c1183d92257736dad527feb6aff9be374c215640fa997458172",
+   "bounds": [
+    170,
+    167,
+    265,
+    263
+   ],
+   "pixels": 4219,
+   "gold_pixels": 1152,
+   "copper_pixels": 1083,
+   "eyes": 1,
+   "steam": 189,
+   "light_W": 59.931,
+   "lamp": [
+    260.709,
+    198.97
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 5,
+   "clip": "Guard",
+   "name": "BC04005.PCX",
+   "indices_sha256": "300670559a9fd35b35cdb40143ad0e19fce64d55970c22fb4e88b084e89355bb",
+   "frame": 159,
+   "plate": "c2d1f922ae5922f0a3777fbf758e537abf9eb7bbe4904ad690ef9dfaf22bc79e",
+   "projection": "7aece39f0eb9aea93f1ff780cbfa68af29b4316ba687d9ecac4f8a87e85fc007",
+   "bounds": [
+    171,
+    165,
+    264,
+    263
+   ],
+   "pixels": 4244,
+   "gold_pixels": 1140,
+   "copper_pixels": 1086,
+   "eyes": 1,
+   "steam": 180,
+   "light_W": 58.0,
+   "lamp": [
+    260.174,
+    197.971
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 6,
+   "clip": "Guard",
+   "name": "BC04006.PCX",
+   "indices_sha256": "0ff4328284f7a3de14aa75465edd1c49117aaf900a15579224ddb401fec9e293",
+   "frame": 160,
+   "plate": "6e005e560c18523471cb93d89b4ca03a6e54537367fc103080f69771cecb7165",
+   "projection": "5da29eb02950f3d2b203db95d71f3063c7cf0fa285669316d93daa69b606bf89",
+   "bounds": [
+    171,
+    167,
+    262,
+    263
+   ],
+   "pixels": 4314,
+   "gold_pixels": 1158,
+   "copper_pixels": 1086,
+   "eyes": 1,
+   "steam": 176,
+   "light_W": 56.069,
+   "lamp": [
+    258.415,
+    196.055
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 7,
+   "clip": "Guard",
+   "name": "BC04007.PCX",
+   "indices_sha256": "ed21429ecf5b395032961caad94d3550fc11cf3aa7a054a5ac4e74d0001a4ecb",
+   "frame": 161,
+   "plate": "863a09ae722fa2dfcb6af82532fb28446ed7049b6a5f34b9888610d6750823c2",
+   "projection": "46e9849fc58ad384596874b5c5e12afd08a107aba81dfa7daeb19d17a5178781",
+   "bounds": [
+    172,
+    165,
+    261,
+    263
+   ],
+   "pixels": 4360,
+   "gold_pixels": 1145,
+   "copper_pixels": 1071,
+   "eyes": 1,
+   "steam": 165,
+   "light_W": 59.193,
+   "lamp": [
+    256.533,
+    193.669
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 8,
+   "clip": "Guard",
+   "name": "BC04008.PCX",
+   "indices_sha256": "7bb8133c3a1f825ff8f2dcc22b8a8b4b8eb8d7ca47ca4dd3058b139ee1e36b0f",
+   "frame": 162,
+   "plate": "35fab0fe5edfb9734dc4015598ed1d062ee823af4acad8a58410087a5e9a839d",
+   "projection": "353dfb348b7fc050b62d59824092c526d5218ea8c550d77d7c4e631e1abbc239",
+   "bounds": [
+    173,
+    164,
+    260,
+    263
+   ],
+   "pixels": 4366,
+   "gold_pixels": 1167,
+   "copper_pixels": 1054,
+   "eyes": 1,
+   "steam": 153,
+   "light_W": 59.193,
+   "lamp": [
+    256.145,
+    192.349
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 9,
+   "clip": "Guard",
+   "name": "BC04009.PCX",
+   "indices_sha256": "b3eaad092b249b843485a2e8f6cacafc6484c1449e646f51ed0cba5214902756",
+   "frame": 163,
+   "plate": "ab1d5c29611762564f512d34ebcd1dec756b5d748f2bfbc3604903baf2ec09d1",
+   "projection": "46f378077bbb2a96e7d25022ce94eb4deb174157f3d36716b5c017f1a8f9317f",
+   "bounds": [
+    173,
+    164,
+    261,
+    263
+   ],
+   "pixels": 4358,
+   "gold_pixels": 1168,
+   "copper_pixels": 1032,
+   "eyes": 1,
+   "steam": 159,
+   "light_W": 56.069,
+   "lamp": [
+    257.279,
+    192.672
+   ]
+  },
+  {
+   "group": 4,
+   "cel": 10,
+   "clip": "Guard",
+   "name": "BC04010.PCX",
+   "indices_sha256": "2518a976885ce27dc9bedf59feb9e86ed71b04d9bfbfb4eb4cea6c51265431bf",
+   "frame": 164,
+   "plate": "f8e9c53a2177331c2a806901fa1c25c8754fd14f0e4c5bd2b0c5f597b331ff42",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4367,
+   "gold_pixels": 1148,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 162,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 0,
+   "clip": "Wreck",
+   "name": "BC05000.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 218,
+   "plate": "38dd84b337094604b7afc50e619d7c7df5c2011ba2226438e7c5d9d7ff3c22d1",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 1,
+   "clip": "Wreck",
+   "name": "BC05001.PCX",
+   "indices_sha256": "bde73cb8c6198c4adc8ff52d7f98d6959be0ada34c06308fe127ff579e1594bb",
+   "frame": 219,
+   "plate": "f28c5f585a426d81da7ac73b0edb44541ee3a647ac67bb6529c26fd399895dea",
+   "projection": "e45bd9235fd7a6c13a344f7a57f12b17c549eb710610567416ee5ebea45ec5b9",
+   "bounds": [
+    172,
+    163,
+    261,
+    262
+   ],
+   "pixels": 4370,
+   "gold_pixels": 1136,
+   "copper_pixels": 1033,
+   "eyes": 1,
+   "steam": 179,
+   "light_W": 59.534,
+   "lamp": [
+    257.261,
+    190.19
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 2,
+   "clip": "Wreck",
+   "name": "BC05002.PCX",
+   "indices_sha256": "334983c6af765999d68cc0078060aedf4c706bad31fae0b20b829abd3a9d2ab2",
+   "frame": 220,
+   "plate": "9e3163dfa7ce30bdf4d89b4b3fa869a60f024f1a8c6f3c66d5e0b9547c68433d",
+   "projection": "98e516a0e87d9f52cfc74de6f4f370a7f95877eea3dd51b9f1fa5b17f8347630",
+   "bounds": [
+    171,
+    160,
+    260,
+    261
+   ],
+   "pixels": 4391,
+   "gold_pixels": 1106,
+   "copper_pixels": 1032,
+   "eyes": 1,
+   "steam": 193,
+   "light_W": 60.009,
+   "lamp": [
+    255.771,
+    184.285
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 3,
+   "clip": "Wreck",
+   "name": "BC05003.PCX",
+   "indices_sha256": "c8add00da28d5c8dccb4d58f5821b4c4d35c997eb1760e07712eb190ceb90f58",
+   "frame": 221,
+   "plate": "cf130884505b3ee20f42da1336a9593d49e8714522755ba302c81c6b09f1e4c9",
+   "projection": "ed680fb46236c81346c16db3c29d75cac4cfdf6cb0c9e7e8d8d92b8926c90b2d",
+   "bounds": [
+    171,
+    159,
+    259,
+    261
+   ],
+   "pixels": 4406,
+   "gold_pixels": 1104,
+   "copper_pixels": 997,
+   "eyes": 1,
+   "steam": 201,
+   "light_W": 59.097,
+   "lamp": [
+    254.698,
+    180.033
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 4,
+   "clip": "Wreck",
+   "name": "BC05004.PCX",
+   "indices_sha256": "b12ad6f7f3af698f81810e203f8fd7a40dfe71011b2a76f80ed9772d348f9c57",
+   "frame": 222,
+   "plate": "99f2229241c5479b35313595fe94dab3228809a8858b22a8b8aafa412ac14373",
+   "projection": "ffdd55afda3bd8f83a8f92283cd4f78599d7a3ae0288acbbec54273821b541b8",
+   "bounds": [
+    171,
+    159,
+    259,
+    261
+   ],
+   "pixels": 4392,
+   "gold_pixels": 1107,
+   "copper_pixels": 1023,
+   "eyes": 1,
+   "steam": 192,
+   "light_W": 57.428,
+   "lamp": [
+    255.033,
+    181.348
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 5,
+   "clip": "Wreck",
+   "name": "BC05005.PCX",
+   "indices_sha256": "e8a064a95049bfcd6ad1ec86ca94e377d91cab164dd51dbf61f6fce5c0e38ed3",
+   "frame": 223,
+   "plate": "4b81a036c463faf664246dd5dec6a0f23567a4916ab194d0c14d2aea645c2526",
+   "projection": "eaa37acd4c57f2f60e3362c2f1305170f7fa9c6161bdc49ec38369c659b53f89",
+   "bounds": [
+    171,
+    162,
+    259,
+    262
+   ],
+   "pixels": 4366,
+   "gold_pixels": 1097,
+   "copper_pixels": 1027,
+   "eyes": 1,
+   "steam": 188,
+   "light_W": 56.153,
+   "lamp": [
+    254.985,
+    187.121
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 6,
+   "clip": "Wreck",
+   "name": "BC05006.PCX",
+   "indices_sha256": "0091a62ef03cabebaa8df28627cc2d8b6aa13d732cf3cf18185b359ccea303b6",
+   "frame": 224,
+   "plate": "dd51e4f017c978c9c5bd8db31d1a8317720b0531927b6414c7db8acda4b455d4",
+   "projection": "1aae5a2afded3d3a05f34610be201e519ea6a7b0f2e77b9b37db9f2be2ae78a2",
+   "bounds": [
+    170,
+    167,
+    258,
+    263
+   ],
+   "pixels": 4311,
+   "gold_pixels": 1109,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 179,
+   "light_W": 56.153,
+   "lamp": [
+    253.568,
+    194.757
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 7,
+   "clip": "Wreck",
+   "name": "BC05007.PCX",
+   "indices_sha256": "948116ac7d8d001500cf10ccfd9000e23a96f22059477d507d9287452113bbe1",
+   "frame": 225,
+   "plate": "8ae23165b7309739ed025ae7898fac51c5fbb8d19176dc78c861af163d510eff",
+   "projection": "81a7711705efe1647c3ebc5a30047855cd190a188f58ecaca7ad19acb05fb2a5",
+   "bounds": [
+    170,
+    172,
+    257,
+    264
+   ],
+   "pixels": 4182,
+   "gold_pixels": 1140,
+   "copper_pixels": 1027,
+   "eyes": 1,
+   "steam": 168,
+   "light_W": 57.428,
+   "lamp": [
+    251.309,
+    201.403
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 8,
+   "clip": "Wreck",
+   "name": "BC05008.PCX",
+   "indices_sha256": "286b6a4c9e4485fbd9372b7af073eeef034c959c55fe66dfc241cb230d6639c6",
+   "frame": 226,
+   "plate": "5760f24fc927185609ca55259b59aa311a34d6476a115e9fbdf635f5ca766e11",
+   "projection": "5d1e21f871b4d2dbf0168e47d3b8fae078aaf0226a0f9b398110b36bb36a3ff8",
+   "bounds": [
+    171,
+    175,
+    255,
+    264
+   ],
+   "pixels": 4100,
+   "gold_pixels": 1110,
+   "copper_pixels": 1012,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 59.097,
+   "lamp": [
+    249.137,
+    206.518
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 9,
+   "clip": "Wreck",
+   "name": "BC05009.PCX",
+   "indices_sha256": "4f95c629213525d74d42a953c00f1bed13e2540f78fdff998a04301a6db801e1",
+   "frame": 227,
+   "plate": "ade621a01ac24f59715cb28c39c3d2c6d0f3fb27df149ff08828ca289be02a2c",
+   "projection": "af95bf6c5aa14cd9c954f869e2d9b8759db7306c1164d926f3193491302b6930",
+   "bounds": [
+    173,
+    176,
+    257,
+    265
+   ],
+   "pixels": 4084,
+   "gold_pixels": 1096,
+   "copper_pixels": 1015,
+   "eyes": 1,
+   "steam": 168,
+   "light_W": 60.009,
+   "lamp": [
+    248.324,
+    211.713
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 10,
+   "clip": "Wreck",
+   "name": "BC05010.PCX",
+   "indices_sha256": "143c5633bdee4c67e373aa859c0299a79531f77e4d62b8ba0e8bd275ee967ef5",
+   "frame": 228,
+   "plate": "295b3b56270377b0f42f2dd8f2cb5e0a6c83c00bddfd3942fb33ba8c00236899",
+   "projection": "02b6eb737d311d71f087b45891b10ddb92e0a6bd60db2616f46fe2e86ecce0ac",
+   "bounds": [
+    171,
+    178,
+    260,
+    265
+   ],
+   "pixels": 4062,
+   "gold_pixels": 1099,
+   "copper_pixels": 1025,
+   "eyes": 1,
+   "steam": 180,
+   "light_W": 59.534,
+   "lamp": [
+    248.621,
+    215.605
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 11,
+   "clip": "Wreck",
+   "name": "BC05011.PCX",
+   "indices_sha256": "6ae771b194e25e8cba6aed7d8a3c95efa646f603242095264e01b0870b74ba62",
+   "frame": 229,
+   "plate": "45abf26149465dab03c5a3ba5d29f7a82300e971c734f57c26975362fca85dd3",
+   "projection": "fe4599aae0e6c68f5435ef3a5f01463ac11dd87d01ed23a2458af2195081fbf4",
+   "bounds": [
+    170,
+    178,
+    262,
+    266
+   ],
+   "pixels": 4031,
+   "gold_pixels": 1086,
+   "copper_pixels": 1043,
+   "eyes": 1,
+   "steam": 178,
+   "light_W": 58.0,
+   "lamp": [
+    249.401,
+    217.012
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 12,
+   "clip": "Wreck",
+   "name": "BC05012.PCX",
+   "indices_sha256": "62ae8edb6ba1bc1a2a19aa4486d055ffd364561c4602dc42715fb2ea3405717e",
+   "frame": 230,
+   "plate": "02f03029df545c107eb3a28784b687ee87ec84c320eeed7c9dac679576d2b5c1",
+   "projection": "d02af2e654b1f3b9de9899a6024289b88ce00e7c9e9790a4ab13b9d69d30ee21",
+   "bounds": [
+    170,
+    181,
+    264,
+    266
+   ],
+   "pixels": 4068,
+   "gold_pixels": 1097,
+   "copper_pixels": 1024,
+   "eyes": 1,
+   "steam": 171,
+   "light_W": 54.9,
+   "lamp": [
+    250.392,
+    216.129
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 13,
+   "clip": "Wreck",
+   "name": "BC05013.PCX",
+   "indices_sha256": "e1590eff12b625474020a60b6375c88d1042d3e3faa867628020e7ec7c168eb1",
+   "frame": 231,
+   "plate": "eaddf0219c714995aeec35ff81a617a35f8ae5b18af1d895bafb04024aee9a7f",
+   "projection": "64be05ed656943e2e1d4e44f4ac8bddc47215c4035d28c65d195113c48f3936f",
+   "bounds": [
+    170,
+    179,
+    265,
+    266
+   ],
+   "pixels": 4081,
+   "gold_pixels": 1103,
+   "copper_pixels": 1014,
+   "eyes": 1,
+   "steam": 159,
+   "light_W": 50.241,
+   "lamp": [
+    250.692,
+    214.948
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 14,
+   "clip": "Wreck",
+   "name": "BC05014.PCX",
+   "indices_sha256": "f1996c4b534e58590f4b2621905069d5ddd312ba3f11df36b8df835ecd35074e",
+   "frame": 232,
+   "plate": "fcace012afcb7c7e4b8290447502b3e5594b43921e30743a777d8c2c87a2cc14",
+   "projection": "65e5b6fff6c08bace6c4f0473c2a0ab39a5f2527ad2d63554ba303f67ea99235",
+   "bounds": [
+    170,
+    181,
+    265,
+    266
+   ],
+   "pixels": 4083,
+   "gold_pixels": 1094,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 160,
+   "light_W": 44.805,
+   "lamp": [
+    249.42,
+    215.184
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 15,
+   "clip": "Wreck",
+   "name": "BC05015.PCX",
+   "indices_sha256": "05a969f5da3e688571e47eb92ee46a901fd3326b809db5594887032b6de786f3",
+   "frame": 233,
+   "plate": "819cc7a7d51e793fdda446dfcbb261c2c80cc1af8a8256b1d0389b260815efd6",
+   "projection": "4f1881b6ec3243a18b668b8b4e7ff844675f751fe470e7c732afa42f238254f3",
+   "bounds": [
+    170,
+    184,
+    265,
+    266
+   ],
+   "pixels": 4050,
+   "gold_pixels": 1098,
+   "copper_pixels": 1043,
+   "eyes": 1,
+   "steam": 148,
+   "light_W": 38.355,
+   "lamp": [
+    247.634,
+    216.31
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 16,
+   "clip": "Wreck",
+   "name": "BC05016.PCX",
+   "indices_sha256": "87998ec69d07ec451330ed1de0da8c58c5bc18cf7cf040eb8b91a83dd36036f7",
+   "frame": 234,
+   "plate": "d568469684cbd2bbf2819f3a364611560f4b7523496c647f2637f56aa8632723",
+   "projection": "14e998035371c3ea4080c63184d244fe14ee822089f77fce85a90d41e8469846",
+   "bounds": [
+    170,
+    185,
+    265,
+    266
+   ],
+   "pixels": 3984,
+   "gold_pixels": 1126,
+   "copper_pixels": 1030,
+   "eyes": 1,
+   "steam": 108,
+   "light_W": 30.638,
+   "lamp": [
+    246.923,
+    217.611
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 17,
+   "clip": "Wreck",
+   "name": "BC05017.PCX",
+   "indices_sha256": "c463f6e52403ebe1448f78c133faffa2615cb670da35ff25d11abede07fa36ee",
+   "frame": 235,
+   "plate": "0939d408aa8eba88788da0b85ff8fda647a2624969a4c2fabd12f0785b4d2015",
+   "projection": "3abb2464a3967b364a3f3261e08e20c6c817462b5d4ea46cbbd29e0532711511",
+   "bounds": [
+    170,
+    186,
+    265,
+    266
+   ],
+   "pixels": 3929,
+   "gold_pixels": 1114,
+   "copper_pixels": 1040,
+   "eyes": 1,
+   "steam": 74,
+   "light_W": 22.205,
+   "lamp": [
+    247.755,
+    218.6
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 18,
+   "clip": "Wreck",
+   "name": "BC05018.PCX",
+   "indices_sha256": "50215db47a64f8b125ca96caa4f6dd133122d35536b6dfefe230f076373fa592",
+   "frame": 236,
+   "plate": "ecd068e3c8b64173eebdd365641d49fab8de32fcf33d1405fe7d19a3d37d0923",
+   "projection": "79604db35081e10e75dc2894b48e3f24882c4a1ccc6f7749502ad8a2f7bd8681",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3880,
+   "gold_pixels": 1119,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 31,
+   "light_W": 14.314,
+   "lamp": [
+    249.512,
+    218.621
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 19,
+   "clip": "Wreck",
+   "name": "BC05019.PCX",
+   "indices_sha256": "86792f19dc4de496ef4ba863f9b9415fb8aa8319596f7dcf3f7fdec8448896a1",
+   "frame": 237,
+   "plate": "1256c5af5c4d8e6b6818cc1c3041faba92f8cad8f4279cac2c0f139ab898f0ca",
+   "projection": "b2917c5554bc8bfd0df197849f7e282b435d45ff97ad6ec0c980f0e1497d8eda",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3854,
+   "gold_pixels": 1104,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 2,
+   "light_W": 8.212,
+   "lamp": [
+    251.15,
+    217.88
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 20,
+   "clip": "Wreck",
+   "name": "BC05020.PCX",
+   "indices_sha256": "5103f8df84d6c7be21583b12123612818e7073250fe741ada2193afa0492b68e",
+   "frame": 238,
+   "plate": "e4986fc36e56ef8639a0792e6eec5732d088af6be978fd8abebcc1dc76701573",
+   "projection": "dded8c4da2f920f37e5c12c8c1340abe3d1bd3f5d0fb2df0a2602fd4ceaf63cc",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3846,
+   "gold_pixels": 1108,
+   "copper_pixels": 1035,
+   "eyes": 1,
+   "steam": 0,
+   "light_W": 4.654,
+   "lamp": [
+    251.932,
+    217.396
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 21,
+   "clip": "Wreck",
+   "name": "BC05021.PCX",
+   "indices_sha256": "753949fa2e628cf2c95fb3fb00cf3c56ce6943d374e380827337c1b95b3744ba",
+   "frame": 239,
+   "plate": "ac9a2a3fdc155c990705f622970381347090975a1abf75f56731f6f8dbd07add",
+   "projection": "2c211c196683d34cf13c561067bde42dbcb5b9429d3a90b664f419548cc3f2d0",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3844,
+   "gold_pixels": 1109,
+   "copper_pixels": 1035,
+   "eyes": 1,
+   "steam": 0,
+   "light_W": 3.953,
+   "lamp": [
+    251.916,
+    217.424
+   ]
+  },
+  {
+   "group": 5,
+   "cel": 22,
+   "clip": "Wreck",
+   "name": "BC05022.PCX",
+   "indices_sha256": "5033c508afa5e9567a6475ae05469d7aeae26bf90c95f13946fa7ca554507b06",
+   "frame": 240,
+   "plate": "df9bd60f0f6f1279146e67929d03f74bde93da6cada3bb720aa7fe9f524fd46f",
+   "projection": "6b60d6217b9e90973c533803f6af55a31356935bec015c9b9117605235e4a158",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3845,
+   "gold_pixels": 1107,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 0,
+   "light_W": 4.06,
+   "lamp": [
+    251.628,
+    217.633
+   ]
+  },
+  {
+   "group": 7,
+   "cel": 0,
+   "clip": "Turn in",
+   "name": "BC07000.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 85,
+   "plate": "91467a8415f041c5f5b63a193d9c85e78521588b65d9953bb3ade8e655084d1b",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 7,
+   "cel": 1,
+   "clip": "Turn in",
+   "name": "BC07001.PCX",
+   "indices_sha256": "59651bf9ee155e715e75bb43e94b0784647d267c43d5de6d25f326c72225dda9",
+   "frame": 86,
+   "plate": "016da3cffea50fc6bd0acad3dca51d6a980aa378985a5618e336dd80b32c2acd",
+   "projection": "3624a039bf01ab89413389cb646b781a25b62638c15a0585d5d633b1053ab9f7",
+   "bounds": [
+    172,
+    166,
+    257,
+    259
+   ],
+   "pixels": 4187,
+   "gold_pixels": 1107,
+   "copper_pixels": 987,
+   "eyes": 1,
+   "steam": 163,
+   "light_W": 58.0,
+   "lamp": [
+    253.529,
+    195.298
+   ]
+  },
+  {
+   "group": 7,
+   "cel": 2,
+   "clip": "Turn in",
+   "name": "BC07002.PCX",
+   "indices_sha256": "8fabadd186928df2b044b904e82eab8f5f030e00c919f7698d82fb65318fc8a9",
+   "frame": 87,
+   "plate": "0a2f5be239f48950553fe5683ad0d381ad6836a0e34e68b24c3afa70c0cd9438",
+   "projection": "0bb0e17dabd6afb22b8abe693984a2413eb992d19326480be52c832c8247fb77",
+   "bounds": [
+    173,
+    165,
+    259,
+    262
+   ],
+   "pixels": 4145,
+   "gold_pixels": 1097,
+   "copper_pixels": 973,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    248.156,
+    197.022
+   ]
+  },
+  {
+   "group": 7,
+   "cel": 3,
+   "clip": "Turn in",
+   "name": "BC07003.PCX",
+   "indices_sha256": "76ee422cd9979c7f4310d1ff4492c9ce7355d13d670d57c1b977def9e153f476",
+   "frame": 88,
+   "plate": "ddb02c82ffc21cd912b01aaaf7eb9db2f902471333b5773e316f3aa23b2bce49",
+   "projection": "aebe01905c89101d7df18f9e3f13514493efc8fd64d77007d98863fddeb7306c",
+   "bounds": [
+    175,
+    167,
+    260,
+    262
+   ],
+   "pixels": 3928,
+   "gold_pixels": 1030,
+   "copper_pixels": 843,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    242.249,
+    198.323
+   ]
+  },
+  {
+   "group": 7,
+   "cel": 4,
+   "clip": "Turn in",
+   "name": "BC07004.PCX",
+   "indices_sha256": "99d9ffd7d30ee5e0cd772e2b865077466b104168af4163969a3a872e53750ce3",
+   "frame": 89,
+   "plate": "9202d4fe74d5d8aa5f6b2fcc4b5fd8522b530ff67b0292ae20b5fc25d26d7681",
+   "projection": "e246d48cd64183aece08ac314803f6ad52ddc1433b03422b29fd6f4ea564b268",
+   "bounds": [
+    183,
+    165,
+    255,
+    262
+   ],
+   "pixels": 3522,
+   "gold_pixels": 954,
+   "copper_pixels": 703,
+   "eyes": 1,
+   "steam": 132,
+   "light_W": 58.0,
+   "lamp": [
+    235.825,
+    199.245
+   ]
+  },
+  {
+   "group": 7,
+   "cel": 5,
+   "clip": "Turn in",
+   "name": "BC07005.PCX",
+   "indices_sha256": "2036eb0221b0f22e050b9678b9a89b025d60545cd8576dff1c88d559cf10f24c",
+   "frame": 90,
+   "plate": "2e6fd62420489b81c66daea640c592be73d35a14a278c9868de5c67293c27c6e",
+   "projection": "61d0246b80b031c9cbab97c76689782fc07fa70f46ec735fca2c69a1d10970aa",
+   "bounds": [
+    187,
+    167,
+    256,
+    260
+   ],
+   "pixels": 3266,
+   "gold_pixels": 858,
+   "copper_pixels": 587,
+   "eyes": 2,
+   "steam": 136,
+   "light_W": 58.0,
+   "lamp": [
+    228.716,
+    199.664
+   ]
+  },
+  {
+   "group": 7,
+   "cel": 6,
+   "clip": "Turn in",
+   "name": "BC07006.PCX",
+   "indices_sha256": "2f5c81b8020c13ad750a8ec5cc21d4b60fc7fbff60331b57977208cfb3e0c8a8",
+   "frame": 91,
+   "plate": "7683268fa79a9911e2526b964da50d812554e661d43c9b254021c8cc7a775163",
+   "projection": "cf99f2c01b1aac0dcff9b3531a90a2ad4d4b2eb3bc69d75d00f4ba310e324169",
+   "bounds": [
+    188,
+    166,
+    254,
+    260
+   ],
+   "pixels": 3344,
+   "gold_pixels": 909,
+   "copper_pixels": 554,
+   "eyes": 2,
+   "steam": 165,
+   "light_W": 58.0,
+   "lamp": [
+    221.0,
+    199.373
+   ]
+  },
+  {
+   "group": 8,
+   "cel": 0,
+   "clip": "Turn out",
+   "name": "BC08000.PCX",
+   "indices_sha256": "2c96b8c0a57745c43a2a1600672cd9d9a47f01b24e28af511a2520b0dd65e178",
+   "frame": 92,
+   "plate": "c305700a87261a38835ed90a2a1e14d99b5dbb8ad8b0b5c03641c557070f3f00",
+   "projection": "8da845dadb68464a4bda55a4db3ba1a92d46f6bc027d382e164bba8f1dd097ed",
+   "bounds": [
+    188,
+    166,
+    254,
+    260
+   ],
+   "pixels": 3340,
+   "gold_pixels": 915,
+   "copper_pixels": 553,
+   "eyes": 2,
+   "steam": 160,
+   "light_W": 58.0,
+   "lamp": [
+    221.0,
+    199.373
+   ]
+  },
+  {
+   "group": 8,
+   "cel": 1,
+   "clip": "Turn out",
+   "name": "BC08001.PCX",
+   "indices_sha256": "81cc2798cb99fb8590032feeea38b621f2098c72a963704070b6b3748fe10c04",
+   "frame": 93,
+   "plate": "74de93fcba1cf6fc55371748aa11744dcf2fbd7def7d10638f97f17778983d40",
+   "projection": "279d0d8c9edc272933b8278209e7f442529818cd560388eebdc7afc19af0d4fa",
+   "bounds": [
+    187,
+    166,
+    256,
+    260
+   ],
+   "pixels": 3265,
+   "gold_pixels": 849,
+   "copper_pixels": 588,
+   "eyes": 2,
+   "steam": 135,
+   "light_W": 58.0,
+   "lamp": [
+    225.833,
+    199.8
+   ]
+  },
+  {
+   "group": 8,
+   "cel": 2,
+   "clip": "Turn out",
+   "name": "BC08002.PCX",
+   "indices_sha256": "351be690e788d2b68f674198d82d38d8a48aeef4ceca47757dd3ede4ac17ae79",
+   "frame": 94,
+   "plate": "ce1575b73d34d382841d69ad3220814907640c84afb99b9b2fd2e856c4292e4b",
+   "projection": "5089074e891c5f0767208a1033f4bf502655d8c832e4c946d7e8debc1bab2524",
+   "bounds": [
+    183,
+    165,
+    255,
+    262
+   ],
+   "pixels": 3524,
+   "gold_pixels": 937,
+   "copper_pixels": 704,
+   "eyes": 1,
+   "steam": 135,
+   "light_W": 58.0,
+   "lamp": [
+    231.018,
+    199.72
+   ]
+  },
+  {
+   "group": 8,
+   "cel": 3,
+   "clip": "Turn out",
+   "name": "BC08003.PCX",
+   "indices_sha256": "5ba8e146ca24e5ba6bf6882783514e1179a5345a95da9cda301524abfe4fd4c0",
+   "frame": 95,
+   "plate": "8bc9e880e607d33d0917d52bf527ee3e116db1447408324168275c7699c16e4d",
+   "projection": "069ce87e4d320aeb47cc33d9309ffa64319a8e8716ac358826b7da228163619d",
+   "bounds": [
+    175,
+    167,
+    260,
+    262
+   ],
+   "pixels": 3889,
+   "gold_pixels": 1011,
+   "copper_pixels": 836,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    237.031,
+    199.164
+   ]
+  },
+  {
+   "group": 8,
+   "cel": 4,
+   "clip": "Turn out",
+   "name": "BC08004.PCX",
+   "indices_sha256": "650cd5faf9915c53d712c0300a1549c1897ebe0c3055ba80258b1088c94a7c55",
+   "frame": 96,
+   "plate": "e1087fc405440660238f3cb6424b368e6209b7a1ca7e6f6fe6a7627ee04c358c",
+   "projection": "68a25ce1d67e7249b1480438f5e0b207df1f8633cd9dea28203dea2f65ac4bee",
+   "bounds": [
+    173,
+    166,
+    259,
+    262
+   ],
+   "pixels": 4135,
+   "gold_pixels": 1098,
+   "copper_pixels": 965,
+   "eyes": 1,
+   "steam": 163,
+   "light_W": 58.0,
+   "lamp": [
+    244.019,
+    198.028
+   ]
+  },
+  {
+   "group": 8,
+   "cel": 5,
+   "clip": "Turn out",
+   "name": "BC08005.PCX",
+   "indices_sha256": "877679ad6985c122fa0fe872990334613a07d16327b82883ecdae2d907fa7689",
+   "frame": 97,
+   "plate": "17e61ad81a4401255848f93323e19faf76635fa82fb1448b817e57bffa2d81a9",
+   "projection": "f11520a68d4739194d81879f86de49d53bc11e099e2087c88d979620e88ef201",
+   "bounds": [
+    172,
+    166,
+    257,
+    259
+   ],
+   "pixels": 4187,
+   "gold_pixels": 1092,
+   "copper_pixels": 995,
+   "eyes": 1,
+   "steam": 160,
+   "light_W": 58.0,
+   "lamp": [
+    251.468,
+    196.04
+   ]
+  },
+  {
+   "group": 8,
+   "cel": 6,
+   "clip": "Turn out",
+   "name": "BC08006.PCX",
+   "indices_sha256": "99cc988bd94ffb91cf6d1b576064e2687c44c76a934aa835d4fb6d3d93e2174b",
+   "frame": 98,
+   "plate": "91c29f646011c42c8db38ae71db17320bc3deb66fad359823e3048b4148b1a0a",
+   "projection": "b05b3cee197c006ec2e25b60d143d75a20762d676ac7b37c340970aeb5be30d5",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4367,
+   "gold_pixels": 1137,
+   "copper_pixels": 1047,
+   "eyes": 1,
+   "steam": 162,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 0,
+   "clip": "Bite high",
+   "name": "BC11000.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 99,
+   "plate": "9a50f5523a53e66430d3a82cd6597307980815d42b1daed33ce36ff91e338295",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 1,
+   "clip": "Bite high",
+   "name": "BC11001.PCX",
+   "indices_sha256": "44177f08031e2b01f0061cb8b9f2aa9b712caa34a1f496f1ccb5ef8600e457a0",
+   "frame": 100,
+   "plate": "3c8ffc35732574d041419b89a1cc8c51fd7cd98c689201329ecd43e6eabeeaea",
+   "projection": "2919982998e6d620a17e9271e0c2354c1dd34fa8de387b1d85c4d5001f00bd95",
+   "bounds": [
+    172,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4372,
+   "gold_pixels": 1143,
+   "copper_pixels": 1047,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 59.979,
+   "lamp": [
+    257.787,
+    194.308
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 2,
+   "clip": "Bite high",
+   "name": "BC11002.PCX",
+   "indices_sha256": "85cb790c7e94b969b4fe7319c7030482b03bb26c821dd6017739e7ac0abff5fa",
+   "frame": 101,
+   "plate": "8e0f5f31f9b0926a7beaf11a4e85652c9098d43789ea68b42e15c0e268529a6e",
+   "projection": "4a89079b266942254fb97680187f27ba0b1443ef5a5d084bd92154e2e2412d1f",
+   "bounds": [
+    170,
+    166,
+    261,
+    263
+   ],
+   "pixels": 4364,
+   "gold_pixels": 1158,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 189,
+   "light_W": 58.881,
+   "lamp": [
+    256.764,
+    194.764
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 3,
+   "clip": "Bite high",
+   "name": "BC11003.PCX",
+   "indices_sha256": "2e28dff8ac688a941f9de679b057cfa5b980abad1efdb5a93c8abf51cf4d1d4b",
+   "frame": 102,
+   "plate": "225c5d14bb94df890edad9889ccccea51045b9d1f200eeaba7929ad05953a4aa",
+   "projection": "482d65d132eb72bfab6e35f98d2f149935b6739dab5a207e1f8c8c14dc12e50f",
+   "bounds": [
+    169,
+    166,
+    260,
+    262
+   ],
+   "pixels": 4391,
+   "gold_pixels": 1145,
+   "copper_pixels": 1025,
+   "eyes": 1,
+   "steam": 185,
+   "light_W": 56.413,
+   "lamp": [
+    255.714,
+    192.967
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 4,
+   "clip": "Bite high",
+   "name": "BC11004.PCX",
+   "indices_sha256": "d697c3fb851f40df9ad50a2ac83872b773c2b162059a8cb751aedb7168bcaddf",
+   "frame": 103,
+   "plate": "e2bb091955dca7fa1c6ef9317fd742591fd5b7219ef0ce22e0c8a982cf44c84c",
+   "projection": "0b19a98bb6ed067593d89ad52b345c49f4556ef2ef102d733e5f24965a01f6fb",
+   "bounds": [
+    174,
+    163,
+    264,
+    258
+   ],
+   "pixels": 4388,
+   "gold_pixels": 1138,
+   "copper_pixels": 1041,
+   "eyes": 1,
+   "steam": 202,
+   "light_W": 56.413,
+   "lamp": [
+    258.71,
+    185.3
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 5,
+   "clip": "Bite high",
+   "name": "BC11005.PCX",
+   "indices_sha256": "354e69e0736656858acbe51c36f92b01405787409ebcf15873724edce47688fb",
+   "frame": 104,
+   "plate": "0a82910da74da5f8416ed59f6a119108e46b7dca12e47047b90a8df60a039021",
+   "projection": "05c2bcc37f71e762567811caf5546702758def0b1230fb86e38096f81330baf6",
+   "bounds": [
+    183,
+    160,
+    268,
+    260
+   ],
+   "pixels": 4312,
+   "gold_pixels": 1125,
+   "copper_pixels": 1057,
+   "eyes": 1,
+   "steam": 201,
+   "light_W": 58.881,
+   "lamp": [
+    264.076,
+    177.576
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 6,
+   "clip": "Bite high",
+   "name": "BC11006.PCX",
+   "indices_sha256": "2e5c6132fca0b09652f6052f9d963554742844eae7d77c0196fc3e061d89a87b",
+   "frame": 105,
+   "plate": "3dfb16e7c92a6bef2f61df6e4c042014cb6f4420f838509fa16ebab579fc82b1",
+   "projection": "b34cf235531a591cfb02004fc42f7ccb42855b8a0ebb86791cb2fe0594d8b88b",
+   "bounds": [
+    183,
+    160,
+    273,
+    264
+   ],
+   "pixels": 4401,
+   "gold_pixels": 1123,
+   "copper_pixels": 1168,
+   "eyes": 1,
+   "steam": 190,
+   "light_W": 59.979,
+   "lamp": [
+    268.094,
+    175.495
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 7,
+   "clip": "Bite high",
+   "name": "BC11007.PCX",
+   "indices_sha256": "97e73379602452d050fd8ecd5672dbeba7f267e40235aeede7bf60aec9c5c0a9",
+   "frame": 106,
+   "plate": "3e326a6da08bb525d27435bfc25c553c34969ae0a8f9f7dba2bc9942331404b6",
+   "projection": "2b7bdc2022e0379593073609b2c188b21a7777c427dc5ff4d6864aba18d5076d",
+   "bounds": [
+    183,
+    160,
+    273,
+    264
+   ],
+   "pixels": 4409,
+   "gold_pixels": 1084,
+   "copper_pixels": 1213,
+   "eyes": 1,
+   "steam": 196,
+   "light_W": 58.0,
+   "lamp": [
+    268.695,
+    175.411
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 8,
+   "clip": "Bite high",
+   "name": "BC11008.PCX",
+   "indices_sha256": "a868ca3b5c5bceda0134b0e4276e3850932ba89cc1ee2f9f92055de40f027930",
+   "frame": 107,
+   "plate": "67d0e6271186fbf7bfd3f0b50a426c52f0658b2bd4b10b6bb9c6c7441a1e574c",
+   "projection": "25d1a76a3f6f489d69bae496e2bf6619ec875ee7db37a1d12d625f4e0e822d5c",
+   "bounds": [
+    183,
+    161,
+    272,
+    264
+   ],
+   "pixels": 4373,
+   "gold_pixels": 1096,
+   "copper_pixels": 1160,
+   "eyes": 1,
+   "steam": 200,
+   "light_W": 56.021,
+   "lamp": [
+    267.695,
+    177.912
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 9,
+   "clip": "Bite high",
+   "name": "BC11009.PCX",
+   "indices_sha256": "772189a11f87588d589d9cf839ed74c0a346ec925e908b86d5d358486666c60b",
+   "frame": 108,
+   "plate": "87dd0ff384770434e1f9e7ac0a9d797ad0cbb1fe3520aeb8d7d66da7218995f5",
+   "projection": "f4b5b79964a3c5a4ca758de59b9fbab088f872397095e7cffaebfc01bcea3291",
+   "bounds": [
+    183,
+    161,
+    273,
+    264
+   ],
+   "pixels": 4360,
+   "gold_pixels": 1082,
+   "copper_pixels": 1107,
+   "eyes": 1,
+   "steam": 198,
+   "light_W": 57.119,
+   "lamp": [
+    268.017,
+    179.114
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 10,
+   "clip": "Bite high",
+   "name": "BC11010.PCX",
+   "indices_sha256": "dc077fed0661ac7906c6d721d68484c7e2d028b04fc4e76388c9f7743baad0b3",
+   "frame": 109,
+   "plate": "4c8f9b827a74b64167806bb5f6b819a5837edf13724a6a46fcd1018506d7eb54",
+   "projection": "04dc87dffe9a065e3128d81c9df68f6b0a909ec58dec8c3a86edb5b650eeca22",
+   "bounds": [
+    183,
+    162,
+    274,
+    264
+   ],
+   "pixels": 4380,
+   "gold_pixels": 1078,
+   "copper_pixels": 1191,
+   "eyes": 1,
+   "steam": 208,
+   "light_W": 59.587,
+   "lamp": [
+    269.307,
+    178.657
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 11,
+   "clip": "Bite high",
+   "name": "BC11011.PCX",
+   "indices_sha256": "3084fa58a5a8f0f70f38ed26b4d3b499a1fe1e71483ea008f42e9c1b4dce78a4",
+   "frame": 110,
+   "plate": "f05cccfb4b96df5c6e6f354f4530b07b3bfc51e320b68703b0526cc60a4fd1c8",
+   "projection": "97eecb289cac0ccf10e9d767594a9174b0c578b5b3ddc96e5545a5a2bf02cdc5",
+   "bounds": [
+    183,
+    162,
+    272,
+    262
+   ],
+   "pixels": 4272,
+   "gold_pixels": 1120,
+   "copper_pixels": 1122,
+   "eyes": 1,
+   "steam": 192,
+   "light_W": 59.587,
+   "lamp": [
+    267.825,
+    183.002
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 12,
+   "clip": "Bite high",
+   "name": "BC11012.PCX",
+   "indices_sha256": "ef2f18423e8cc49aea2ae6a75fdf5ec20ace93fedd506453e29d52804192d95e",
+   "frame": 111,
+   "plate": "7de8784819d05a6333647471a3a522f112427e4b63dce081c295ee0739e1aa5d",
+   "projection": "aa65ae71ef880a6ed4eceb5f571121d1dc4837a721c03ef88b5bd792a6d710cc",
+   "bounds": [
+    180,
+    163,
+    269,
+    258
+   ],
+   "pixels": 4281,
+   "gold_pixels": 1132,
+   "copper_pixels": 1074,
+   "eyes": 1,
+   "steam": 186,
+   "light_W": 57.119,
+   "lamp": [
+    265.691,
+    186.38
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 13,
+   "clip": "Bite high",
+   "name": "BC11013.PCX",
+   "indices_sha256": "c290c23098695b44f6b64ad9c3d367340b5ae14ab2c4e73fb64c66356639f36f",
+   "frame": 112,
+   "plate": "55e3a7b82a6e4beefd9f5f03bed7ddd21961c4d90ee04dbd5db88d8655b68271",
+   "projection": "241fc44721fc65e337cb65ec25ffe61720a185895eddf4c346c40abefaffc620",
+   "bounds": [
+    173,
+    164,
+    263,
+    261
+   ],
+   "pixels": 4331,
+   "gold_pixels": 1138,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 160,
+   "light_W": 56.021,
+   "lamp": [
+    259.399,
+    192.494
+   ]
+  },
+  {
+   "group": 11,
+   "cel": 14,
+   "clip": "Bite high",
+   "name": "BC11014.PCX",
+   "indices_sha256": "59c67cc648d393356716f85ce1edcc4f3866c5f806a9dd18f0f89107a97878a8",
+   "frame": 113,
+   "plate": "732a713aa43b769c7f078e1876d396b6536a46e4aeb1d528cd069f93dda49bf3",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 0,
+   "clip": "Bite",
+   "name": "BC12000.PCX",
+   "indices_sha256": "7868e6ecd9828e7c335ff488a432e1fafa453cd3e21d08f24b91f410a53743b0",
+   "frame": 114,
+   "plate": "c8f3ee5f5e45a9d4a65ea641e2e44befd8df5cbe72770be1fd85aa18cc313632",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4366,
+   "gold_pixels": 1149,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 1,
+   "clip": "Bite",
+   "name": "BC12001.PCX",
+   "indices_sha256": "9561952765905bef668ee438040218f19822607d7522b50aec0f16a7053aa016",
+   "frame": 115,
+   "plate": "fca98874c91c57b5bfd78087f6ae816d9b2bb18910d2cc93dfe16153666a41ad",
+   "projection": "2919982998e6d620a17e9271e0c2354c1dd34fa8de387b1d85c4d5001f00bd95",
+   "bounds": [
+    172,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4368,
+   "gold_pixels": 1145,
+   "copper_pixels": 1045,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 59.979,
+   "lamp": [
+    257.787,
+    194.308
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 2,
+   "clip": "Bite",
+   "name": "BC12002.PCX",
+   "indices_sha256": "9e297957c3e945f72eb49e94c179a1497ecb85d38bff75688ea79ed8308455b3",
+   "frame": 116,
+   "plate": "3491f2ab50f1e9583725822bb98eeadfffa82353b18d565cbeff6f265805403e",
+   "projection": "dee7d03c28dd9704929efbfd7d7c007e451047097b07e87b1c25b78a44562f31",
+   "bounds": [
+    170,
+    166,
+    261,
+    263
+   ],
+   "pixels": 4365,
+   "gold_pixels": 1161,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 190,
+   "light_W": 58.881,
+   "lamp": [
+    256.764,
+    194.764
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 3,
+   "clip": "Bite",
+   "name": "BC12003.PCX",
+   "indices_sha256": "ec846193e424b7d2d9b15831a0fe5b85245b4c72e3fd4b2e267403f700ca6e40",
+   "frame": 117,
+   "plate": "0f15c8dc238caf60b2ab83fa061d72970e83d305bcdb546f2f79833b07ce1557",
+   "projection": "1d518d9273c48bc02f42a81d3ce10fbd957e3d785e8d311eb7af4f9e191688a1",
+   "bounds": [
+    169,
+    166,
+    260,
+    262
+   ],
+   "pixels": 4395,
+   "gold_pixels": 1144,
+   "copper_pixels": 1020,
+   "eyes": 1,
+   "steam": 187,
+   "light_W": 56.413,
+   "lamp": [
+    255.743,
+    193.04
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 4,
+   "clip": "Bite",
+   "name": "BC12004.PCX",
+   "indices_sha256": "cd0a99b5558e6061da3f41309674e8832721211fa27af3111a6fdca339d89915",
+   "frame": 118,
+   "plate": "0a5cee95ea20132518acf6a3d2495f7bf7f34380d27e3d2249c8152f5b14105a",
+   "projection": "6d65669bea59a12712adb8b37db6b8d71c941eb8a76d4ea77368b7e890a5a857",
+   "bounds": [
+    175,
+    165,
+    266,
+    259
+   ],
+   "pixels": 4408,
+   "gold_pixels": 1139,
+   "copper_pixels": 1012,
+   "eyes": 1,
+   "steam": 197,
+   "light_W": 56.413,
+   "lamp": [
+    260.837,
+    189.568
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 5,
+   "clip": "Bite",
+   "name": "BC12005.PCX",
+   "indices_sha256": "69c8df06fec86b3f26adcd857479a782707e58a08cc79f63dd69c98bd1efcca7",
+   "frame": 119,
+   "plate": "830618892b68da0cc55e8ef192c5a1470008420c441d591d693dd3186fc1a860",
+   "projection": "5f875742b78c8ac20680edba08d18df42aa14a9aaf1936a77d995e4ee53144eb",
+   "bounds": [
+    183,
+    165,
+    275,
+    261
+   ],
+   "pixels": 4401,
+   "gold_pixels": 1147,
+   "copper_pixels": 1052,
+   "eyes": 1,
+   "steam": 185,
+   "light_W": 58.881,
+   "lamp": [
+    270.98,
+    188.424
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 6,
+   "clip": "Bite",
+   "name": "BC12006.PCX",
+   "indices_sha256": "509d80fe6e996717ffc10c52edd4df0c7b89fd2ad4b30367f9b0165c7cd8bc6b",
+   "frame": 120,
+   "plate": "32e76f3e844f9d02cb6c1de81f2f80a1a042b21d29e0c5479c0ac3238443dd25",
+   "projection": "d6c880194fdbe254bbdb088cfb7fb8b220430fb60e617d3d6f78526e25517161",
+   "bounds": [
+    183,
+    167,
+    283,
+    265
+   ],
+   "pixels": 4291,
+   "gold_pixels": 1125,
+   "copper_pixels": 1106,
+   "eyes": 1,
+   "steam": 184,
+   "light_W": 59.979,
+   "lamp": [
+    278.761,
+    190.942
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 7,
+   "clip": "Bite",
+   "name": "BC12007.PCX",
+   "indices_sha256": "3eec0b1963e1c6c959f2e63a66d7f00cdde6b44dd61d969eb0ddbbea481cdc81",
+   "frame": 121,
+   "plate": "500f00ff5f06afa6ff6287499ca0c7978c95d9c4d49d2166300596c21793113c",
+   "projection": "f1f24891b973c6fa5b3170cb51949531a9cf33f000466eee27d851eba6789836",
+   "bounds": [
+    183,
+    167,
+    285,
+    265
+   ],
+   "pixels": 4256,
+   "gold_pixels": 1108,
+   "copper_pixels": 1150,
+   "eyes": 1,
+   "steam": 197,
+   "light_W": 58.0,
+   "lamp": [
+    279.881,
+    191.547
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 8,
+   "clip": "Bite",
+   "name": "BC12008.PCX",
+   "indices_sha256": "b38260983330e2784d0f776b5835311d3d9d6147addadd1b2c0b2519acad518f",
+   "frame": 122,
+   "plate": "32c06c53ec16eeab5e1bd5c51dc18a738683a5b84aa2641e9062d8e96672ac63",
+   "projection": "a52c76e453f543631cd09d077084d7702d055532c6a958f38d11ff6e97d9cee5",
+   "bounds": [
+    183,
+    167,
+    281,
+    265
+   ],
+   "pixels": 4316,
+   "gold_pixels": 1135,
+   "copper_pixels": 1089,
+   "eyes": 1,
+   "steam": 191,
+   "light_W": 56.021,
+   "lamp": [
+    276.592,
+    191.869
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 9,
+   "clip": "Bite",
+   "name": "BC12009.PCX",
+   "indices_sha256": "1e7636b673733b3f7dfdabbcc4bffb54d14279fa2df053ae4147e691c77fb91a",
+   "frame": 123,
+   "plate": "831aa088b460aaf3747743eaf9bb7140ce724d30a7077dc03a12b7078be3179b",
+   "projection": "ca02f7b0e7cc615eea2c3f1c618a00eed2a9b54b7c6339db4c3324de671aa7bc",
+   "bounds": [
+    183,
+    166,
+    281,
+    265
+   ],
+   "pixels": 4364,
+   "gold_pixels": 1171,
+   "copper_pixels": 1070,
+   "eyes": 1,
+   "steam": 193,
+   "light_W": 57.119,
+   "lamp": [
+    276.64,
+    193.092
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 10,
+   "clip": "Bite",
+   "name": "BC12010.PCX",
+   "indices_sha256": "89080da8b4024d61fe56447f1379317ee700a368155e9bff69ce738ac512fbbf",
+   "frame": 124,
+   "plate": "c09521ee125a5476ad4959a6acc9cb302cdc06ab001d1519ecd2973005a2dd8a",
+   "projection": "434dddae75da38796a054510060b842af0af9a80c24d58e7881261c42153f2f2",
+   "bounds": [
+    183,
+    166,
+    283,
+    265
+   ],
+   "pixels": 4257,
+   "gold_pixels": 1141,
+   "copper_pixels": 1100,
+   "eyes": 1,
+   "steam": 213,
+   "light_W": 59.587,
+   "lamp": [
+    279.025,
+    194.052
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 11,
+   "clip": "Bite",
+   "name": "BC12011.PCX",
+   "indices_sha256": "344896ef229ef00c6502d9abaa71846b21cfd002c8feff37334d763d199b19e9",
+   "frame": 125,
+   "plate": "fd6e511a003f9f9c0b4887c807630628176dfec978bbc05571222f39de91af10",
+   "projection": "3241e13d8ff6ff49f7e62bfd1913b4be2395ded6a3ff170892636bdaf8fd1508",
+   "bounds": [
+    183,
+    167,
+    277,
+    263
+   ],
+   "pixels": 4238,
+   "gold_pixels": 1151,
+   "copper_pixels": 1103,
+   "eyes": 1,
+   "steam": 184,
+   "light_W": 59.587,
+   "lamp": [
+    273.607,
+    193.721
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 12,
+   "clip": "Bite",
+   "name": "BC12012.PCX",
+   "indices_sha256": "d3c982a76b8fe3a67ce32aebfcbcaadc002df907fdaa1278fbcbd4fcf8191f22",
+   "frame": 126,
+   "plate": "ff9428f860e29ae0bd3ba0a9ff772c05242d9fd2f28a532f79ada952aadda46c",
+   "projection": "d5b0dc170567d69017f4ea3d9f432f6085031924c4b9e6addf702d9535ae474f",
+   "bounds": [
+    180,
+    167,
+    273,
+    259
+   ],
+   "pixels": 4238,
+   "gold_pixels": 1169,
+   "copper_pixels": 1052,
+   "eyes": 1,
+   "steam": 180,
+   "light_W": 57.119,
+   "lamp": [
+    269.365,
+    194.029
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 13,
+   "clip": "Bite",
+   "name": "BC12013.PCX",
+   "indices_sha256": "b1559c4c559d2b2c3a9ce582f0cdf53f931075f2a791eb616b7bdda600765d3f",
+   "frame": 127,
+   "plate": "9e4e566309b9dbe0963f3b81ac4f15c56c3119c2e384fe67a8f40732f33bdd78",
+   "projection": "809c48dbdd2f4df8f06a8f17b5f0c6af4c52e942f4a7c4dfdcbd2a385b7c8302",
+   "bounds": [
+    173,
+    165,
+    264,
+    261
+   ],
+   "pixels": 4332,
+   "gold_pixels": 1156,
+   "copper_pixels": 1066,
+   "eyes": 1,
+   "steam": 170,
+   "light_W": 56.021,
+   "lamp": [
+    259.873,
+    193.716
+   ]
+  },
+  {
+   "group": 12,
+   "cel": 14,
+   "clip": "Bite",
+   "name": "BC12014.PCX",
+   "indices_sha256": "d325fd7a90e5e5fab69202e7c40506468bbf75481727dd11cf94dbd44e8e61a9",
+   "frame": 128,
+   "plate": "75110e5f6f6a15d8048516adc467cae7d6ba9e5784071226847b5cdf14d81d57",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4366,
+   "gold_pixels": 1149,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 0,
+   "clip": "Bite low",
+   "name": "BC13000.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 129,
+   "plate": "60b9a34ec452819d9c026286b862807ee0b9168f07eb1e067bab5e16e1d006a6",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 1,
+   "clip": "Bite low",
+   "name": "BC13001.PCX",
+   "indices_sha256": "44177f08031e2b01f0061cb8b9f2aa9b712caa34a1f496f1ccb5ef8600e457a0",
+   "frame": 130,
+   "plate": "c746da6b8f793abd5213a126b942f216e78799bedbabb1792aad9f57e4a05205",
+   "projection": "2919982998e6d620a17e9271e0c2354c1dd34fa8de387b1d85c4d5001f00bd95",
+   "bounds": [
+    172,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4372,
+   "gold_pixels": 1143,
+   "copper_pixels": 1047,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 59.979,
+   "lamp": [
+    257.787,
+    194.308
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 2,
+   "clip": "Bite low",
+   "name": "BC13002.PCX",
+   "indices_sha256": "3660b49ee0a962021b035fe6d6ddc52552d2b7317f6b422f3121779bd335be59",
+   "frame": 131,
+   "plate": "cad6a27f0e04064261bb5b0a0988dcb9e27292f56606118faf3f195ad69d86a5",
+   "projection": "0576414ef1dbd0aeed236d83d3266acf21fc0e9435e88cba6250094e43dbc538",
+   "bounds": [
+    170,
+    166,
+    261,
+    263
+   ],
+   "pixels": 4364,
+   "gold_pixels": 1158,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 189,
+   "light_W": 58.881,
+   "lamp": [
+    256.764,
+    194.764
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 3,
+   "clip": "Bite low",
+   "name": "BC13003.PCX",
+   "indices_sha256": "7d50fca839a03429b01aac3b304f16e34ac0ad3a694440a17884a974369d206a",
+   "frame": 132,
+   "plate": "312f2a194ab8409c84ca4c942c354b69074e20ab6bd342c6a43ad9dffc29aea2",
+   "projection": "c489a72509c5a3a19ab4375cd151d82e8c6d711f4324520eacfa7c5d1351b5d0",
+   "bounds": [
+    169,
+    166,
+    260,
+    262
+   ],
+   "pixels": 4380,
+   "gold_pixels": 1141,
+   "copper_pixels": 1025,
+   "eyes": 1,
+   "steam": 183,
+   "light_W": 56.413,
+   "lamp": [
+    255.705,
+    193.129
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 4,
+   "clip": "Bite low",
+   "name": "BC13004.PCX",
+   "indices_sha256": "225b32056b41f80e56ec63ee5e1f2897f013823e7b6382ad4e83ddcb31b2acf8",
+   "frame": 133,
+   "plate": "69dde69c765d6a38cd6588d2b20715ce5a768ec61bdfe339641cb767d515ba5d",
+   "projection": "da124935da407c75f46d74c8654a1357097aa1235a341d7576db0e8ef342a121",
+   "bounds": [
+    172,
+    165,
+    262,
+    260
+   ],
+   "pixels": 4383,
+   "gold_pixels": 1134,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 189,
+   "light_W": 56.413,
+   "lamp": [
+    258.548,
+    194.895
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 5,
+   "clip": "Bite low",
+   "name": "BC13005.PCX",
+   "indices_sha256": "42c9e6bfeee555ffad1c1a89519ac6e2736c3c16d4d74fbe70823e562ce24303",
+   "frame": 134,
+   "plate": "6b03401b6a0b90e837c2e46c066db7fe1f3a6e08eb7ea2d88c6090791f696da1",
+   "projection": "983c40416367a67d2d24fd0462f0f86098a1132175b0a53a91500c3ba24a084e",
+   "bounds": [
+    180,
+    168,
+    268,
+    263
+   ],
+   "pixels": 4348,
+   "gold_pixels": 1166,
+   "copper_pixels": 1012,
+   "eyes": 1,
+   "steam": 176,
+   "light_W": 58.881,
+   "lamp": [
+    264.269,
+    202.867
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 6,
+   "clip": "Bite low",
+   "name": "BC13006.PCX",
+   "indices_sha256": "08cb823b3bb2ef550b1fdb9fd0d7d10a1180fab4d901a0e1f8d89b3796b32f76",
+   "frame": 135,
+   "plate": "7b49b601a6ce358a4d649f5b5ac58a6d68182534b961e42c680e93dbd4fb1f98",
+   "projection": "4be7526c16d52d2b7bf1865e19f5b04df0b87948ac886c5513f8e8f4c12e45bf",
+   "bounds": [
+    183,
+    166,
+    272,
+    266
+   ],
+   "pixels": 4238,
+   "gold_pixels": 1156,
+   "copper_pixels": 1091,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 59.979,
+   "lamp": [
+    267.723,
+    212.33
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 7,
+   "clip": "Bite low",
+   "name": "BC13007.PCX",
+   "indices_sha256": "76b7de74a784487e95170f0625cf9bdd05446bcd18645ed22f066429db6afb7d",
+   "frame": 136,
+   "plate": "47b7b109e8427472f1631683a1030805b12e448f8e0996ca5951df951f4cfc94",
+   "projection": "d45272cfb8e33dad5d89bec47a65d1412b7eb90750d22217a65968294bac6772",
+   "bounds": [
+    183,
+    165,
+    272,
+    266
+   ],
+   "pixels": 4180,
+   "gold_pixels": 1127,
+   "copper_pixels": 1135,
+   "eyes": 1,
+   "steam": 182,
+   "light_W": 58.0,
+   "lamp": [
+    268.113,
+    213.936
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 8,
+   "clip": "Bite low",
+   "name": "BC13008.PCX",
+   "indices_sha256": "33365d7bc771605f0945e993de336841485727d93db28e3550d8fe95e5cec393",
+   "frame": 137,
+   "plate": "15420ea1915e659b85cff4297c861feb2e5154c0696e4d6a850a34fbece86216",
+   "projection": "b10537214ad8b2b6ff6ea7569329f04d2c9f2e8d00d9ec74e0c06e4e2ca51fa8",
+   "bounds": [
+    183,
+    168,
+    271,
+    266
+   ],
+   "pixels": 4251,
+   "gold_pixels": 1159,
+   "copper_pixels": 1068,
+   "eyes": 1,
+   "steam": 172,
+   "light_W": 56.021,
+   "lamp": [
+    266.929,
+    210.695
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 9,
+   "clip": "Bite low",
+   "name": "BC13009.PCX",
+   "indices_sha256": "d13a8fa7d969a6137aa1af1ab513c49444c99cc0a5243fa509f3dfbc802921c0",
+   "frame": 138,
+   "plate": "aed25bc30fd59e39f30d1d7e1bcd11bc8f6175836d881885b31a6f1ea1678500",
+   "projection": "74ea494f9ce6bcf491b5fc2327097f4256c76f753b0ff242a5b9fecd8b03e9ea",
+   "bounds": [
+    183,
+    165,
+    271,
+    266
+   ],
+   "pixels": 4289,
+   "gold_pixels": 1166,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 172,
+   "light_W": 57.119,
+   "lamp": [
+    266.794,
+    211.842
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 10,
+   "clip": "Bite low",
+   "name": "BC13010.PCX",
+   "indices_sha256": "da12500228872fab9b9dc35afb8cda2a8a72cedb2b0e226850d6d6d28dc9b3f8",
+   "frame": 139,
+   "plate": "42fdd0a0973a42ec9c8ad6a023c7a05ff93e8ef74946774ec88e6542ca3a8caf",
+   "projection": "d4d05e563fb9eae4e1bc08019dfe6289bcfb231d7971df834c964a5ebd697e95",
+   "bounds": [
+    183,
+    164,
+    272,
+    266
+   ],
+   "pixels": 4209,
+   "gold_pixels": 1169,
+   "copper_pixels": 1118,
+   "eyes": 1,
+   "steam": 200,
+   "light_W": 59.587,
+   "lamp": [
+    267.644,
+    214.967
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 11,
+   "clip": "Bite low",
+   "name": "BC13011.PCX",
+   "indices_sha256": "f62bdc02cbdc6b6d317ea2a0e93ca9e134dc51340a7f98a6d07038349f3df739",
+   "frame": 140,
+   "plate": "ee9b5767fe3f1e3c37f9a4d285e1c31368a8b7acb75341631634799bd5860876",
+   "projection": "015fc6309ff599d95e8d9605bbb01fdfc6857451824ec3ae4bde49795485c5d6",
+   "bounds": [
+    179,
+    167,
+    270,
+    265
+   ],
+   "pixels": 4175,
+   "gold_pixels": 1161,
+   "copper_pixels": 1097,
+   "eyes": 1,
+   "steam": 170,
+   "light_W": 59.587,
+   "lamp": [
+    266.401,
+    207.735
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 12,
+   "clip": "Bite low",
+   "name": "BC13012.PCX",
+   "indices_sha256": "d37cc2d851e3e13988e0b0c3b74c2f7090123fd11ceeb16f9717522aa233774f",
+   "frame": 141,
+   "plate": "eeb1e836f8a14f71248262c66310791ac358e34053c7b32687d108feb99047f1",
+   "projection": "d43e10896481a8c0b9320dab9e530addbe8806767c29161e743f124bc434ae20",
+   "bounds": [
+    176,
+    169,
+    268,
+    259
+   ],
+   "pixels": 4176,
+   "gold_pixels": 1156,
+   "copper_pixels": 1054,
+   "eyes": 1,
+   "steam": 172,
+   "light_W": 57.119,
+   "lamp": [
+    264.539,
+    203.774
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 13,
+   "clip": "Bite low",
+   "name": "BC13013.PCX",
+   "indices_sha256": "3cb005b0cf4ac08fc846d561ce2e731a6630b15f40e76d3a05cff5fb94577d8f",
+   "frame": 142,
+   "plate": "d588faa1be7c73b57470136c2500d0898b6621fd78ea9b373abfa368effd13a8",
+   "projection": "ceebcec3e36c7ef7b8b2b05456f36ad53a59d0d9ba46dfeef3b78b3fb977f14e",
+   "bounds": [
+    173,
+    166,
+    263,
+    261
+   ],
+   "pixels": 4336,
+   "gold_pixels": 1154,
+   "copper_pixels": 1065,
+   "eyes": 1,
+   "steam": 168,
+   "light_W": 56.021,
+   "lamp": [
+    259.205,
+    195.2
+   ]
+  },
+  {
+   "group": 13,
+   "cel": 14,
+   "clip": "Bite low",
+   "name": "BC13014.PCX",
+   "indices_sha256": "59c67cc648d393356716f85ce1edcc4f3866c5f806a9dd18f0f89107a97878a8",
+   "frame": 143,
+   "plate": "d797d1d88305df8587a6b44202a33837fc621ee742670805f64dae01e4a4c12c",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 0,
+   "clip": "Swallow",
+   "name": "BC18000.PCX",
+   "indices_sha256": "7868e6ecd9828e7c335ff488a432e1fafa453cd3e21d08f24b91f410a53743b0",
+   "frame": 165,
+   "plate": "3defc112f22ff223d68bdca8cb2d33e31d2338917265c730c4aaf8cbb3668048",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4366,
+   "gold_pixels": 1149,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 1,
+   "clip": "Swallow",
+   "name": "BC18001.PCX",
+   "indices_sha256": "2332d553c2969ac25e733fc602dcc751236df802e8155800e4b7dbc96396357f",
+   "frame": 166,
+   "plate": "6b42a1094a60233626e7a9532f1d08577225d5c6fdad070e5db7f92a79e742e3",
+   "projection": "5b03e739ace1ea2f8fde158f45c1f21f5ce15cad6e59de58d3356619cd3e4507",
+   "bounds": [
+    172,
+    165,
+    262,
+    263
+   ],
+   "pixels": 4363,
+   "gold_pixels": 1168,
+   "copper_pixels": 1032,
+   "eyes": 1,
+   "steam": 163,
+   "light_W": 59.699,
+   "lamp": [
+    257.923,
+    193.83
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 2,
+   "clip": "Swallow",
+   "name": "BC18002.PCX",
+   "indices_sha256": "bee12d59bd2d46695df35192489872eefd2e7fbc0a40e528218bc335bf9d7ea0",
+   "frame": 167,
+   "plate": "3769c053939656db8430460eca398e3ead8e5b450f549d1edab7b242b97dce1c",
+   "projection": "70af837055aea449cbf58cd13c9b37fe2977a958bc41d9390d04322678a6d235",
+   "bounds": [
+    171,
+    166,
+    261,
+    263
+   ],
+   "pixels": 4379,
+   "gold_pixels": 1140,
+   "copper_pixels": 1049,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 59.859,
+   "lamp": [
+    257.375,
+    194.803
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 3,
+   "clip": "Swallow",
+   "name": "BC18003.PCX",
+   "indices_sha256": "12d9d77b2be6a404f61faef545e26870dfb5b2f2ea346021c451f82afbe6af6a",
+   "frame": 168,
+   "plate": "9d74149dc400be15cb59443dd820a70809a779f68651ff10dc8a1a7a07e076b7",
+   "projection": "2288f27faaac3b8373e1b5a226f8f28cb0b3159b972914a6422be1b01cc473cd",
+   "bounds": [
+    169,
+    166,
+    261,
+    263
+   ],
+   "pixels": 4393,
+   "gold_pixels": 1123,
+   "copper_pixels": 1041,
+   "eyes": 1,
+   "steam": 196,
+   "light_W": 58.334,
+   "lamp": [
+    256.504,
+    194.578
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 4,
+   "clip": "Swallow",
+   "name": "BC18004.PCX",
+   "indices_sha256": "8787f2fb4b3f0e9a64d6a19789bb46ad6981059b660f13b3069e53975bad34e2",
+   "frame": 169,
+   "plate": "98611c7a8a1e2e85fd6b01434ed22ec4d44026a5dbe47faa8c0070316b9b3210",
+   "projection": "355c90919612d46568432f294ea196273dbd834bc1baa419388b0c08e2d1bbc4",
+   "bounds": [
+    169,
+    166,
+    260,
+    262
+   ],
+   "pixels": 4373,
+   "gold_pixels": 1145,
+   "copper_pixels": 1025,
+   "eyes": 1,
+   "steam": 182,
+   "light_W": 56.506,
+   "lamp": [
+    255.728,
+    193.186
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 5,
+   "clip": "Swallow",
+   "name": "BC18005.PCX",
+   "indices_sha256": "c4142e6a5b347052a2eb239730902ccc4f2da59d090645082c746112f3f82078",
+   "frame": 170,
+   "plate": "404b888a8f7fc8bb4a64416c3249ffabefa9895d46990099d85f320e1092be6a",
+   "projection": "8b0d32a91b24576f0207a8a9cfd70eda32f624c3084046c53c98796a3a846d66",
+   "bounds": [
+    172,
+    165,
+    264,
+    260
+   ],
+   "pixels": 4395,
+   "gold_pixels": 1146,
+   "copper_pixels": 1026,
+   "eyes": 1,
+   "steam": 188,
+   "light_W": 56.032,
+   "lamp": [
+    258.41,
+    190.688
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 6,
+   "clip": "Swallow",
+   "name": "BC18006.PCX",
+   "indices_sha256": "315b1c0ca021fa891b16cd76048e3ac699d8d3f5b3416d425f5a566b5780ce3a",
+   "frame": 171,
+   "plate": "08fcf38d8b1b2b5ed1d2b9f803af566786fb076de60a3fd2b478a5859de6d292",
+   "projection": "afc3bc659ef9c465f98d10d7e4a3c8708f003e49503a98947a648faf3ca5d3be",
+   "bounds": [
+    179,
+    164,
+    269,
+    259
+   ],
+   "pixels": 4410,
+   "gold_pixels": 1130,
+   "copper_pixels": 1029,
+   "eyes": 1,
+   "steam": 191,
+   "light_W": 57.341,
+   "lamp": [
+    264.84,
+    188.509
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 7,
+   "clip": "Swallow",
+   "name": "BC18007.PCX",
+   "indices_sha256": "9e943022e933c7f921a0a0a7a7a0d94813321141fc3afbdfe5cda23e4b19a17e",
+   "frame": 172,
+   "plate": "77dcc26dfe713feefc623886076deaa5f80f59863f77f9c25ae51d10c053ae7e",
+   "projection": "9cd9073b19b7f981e0f4194c61c15a4a9124d5a9b402f1297d7ab4feac361350",
+   "bounds": [
+    183,
+    165,
+    277,
+    262
+   ],
+   "pixels": 4393,
+   "gold_pixels": 1176,
+   "copper_pixels": 1033,
+   "eyes": 1,
+   "steam": 195,
+   "light_W": 59.247,
+   "lamp": [
+    272.585,
+    188.654
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 8,
+   "clip": "Swallow",
+   "name": "BC18008.PCX",
+   "indices_sha256": "2099aff301c68ec6fc042c2004fe22699bfc08c052c2cccd2505714b4332e74a",
+   "frame": 173,
+   "plate": "b2d9159ce2497703672ab8735e17865607303878ce681d55194ce6bb26bb1c14",
+   "projection": "3ffa314905afe2b192f4e5b65e0e330bda5fc045b0dbae60f1b93cefcf1720af",
+   "bounds": [
+    183,
+    166,
+    283,
+    265
+   ],
+   "pixels": 4306,
+   "gold_pixels": 1147,
+   "copper_pixels": 1091,
+   "eyes": 1,
+   "steam": 185,
+   "light_W": 60.023,
+   "lamp": [
+    278.289,
+    190.687
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 9,
+   "clip": "Swallow",
+   "name": "BC18009.PCX",
+   "indices_sha256": "523286c4bbe4385bc4ec7cd9335400af54412a36d6d5fad838ea14099d57b1b2",
+   "frame": 174,
+   "plate": "76e9f94218ee2c38bec3ba999f7d13287416da262839fe03fb6763723026c8cf",
+   "projection": "b44f6d14df78602ff6c267fc52b51463cac44f9c7d37fe67737f81b0a152cd84",
+   "bounds": [
+    183,
+    167,
+    284,
+    265
+   ],
+   "pixels": 4275,
+   "gold_pixels": 1139,
+   "copper_pixels": 1124,
+   "eyes": 1,
+   "steam": 200,
+   "light_W": 58.966,
+   "lamp": [
+    279.659,
+    191.545
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 10,
+   "clip": "Swallow",
+   "name": "BC18010.PCX",
+   "indices_sha256": "4039d4f4ac29248d0979978cd4905def286c954478e96aae2d5155fedda4a404",
+   "frame": 175,
+   "plate": "ddcb5dfedbe602fa3aaa218c1e1f489d3144e2a33f34aa49cddabc7a5b37b95b",
+   "projection": "398eb94f33dbadd6ec9b359f9ec961fdc1b670629a97eb82732f319631d6d8f1",
+   "bounds": [
+    183,
+    167,
+    284,
+    265
+   ],
+   "pixels": 4277,
+   "gold_pixels": 1122,
+   "copper_pixels": 1138,
+   "eyes": 1,
+   "steam": 198,
+   "light_W": 57.034,
+   "lamp": [
+    279.175,
+    191.625
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 11,
+   "clip": "Swallow",
+   "name": "BC18011.PCX",
+   "indices_sha256": "a4ad3d5ce317da45482e047693f48afc1f768f674a605c749ca4492cf8492fd5",
+   "frame": 176,
+   "plate": "831af599d6d1ca182f67190526442b1b6a3b7ce4ed1f66f0a6019b6a5a1fb39b",
+   "projection": "cab2943e3603f1d115513544e1db9e93e1d808af5d3017f945ba9aa51ff43094",
+   "bounds": [
+    183,
+    166,
+    281,
+    265
+   ],
+   "pixels": 4318,
+   "gold_pixels": 1150,
+   "copper_pixels": 1116,
+   "eyes": 1,
+   "steam": 189,
+   "light_W": 55.977,
+   "lamp": [
+    276.241,
+    191.949
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 12,
+   "clip": "Swallow",
+   "name": "BC18012.PCX",
+   "indices_sha256": "cf67cbef047e9f3c103ac83d49badd404e62f4b10bf3a0d522489308ac34fb64",
+   "frame": 177,
+   "plate": "570d83fc7349302c068a476d769e15110c9e3267564d0b65e10e68d60fcf992e",
+   "projection": "df5faa3cb9abeb01fcd643291d9dd3aae52b4c04cb7f982b7eb12ffa841dd285",
+   "bounds": [
+    183,
+    167,
+    281,
+    265
+   ],
+   "pixels": 4348,
+   "gold_pixels": 1149,
+   "copper_pixels": 1079,
+   "eyes": 1,
+   "steam": 194,
+   "light_W": 56.753,
+   "lamp": [
+    276.261,
+    192.871
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 13,
+   "clip": "Swallow",
+   "name": "BC18013.PCX",
+   "indices_sha256": "9a5097205b7314beda07474a51de7ff97175b87c797334674c7b5335cce0c311",
+   "frame": 178,
+   "plate": "ae47d5a0dbc28aa2b05093991964469527a97a2ac44fe4d15f01eaf2f40079c1",
+   "projection": "d39e0fdfdc8a22511d80bd00033ee914008fbc067d247c8837e3f11f9b225292",
+   "bounds": [
+    183,
+    166,
+    283,
+    265
+   ],
+   "pixels": 4285,
+   "gold_pixels": 1116,
+   "copper_pixels": 1100,
+   "eyes": 1,
+   "steam": 200,
+   "light_W": 58.659,
+   "lamp": [
+    278.188,
+    193.75
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 14,
+   "clip": "Swallow",
+   "name": "BC18014.PCX",
+   "indices_sha256": "db299fea49b8715d9645feb0dafe310d0aed2979e92f4dd28eb6379db9d812bb",
+   "frame": 179,
+   "plate": "784849c93d8b70e9e48c17dbca0101420ec75241e1c6ed9a62fbeec69a9ce789",
+   "projection": "3a53ffec78406e333839a96dd5d80a0e599816b8954352a0e73e8b318c909d96",
+   "bounds": [
+    183,
+    168,
+    283,
+    265
+   ],
+   "pixels": 4265,
+   "gold_pixels": 1133,
+   "copper_pixels": 1106,
+   "eyes": 1,
+   "steam": 212,
+   "light_W": 59.968,
+   "lamp": [
+    278.307,
+    194.041
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 15,
+   "clip": "Swallow",
+   "name": "BC18015.PCX",
+   "indices_sha256": "979e2eaf80fe73aa47f3351b4ee34d3b95423486eba0a9c5ad631931cc512be5",
+   "frame": 180,
+   "plate": "db60a01b9eea11011f3ce4e4b80ff44bdaed9b6449ea563db65d82cfd134a39a",
+   "projection": "8e8f3555233c7a536e5b39c669bbd92a868447f4df2870c0718c0c643f35675d",
+   "bounds": [
+    183,
+    167,
+    277,
+    263
+   ],
+   "pixels": 4237,
+   "gold_pixels": 1150,
+   "copper_pixels": 1099,
+   "eyes": 1,
+   "steam": 183,
+   "light_W": 59.494,
+   "lamp": [
+    273.294,
+    193.701
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 16,
+   "clip": "Swallow",
+   "name": "BC18016.PCX",
+   "indices_sha256": "737d2f99e67b9d26cc17976a44024fa3c7e1ef738004a27932321dc07cc2691a",
+   "frame": 181,
+   "plate": "bff1c756de21b68e94f1d8d140719cd73b0654e251b4d4bd99fb9c6e866859da",
+   "projection": "3f4a8360dbab153d49a2eda17cbd4168cdd624c42bfb77df0f0a519ef2804296",
+   "bounds": [
+    182,
+    167,
+    275,
+    259
+   ],
+   "pixels": 4163,
+   "gold_pixels": 1133,
+   "copper_pixels": 1100,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 57.666,
+   "lamp": [
+    270.911,
+    193.931
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 17,
+   "clip": "Swallow",
+   "name": "BC18017.PCX",
+   "indices_sha256": "c2396425466874be3059918c37f222d5dd3991cfc4cfb5987c8e48773139d6b3",
+   "frame": 182,
+   "plate": "938e22174d42ca8fdf71afe0d1927a834ac5a8bf397be411a8c878444a4a2898",
+   "projection": "d4d5613d3e102ffe33b521a56336ef602e1074474d7394297cb2716f6ffdb290",
+   "bounds": [
+    176,
+    166,
+    268,
+    259
+   ],
+   "pixels": 4204,
+   "gold_pixels": 1145,
+   "copper_pixels": 1107,
+   "eyes": 1,
+   "steam": 179,
+   "light_W": 56.141,
+   "lamp": [
+    264.127,
+    194.011
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 18,
+   "clip": "Swallow",
+   "name": "BC18018.PCX",
+   "indices_sha256": "a65196a2f72f4710d69cfa0d4fbefd1561aae1448df674d819b9ff90d17932af",
+   "frame": 183,
+   "plate": "d596eda7dbca8e4f0056379f73e2cbac3af0f027d6bb83d7555698c243b6613a",
+   "projection": "356ab446acdd7b086fc028834baeb6573d48772833f720fd457c08763314664d",
+   "bounds": [
+    173,
+    165,
+    262,
+    262
+   ],
+   "pixels": 4255,
+   "gold_pixels": 1149,
+   "copper_pixels": 1108,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 56.301,
+   "lamp": [
+    258.492,
+    193.497
+   ]
+  },
+  {
+   "group": 18,
+   "cel": 19,
+   "clip": "Swallow",
+   "name": "BC18019.PCX",
+   "indices_sha256": "e30d0546379298d946677240bd4566c36ce47eaa17537380e5674ab922c7b96b",
+   "frame": 184,
+   "plate": "1b26076303e0a6001188e8c3c6cdc4e4c8b0fff8f9481bfe6b34ba37f613bc77",
+   "projection": "34d19d6e805033c7f891a03b5a14a1c07d36c20cd758e3cadb67784c1e666acb",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4272,
+   "gold_pixels": 1142,
+   "copper_pixels": 1109,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 0,
+   "clip": "Set out",
+   "name": "BC20000.PCX",
+   "indices_sha256": "7868e6ecd9828e7c335ff488a432e1fafa453cd3e21d08f24b91f410a53743b0",
+   "frame": 46,
+   "plate": "7588f9208803f278be968a59600120bb887da344a7acbe1fac6a5f5c58e8c87c",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4366,
+   "gold_pixels": 1149,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 1,
+   "clip": "Set out",
+   "name": "BC20001.PCX",
+   "indices_sha256": "4675a2980095593a78f8a6f88ffa7254fc542012a1086db17f78a4a5bbd2f7f1",
+   "frame": 47,
+   "plate": "7190097b080279ed29a55c913069caef6cd8f5e46424a58e2b893fe0104289be",
+   "projection": "099bfd2094e1d76f3b90f1b5b79ae2f32386a2fe76ca783514f5ebc4c7b3528a",
+   "bounds": [
+    172,
+    165,
+    261,
+    263
+   ],
+   "pixels": 4348,
+   "gold_pixels": 1148,
+   "copper_pixels": 1056,
+   "eyes": 1,
+   "steam": 164,
+   "light_W": 59.435,
+   "lamp": [
+    257.809,
+    193.017
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 2,
+   "clip": "Set out",
+   "name": "BC20002.PCX",
+   "indices_sha256": "552caf460181d495c26abbcb87e283677ae553411f6b4d8632f33a72c24d0e1a",
+   "frame": 48,
+   "plate": "870d3a6805be2fe301af7ad9c70bcd6a751db8dd72101fb701a96702ba7034ad",
+   "projection": "cca697dffd280c0aa9dc53f78f85de6fe588c34da13ba6e1fa5241ca9fc16370",
+   "bounds": [
+    172,
+    163,
+    261,
+    263
+   ],
+   "pixels": 4352,
+   "gold_pixels": 1134,
+   "copper_pixels": 1054,
+   "eyes": 1,
+   "steam": 161,
+   "light_W": 55.97,
+   "lamp": [
+    256.9,
+    190.475
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 3,
+   "clip": "Set out",
+   "name": "BC20003.PCX",
+   "indices_sha256": "80dc65d63f8158ff8e1cc322efffa5b60f78376004e9a256a9545132a0cfcb7e",
+   "frame": 49,
+   "plate": "add670219b44912e55eb214853eaf53eca7ade84f91fe847423dfc490848249f",
+   "projection": "b5dd0b4e83bcb25e747054acae3cf907f9cc05d33491eac8a0eec5aa1b7f0b39",
+   "bounds": [
+    171,
+    161,
+    260,
+    263
+   ],
+   "pixels": 4394,
+   "gold_pixels": 1119,
+   "copper_pixels": 1050,
+   "eyes": 1,
+   "steam": 155,
+   "light_W": 59.435,
+   "lamp": [
+    256.275,
+    187.655
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 4,
+   "clip": "Set out",
+   "name": "BC20004.PCX",
+   "indices_sha256": "ec392047d7d7805368733f58fe8f979961b180d159f3153c5d75ef713c305abb",
+   "frame": 50,
+   "plate": "f8e1446682b79e22e6c0cba42b825181e094fd24d7dc5a8bfb3082a9e310cce6",
+   "projection": "a27a587bff3c569dfe6e1ff788e426edbf0a9c85b01981c3120e96a1fabfd9b3",
+   "bounds": [
+    172,
+    160,
+    261,
+    263
+   ],
+   "pixels": 4413,
+   "gold_pixels": 1139,
+   "copper_pixels": 1068,
+   "eyes": 1,
+   "steam": 167,
+   "light_W": 58.0,
+   "lamp": [
+    256.466,
+    186.456
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 5,
+   "clip": "Set out",
+   "name": "BC20005.PCX",
+   "indices_sha256": "bfb0af575b9bc63b10b404b332f07a1788548e645c98c322122efa451c6d809a",
+   "frame": 51,
+   "plate": "7a921ead429391ece006474d4d612e9b5ff39d1a2c40c1496777cd9ec2ada7e1",
+   "projection": "c9db51fb7c01303204c5c54be85cceb986f44280f693c66b635ea7ddcb417408",
+   "bounds": [
+    172,
+    159,
+    261,
+    263
+   ],
+   "pixels": 4434,
+   "gold_pixels": 1139,
+   "copper_pixels": 1050,
+   "eyes": 1,
+   "steam": 173,
+   "light_W": 56.565,
+   "lamp": [
+    257.125,
+    186.357
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 6,
+   "clip": "Set out",
+   "name": "BC20006.PCX",
+   "indices_sha256": "21b91f9230c0c641932e9aa3981b8e1f040715b8b14fe0a564ba57ca8416ed7a",
+   "frame": 52,
+   "plate": "1f078c41aa92119158f391496aa40d818b4579087289b774f46878b051b7257a",
+   "projection": "2f52a4dea6693a463660fb888a9ae98f520d471bcc3d38860b578e9a2fc256e4",
+   "bounds": [
+    172,
+    160,
+    262,
+    263
+   ],
+   "pixels": 4430,
+   "gold_pixels": 1140,
+   "copper_pixels": 1079,
+   "eyes": 1,
+   "steam": 164,
+   "light_W": 60.03,
+   "lamp": [
+    258.016,
+    187.499
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 7,
+   "clip": "Set out",
+   "name": "BC20007.PCX",
+   "indices_sha256": "96f2a784ce6fe9955e4fc3e8b913e9ece194a64a0cf54dc158a8f8a78ea201a2",
+   "frame": 53,
+   "plate": "2885e3ed0a704b40b12d5e71b3b3c3fb8baa4d8732575da7a9101877cafab916",
+   "projection": "3cc07cda10264df1073a4485b5359fc3037d0a93e7c66095c92d5a86bdbf4d73",
+   "bounds": [
+    172,
+    160,
+    263,
+    263
+   ],
+   "pixels": 4422,
+   "gold_pixels": 1170,
+   "copper_pixels": 1078,
+   "eyes": 1,
+   "steam": 180,
+   "light_W": 56.565,
+   "lamp": [
+    258.748,
+    188.547
+   ]
+  },
+  {
+   "group": 20,
+   "cel": 8,
+   "clip": "Set out",
+   "name": "BC20008.PCX",
+   "indices_sha256": "0f34e43c41262410e59a4bf8c7c401a9e79ee77582e4fac42ce53f532088673c",
+   "frame": 54,
+   "plate": "df99c6abcf79cf54599d9263df9cd0b3108754cad5fb60ddbf62108cbdb64f2d",
+   "projection": "bce37668616e369282ab5676d77caffae626d0b9028e9f16446c90b3e3b54064",
+   "bounds": [
+    172,
+    161,
+    263,
+    263
+   ],
+   "pixels": 4420,
+   "gold_pixels": 1149,
+   "copper_pixels": 1090,
+   "eyes": 1,
+   "steam": 185,
+   "light_W": 58.0,
+   "lamp": [
+    259.002,
+    189.728
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 0,
+   "clip": "Brake",
+   "name": "BC21000.PCX",
+   "indices_sha256": "51e5f885081b17187cfafac0c68039c3d77746c2fa4aa6bf1fc3821a375444d5",
+   "frame": 75,
+   "plate": "61c5172e65059d281ccb5586b7bf637a5ea42badf07aa1c6084a4d921d510e68",
+   "projection": "bce37668616e369282ab5676d77caffae626d0b9028e9f16446c90b3e3b54064",
+   "bounds": [
+    172,
+    161,
+    263,
+    263
+   ],
+   "pixels": 4411,
+   "gold_pixels": 1150,
+   "copper_pixels": 1090,
+   "eyes": 1,
+   "steam": 169,
+   "light_W": 58.0,
+   "lamp": [
+    259.002,
+    189.728
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 1,
+   "clip": "Brake",
+   "name": "BC21001.PCX",
+   "indices_sha256": "ff1a0f980e32936423e975487f69bf440377167ee4ca418d934c2facec96a5e0",
+   "frame": 76,
+   "plate": "487c0e140240ec87539c7bcce67531436274892769c6f90239069341c922ca96",
+   "projection": "e3b2ae01bc6e72d1609e84cc6b9078ff934bc5e4e260b3a5c9157a20f3314b68",
+   "bounds": [
+    173,
+    161,
+    263,
+    263
+   ],
+   "pixels": 4412,
+   "gold_pixels": 1166,
+   "copper_pixels": 1088,
+   "eyes": 1,
+   "steam": 175,
+   "light_W": 59.758,
+   "lamp": [
+    259.407,
+    190.419
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 2,
+   "clip": "Brake",
+   "name": "BC21002.PCX",
+   "indices_sha256": "debc9d9e11b9019c5a73ed8948b6ff2405668051a33c516f4e9f74256fb88283",
+   "frame": 77,
+   "plate": "e21c7379d437be75c941b025318644220b41701e716da97a3c682e208aacda94",
+   "projection": "5139f78d48238d91af560f2f81d6a002b9eff99b25682298e9b6d9de2181880a",
+   "bounds": [
+    174,
+    162,
+    264,
+    263
+   ],
+   "pixels": 4444,
+   "gold_pixels": 1163,
+   "copper_pixels": 1069,
+   "eyes": 1,
+   "steam": 176,
+   "light_W": 56.242,
+   "lamp": [
+    259.831,
+    191.234
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 3,
+   "clip": "Brake",
+   "name": "BC21003.PCX",
+   "indices_sha256": "f3791b95bd6a23ae5cf955d78cea4a8adc665c1c3ecd0cc90328f4dbc72fa0fb",
+   "frame": 78,
+   "plate": "46701f840333e55547e6c393acfbe19c299e21de3c08cd66e78ed933be80990e",
+   "projection": "e61d01e7de175b605a109947950ff332b70a68de510251d021cafebff0abfe6f",
+   "bounds": [
+    175,
+    162,
+    264,
+    263
+   ],
+   "pixels": 4441,
+   "gold_pixels": 1153,
+   "copper_pixels": 1074,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 58.0,
+   "lamp": [
+    259.527,
+    191.351
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 4,
+   "clip": "Brake",
+   "name": "BC21004.PCX",
+   "indices_sha256": "fd4812e196feda034117ed02628143ea7cf8a55ff0e504bb7e83b806ec98e5cb",
+   "frame": 79,
+   "plate": "d9c156c6d564da27942a5cc1e3f9119122874a8621d303bc1ad85865f6aef05e",
+   "projection": "fa244723569d283957adfe1896fe22c6eae263e738f5298dc3c57f662ed8b47c",
+   "bounds": [
+    174,
+    163,
+    263,
+    263
+   ],
+   "pixels": 4397,
+   "gold_pixels": 1176,
+   "copper_pixels": 1060,
+   "eyes": 1,
+   "steam": 155,
+   "light_W": 59.758,
+   "lamp": [
+    259.006,
+    192.285
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 5,
+   "clip": "Brake",
+   "name": "BC21005.PCX",
+   "indices_sha256": "6df07a98d7b812a7e234feb4bf52c7ef1bf0284b36d6bb1d007b9fcc6bd8791b",
+   "frame": 80,
+   "plate": "401856ef7c617f3da25d8cbd6f12c32e27323159756ea780ac52d1a1ef3f33ff",
+   "projection": "cb9016d0c51133237dd8f5f9eebca8c10432c654a756e130ae1bfe194e111899",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4368,
+   "gold_pixels": 1132,
+   "copper_pixels": 1063,
+   "eyes": 1,
+   "steam": 162,
+   "light_W": 56.242,
+   "lamp": [
+    258.609,
+    193.913
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 6,
+   "clip": "Brake",
+   "name": "BC21006.PCX",
+   "indices_sha256": "8561455cc86c1abae9b0133ffa97f413a4abaec4275a6001f9c1525ba3ce0015",
+   "frame": 81,
+   "plate": "993949f39a77b5a72250e50fd47426153b02ab4f6f3ea98b6cf7efdf8f16780e",
+   "projection": "7fd84830a1fee1d5f6c8850975d532dcc2b19bc7e134257c7da58bd7eef71647",
+   "bounds": [
+    172,
+    166,
+    262,
+    263
+   ],
+   "pixels": 4340,
+   "gold_pixels": 1143,
+   "copper_pixels": 1035,
+   "eyes": 1,
+   "steam": 165,
+   "light_W": 58.0,
+   "lamp": [
+    258.271,
+    195.097
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 7,
+   "clip": "Brake",
+   "name": "BC21007.PCX",
+   "indices_sha256": "735a74c890d2b4d3e23ab340f73c8a410e758d203335192f96594421d8b2c4d9",
+   "frame": 82,
+   "plate": "1aceafc5cddbfa39421c9adc976275c37b476ba39c7f1f6a0b7938007dab1c0b",
+   "projection": "263ee2c6b02e59ac71939042132512a42fa5ce117f9ebe09a9f2ee6b4735dfd2",
+   "bounds": [
+    172,
+    166,
+    262,
+    263
+   ],
+   "pixels": 4323,
+   "gold_pixels": 1162,
+   "copper_pixels": 1029,
+   "eyes": 1,
+   "steam": 148,
+   "light_W": 59.758,
+   "lamp": [
+    258.096,
+    194.678
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 8,
+   "clip": "Brake",
+   "name": "BC21008.PCX",
+   "indices_sha256": "53cd75795e74286c4e565258834dce4235045a087238bdeb84b09ea3420488e5",
+   "frame": 83,
+   "plate": "f6daff195d84990ab2979cd851d2c6b8b10c3aaf36a21da89c9d7e9a505320ac",
+   "projection": "7ec78d81d9095d705854b784df0d3730260121d3b165af13f75a5e75950ff807",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4372,
+   "gold_pixels": 1162,
+   "copper_pixels": 1035,
+   "eyes": 1,
+   "steam": 164,
+   "light_W": 56.242,
+   "lamp": [
+    258.093,
+    193.116
+   ]
+  },
+  {
+   "group": 21,
+   "cel": 9,
+   "clip": "Brake",
+   "name": "BC21009.PCX",
+   "indices_sha256": "9220aa34c0e52e37da261d6e150c72496a84d3809c9d31ea5992c1bb690ce983",
+   "frame": 84,
+   "plate": "4355185a986fa0b27a222227ac52163ed4fabad5de86031ce51cb7fe89fa1212",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4371,
+   "gold_pixels": 1150,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 22,
+   "cel": 0,
+   "clip": "Wreck at rest",
+   "name": "BC22000.PCX",
+   "indices_sha256": "5033c508afa5e9567a6475ae05469d7aeae26bf90c95f13946fa7ca554507b06",
+   "frame": 240,
+   "plate": "df9bd60f0f6f1279146e67929d03f74bde93da6cada3bb720aa7fe9f524fd46f",
+   "projection": "6b60d6217b9e90973c533803f6af55a31356935bec015c9b9117605235e4a158",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3845,
+   "gold_pixels": 1107,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 0,
+   "light_W": 4.06,
+   "lamp": [
+    251.628,
+    217.633
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 0,
+   "clip": "Repair restart",
+   "name": "BC24000.PCX",
+   "indices_sha256": "5033c508afa5e9567a6475ae05469d7aeae26bf90c95f13946fa7ca554507b06",
+   "frame": 240,
+   "plate": "df9bd60f0f6f1279146e67929d03f74bde93da6cada3bb720aa7fe9f524fd46f",
+   "projection": "6b60d6217b9e90973c533803f6af55a31356935bec015c9b9117605235e4a158",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3845,
+   "gold_pixels": 1107,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 0,
+   "light_W": 4.06,
+   "lamp": [
+    251.628,
+    217.633
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 1,
+   "clip": "Repair restart",
+   "name": "BC24001.PCX",
+   "indices_sha256": "5103f8df84d6c7be21583b12123612818e7073250fe741ada2193afa0492b68e",
+   "frame": 238,
+   "plate": "e4986fc36e56ef8639a0792e6eec5732d088af6be978fd8abebcc1dc76701573",
+   "projection": "dded8c4da2f920f37e5c12c8c1340abe3d1bd3f5d0fb2df0a2602fd4ceaf63cc",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3846,
+   "gold_pixels": 1108,
+   "copper_pixels": 1035,
+   "eyes": 1,
+   "steam": 0,
+   "light_W": 4.654,
+   "lamp": [
+    251.932,
+    217.396
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 2,
+   "clip": "Repair restart",
+   "name": "BC24002.PCX",
+   "indices_sha256": "50215db47a64f8b125ca96caa4f6dd133122d35536b6dfefe230f076373fa592",
+   "frame": 236,
+   "plate": "ecd068e3c8b64173eebdd365641d49fab8de32fcf33d1405fe7d19a3d37d0923",
+   "projection": "79604db35081e10e75dc2894b48e3f24882c4a1ccc6f7749502ad8a2f7bd8681",
+   "bounds": [
+    170,
+    187,
+    265,
+    266
+   ],
+   "pixels": 3880,
+   "gold_pixels": 1119,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 31,
+   "light_W": 14.314,
+   "lamp": [
+    249.512,
+    218.621
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 3,
+   "clip": "Repair restart",
+   "name": "BC24003.PCX",
+   "indices_sha256": "87998ec69d07ec451330ed1de0da8c58c5bc18cf7cf040eb8b91a83dd36036f7",
+   "frame": 234,
+   "plate": "d568469684cbd2bbf2819f3a364611560f4b7523496c647f2637f56aa8632723",
+   "projection": "14e998035371c3ea4080c63184d244fe14ee822089f77fce85a90d41e8469846",
+   "bounds": [
+    170,
+    185,
+    265,
+    266
+   ],
+   "pixels": 3984,
+   "gold_pixels": 1126,
+   "copper_pixels": 1030,
+   "eyes": 1,
+   "steam": 108,
+   "light_W": 30.638,
+   "lamp": [
+    246.923,
+    217.611
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 4,
+   "clip": "Repair restart",
+   "name": "BC24004.PCX",
+   "indices_sha256": "f1996c4b534e58590f4b2621905069d5ddd312ba3f11df36b8df835ecd35074e",
+   "frame": 232,
+   "plate": "fcace012afcb7c7e4b8290447502b3e5594b43921e30743a777d8c2c87a2cc14",
+   "projection": "65e5b6fff6c08bace6c4f0473c2a0ab39a5f2527ad2d63554ba303f67ea99235",
+   "bounds": [
+    170,
+    181,
+    265,
+    266
+   ],
+   "pixels": 4083,
+   "gold_pixels": 1094,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 160,
+   "light_W": 44.805,
+   "lamp": [
+    249.42,
+    215.184
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 5,
+   "clip": "Repair restart",
+   "name": "BC24005.PCX",
+   "indices_sha256": "62ae8edb6ba1bc1a2a19aa4486d055ffd364561c4602dc42715fb2ea3405717e",
+   "frame": 230,
+   "plate": "02f03029df545c107eb3a28784b687ee87ec84c320eeed7c9dac679576d2b5c1",
+   "projection": "d02af2e654b1f3b9de9899a6024289b88ce00e7c9e9790a4ab13b9d69d30ee21",
+   "bounds": [
+    170,
+    181,
+    264,
+    266
+   ],
+   "pixels": 4068,
+   "gold_pixels": 1097,
+   "copper_pixels": 1024,
+   "eyes": 1,
+   "steam": 171,
+   "light_W": 54.9,
+   "lamp": [
+    250.392,
+    216.129
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 6,
+   "clip": "Repair restart",
+   "name": "BC24006.PCX",
+   "indices_sha256": "143c5633bdee4c67e373aa859c0299a79531f77e4d62b8ba0e8bd275ee967ef5",
+   "frame": 228,
+   "plate": "295b3b56270377b0f42f2dd8f2cb5e0a6c83c00bddfd3942fb33ba8c00236899",
+   "projection": "02b6eb737d311d71f087b45891b10ddb92e0a6bd60db2616f46fe2e86ecce0ac",
+   "bounds": [
+    171,
+    178,
+    260,
+    265
+   ],
+   "pixels": 4062,
+   "gold_pixels": 1099,
+   "copper_pixels": 1025,
+   "eyes": 1,
+   "steam": 180,
+   "light_W": 59.534,
+   "lamp": [
+    248.621,
+    215.605
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 7,
+   "clip": "Repair restart",
+   "name": "BC24007.PCX",
+   "indices_sha256": "4f95c629213525d74d42a953c00f1bed13e2540f78fdff998a04301a6db801e1",
+   "frame": 227,
+   "plate": "ade621a01ac24f59715cb28c39c3d2c6d0f3fb27df149ff08828ca289be02a2c",
+   "projection": "af95bf6c5aa14cd9c954f869e2d9b8759db7306c1164d926f3193491302b6930",
+   "bounds": [
+    173,
+    176,
+    257,
+    265
+   ],
+   "pixels": 4084,
+   "gold_pixels": 1096,
+   "copper_pixels": 1015,
+   "eyes": 1,
+   "steam": 168,
+   "light_W": 60.009,
+   "lamp": [
+    248.324,
+    211.713
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 8,
+   "clip": "Repair restart",
+   "name": "BC24008.PCX",
+   "indices_sha256": "286b6a4c9e4485fbd9372b7af073eeef034c959c55fe66dfc241cb230d6639c6",
+   "frame": 226,
+   "plate": "5760f24fc927185609ca55259b59aa311a34d6476a115e9fbdf635f5ca766e11",
+   "projection": "5d1e21f871b4d2dbf0168e47d3b8fae078aaf0226a0f9b398110b36bb36a3ff8",
+   "bounds": [
+    171,
+    175,
+    255,
+    264
+   ],
+   "pixels": 4100,
+   "gold_pixels": 1110,
+   "copper_pixels": 1012,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 59.097,
+   "lamp": [
+    249.137,
+    206.518
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 9,
+   "clip": "Repair restart",
+   "name": "BC24009.PCX",
+   "indices_sha256": "948116ac7d8d001500cf10ccfd9000e23a96f22059477d507d9287452113bbe1",
+   "frame": 225,
+   "plate": "8ae23165b7309739ed025ae7898fac51c5fbb8d19176dc78c861af163d510eff",
+   "projection": "81a7711705efe1647c3ebc5a30047855cd190a188f58ecaca7ad19acb05fb2a5",
+   "bounds": [
+    170,
+    172,
+    257,
+    264
+   ],
+   "pixels": 4182,
+   "gold_pixels": 1140,
+   "copper_pixels": 1027,
+   "eyes": 1,
+   "steam": 168,
+   "light_W": 57.428,
+   "lamp": [
+    251.309,
+    201.403
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 10,
+   "clip": "Repair restart",
+   "name": "BC24010.PCX",
+   "indices_sha256": "0091a62ef03cabebaa8df28627cc2d8b6aa13d732cf3cf18185b359ccea303b6",
+   "frame": 224,
+   "plate": "dd51e4f017c978c9c5bd8db31d1a8317720b0531927b6414c7db8acda4b455d4",
+   "projection": "1aae5a2afded3d3a05f34610be201e519ea6a7b0f2e77b9b37db9f2be2ae78a2",
+   "bounds": [
+    170,
+    167,
+    258,
+    263
+   ],
+   "pixels": 4311,
+   "gold_pixels": 1109,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 179,
+   "light_W": 56.153,
+   "lamp": [
+    253.568,
+    194.757
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 11,
+   "clip": "Repair restart",
+   "name": "BC24011.PCX",
+   "indices_sha256": "e8a064a95049bfcd6ad1ec86ca94e377d91cab164dd51dbf61f6fce5c0e38ed3",
+   "frame": 223,
+   "plate": "4b81a036c463faf664246dd5dec6a0f23567a4916ab194d0c14d2aea645c2526",
+   "projection": "eaa37acd4c57f2f60e3362c2f1305170f7fa9c6161bdc49ec38369c659b53f89",
+   "bounds": [
+    171,
+    162,
+    259,
+    262
+   ],
+   "pixels": 4366,
+   "gold_pixels": 1097,
+   "copper_pixels": 1027,
+   "eyes": 1,
+   "steam": 188,
+   "light_W": 56.153,
+   "lamp": [
+    254.985,
+    187.121
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 12,
+   "clip": "Repair restart",
+   "name": "BC24012.PCX",
+   "indices_sha256": "b12ad6f7f3af698f81810e203f8fd7a40dfe71011b2a76f80ed9772d348f9c57",
+   "frame": 222,
+   "plate": "99f2229241c5479b35313595fe94dab3228809a8858b22a8b8aafa412ac14373",
+   "projection": "ffdd55afda3bd8f83a8f92283cd4f78599d7a3ae0288acbbec54273821b541b8",
+   "bounds": [
+    171,
+    159,
+    259,
+    261
+   ],
+   "pixels": 4392,
+   "gold_pixels": 1107,
+   "copper_pixels": 1023,
+   "eyes": 1,
+   "steam": 192,
+   "light_W": 57.428,
+   "lamp": [
+    255.033,
+    181.348
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 13,
+   "clip": "Repair restart",
+   "name": "BC24013.PCX",
+   "indices_sha256": "c8add00da28d5c8dccb4d58f5821b4c4d35c997eb1760e07712eb190ceb90f58",
+   "frame": 221,
+   "plate": "cf130884505b3ee20f42da1336a9593d49e8714522755ba302c81c6b09f1e4c9",
+   "projection": "ed680fb46236c81346c16db3c29d75cac4cfdf6cb0c9e7e8d8d92b8926c90b2d",
+   "bounds": [
+    171,
+    159,
+    259,
+    261
+   ],
+   "pixels": 4406,
+   "gold_pixels": 1104,
+   "copper_pixels": 997,
+   "eyes": 1,
+   "steam": 201,
+   "light_W": 59.097,
+   "lamp": [
+    254.698,
+    180.033
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 14,
+   "clip": "Repair restart",
+   "name": "BC24014.PCX",
+   "indices_sha256": "334983c6af765999d68cc0078060aedf4c706bad31fae0b20b829abd3a9d2ab2",
+   "frame": 220,
+   "plate": "9e3163dfa7ce30bdf4d89b4b3fa869a60f024f1a8c6f3c66d5e0b9547c68433d",
+   "projection": "98e516a0e87d9f52cfc74de6f4f370a7f95877eea3dd51b9f1fa5b17f8347630",
+   "bounds": [
+    171,
+    160,
+    260,
+    261
+   ],
+   "pixels": 4391,
+   "gold_pixels": 1106,
+   "copper_pixels": 1032,
+   "eyes": 1,
+   "steam": 193,
+   "light_W": 60.009,
+   "lamp": [
+    255.771,
+    184.285
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 15,
+   "clip": "Repair restart",
+   "name": "BC24015.PCX",
+   "indices_sha256": "bde73cb8c6198c4adc8ff52d7f98d6959be0ada34c06308fe127ff579e1594bb",
+   "frame": 219,
+   "plate": "f28c5f585a426d81da7ac73b0edb44541ee3a647ac67bb6529c26fd399895dea",
+   "projection": "e45bd9235fd7a6c13a344f7a57f12b17c549eb710610567416ee5ebea45ec5b9",
+   "bounds": [
+    172,
+    163,
+    261,
+    262
+   ],
+   "pixels": 4370,
+   "gold_pixels": 1136,
+   "copper_pixels": 1033,
+   "eyes": 1,
+   "steam": 179,
+   "light_W": 59.534,
+   "lamp": [
+    257.261,
+    190.19
+   ]
+  },
+  {
+   "group": 24,
+   "cel": 16,
+   "clip": "Repair restart",
+   "name": "BC24016.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 218,
+   "plate": "38dd84b337094604b7afc50e619d7c7df5c2011ba2226438e7c5d9d7ff3c22d1",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 25,
+   "cel": 0,
+   "clip": "Motionless",
+   "name": "BC25000.PCX",
+   "indices_sha256": "c828f7d194acc9e936b79545c4a15297b196768fe40c8091e44ff38862d152b2",
+   "frame": 1,
+   "plate": "0e18f3727f1afb4e0a685e8dbac4450507cbe7199207f39c9ee7454e28ee6295",
+   "projection": "5976dc65716078ee98de86dec36a42c0349138f60f4b65a7b57ebc1a21b7dae8",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4365,
+   "gold_pixels": 1151,
+   "copper_pixels": 1040,
+   "eyes": 1,
+   "steam": 155,
+   "light_W": 58.0,
+   "lamp": [
+    258.178,
+    193.063
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 0,
+   "clip": "Bite and vent high",
+   "name": "BC30000.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 241,
+   "plate": "5adff467bc9438a489e2d207f81139a409496726db14185b342f3344161e4fed",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 1,
+   "clip": "Bite and vent high",
+   "name": "BC30001.PCX",
+   "indices_sha256": "61b2a611a76f8d415ccf9ec7acb8925a0f6ccf8e086d298d06cbf0774db082f6",
+   "frame": 243,
+   "plate": "e69554ccb2587ddd1c7f908804a8099e92c2cd77bd991280b937deef892aaea5",
+   "projection": "70af837055aea449cbf58cd13c9b37fe2977a958bc41d9390d04322678a6d235",
+   "bounds": [
+    171,
+    166,
+    261,
+    263
+   ],
+   "pixels": 4374,
+   "gold_pixels": 1147,
+   "copper_pixels": 1048,
+   "eyes": 1,
+   "steam": 178,
+   "light_W": 59.859,
+   "lamp": [
+    257.375,
+    194.803
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 2,
+   "clip": "Bite and vent high",
+   "name": "BC30002.PCX",
+   "indices_sha256": "160c0f366cb8b1c5dfb3a44a781a4174155c3d0c9c62c991ce5f0ad6aae091c3",
+   "frame": 245,
+   "plate": "8f70ab4d0731a96e3fbabb415fd6a6b33141e2a58b83e2f98f13ffa95f6c1a96",
+   "projection": "2a4ab5b6b90d644aa26f271ce6a946198671feaa5a8716b7225f0aca43055fc0",
+   "bounds": [
+    169,
+    166,
+    260,
+    262
+   ],
+   "pixels": 4381,
+   "gold_pixels": 1128,
+   "copper_pixels": 1030,
+   "eyes": 1,
+   "steam": 184,
+   "light_W": 56.506,
+   "lamp": [
+    255.718,
+    193.16
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 3,
+   "clip": "Bite and vent high",
+   "name": "BC30003.PCX",
+   "indices_sha256": "7b418860afbc0634be695f55c656d66f88af36081647845f896e9c66f0d9aeed",
+   "frame": 246,
+   "plate": "046e138e2d5cbf8075e60cf6b3450858f482f078346a3917629674a7c6734c81",
+   "projection": "a07478909294b440a01dfa6444fa89a9b7bba523462aa527ea5e284e3357f1e4",
+   "bounds": [
+    172,
+    164,
+    262,
+    259
+   ],
+   "pixels": 4388,
+   "gold_pixels": 1132,
+   "copper_pixels": 1021,
+   "eyes": 1,
+   "steam": 188,
+   "light_W": 56.032,
+   "lamp": [
+    257.31,
+    188.262
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 4,
+   "clip": "Bite and vent high",
+   "name": "BC30004.PCX",
+   "indices_sha256": "aab225fc6f10783de52906e336e09658b2a830d7d8172d31617ba688a232f4e9",
+   "frame": 247,
+   "plate": "1ddc5d8b897c65747901aebecc233381a455dcfea7c6f5b29514b178f1e7d830",
+   "projection": "219670c5e93a162083dfb955cd59b59fb69eec7877a0a358f1ebb42b8d189781",
+   "bounds": [
+    179,
+    161,
+    266,
+    258
+   ],
+   "pixels": 4350,
+   "gold_pixels": 1105,
+   "copper_pixels": 1035,
+   "eyes": 1,
+   "steam": 196,
+   "light_W": 57.341,
+   "lamp": [
+    260.882,
+    181.471
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 5,
+   "clip": "Bite and vent high",
+   "name": "BC30005.PCX",
+   "indices_sha256": "6b6557061a1b57d5ac89a9c1168262881bc79b1987db7515bd5a5547651adf7d",
+   "frame": 248,
+   "plate": "c1d1c0ab993d767be1648642f7bd663d7d7f5ab13de08ab1ca1c1a9604585395",
+   "projection": "a3115418d68cc75be6e958d8e446416ab9b8352c7c559178600076834721f5e3",
+   "bounds": [
+    183,
+    160,
+    269,
+    261
+   ],
+   "pixels": 4305,
+   "gold_pixels": 1098,
+   "copper_pixels": 1089,
+   "eyes": 1,
+   "steam": 197,
+   "light_W": 59.247,
+   "lamp": [
+    264.892,
+    176.855
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 6,
+   "clip": "Bite and vent high",
+   "name": "BC30006.PCX",
+   "indices_sha256": "012142f91ba0ff09bb6cadbd86a3c06691a73e90bab0e634a9771d06ae669794",
+   "frame": 249,
+   "plate": "649adf316a7aa00a7cd3da4a23677b7a82b66e421a3ce9e0953454f7adaf242e",
+   "projection": "363f08791bc57e4d81a9609b2b2f439b07b6d5669e5b7b8fb61a1f1fb148d746",
+   "bounds": [
+    183,
+    160,
+    273,
+    264
+   ],
+   "pixels": 4390,
+   "gold_pixels": 1106,
+   "copper_pixels": 1152,
+   "eyes": 1,
+   "steam": 196,
+   "light_W": 60.023,
+   "lamp": [
+    267.833,
+    175.514
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 7,
+   "clip": "Bite and vent high",
+   "name": "BC30007.PCX",
+   "indices_sha256": "c7ba2ae5e8c1853e90a5a3a9e11d889245a823d8337ba3b00d4107c91a9b5699",
+   "frame": 250,
+   "plate": "e821a45618b4746e01baff42d23dfecb21a5a172a72232e83d57451ca6dee4fd",
+   "projection": "61cf4d57cdc32d7918e0cb1dcd55211d41d849a96559c5968d82d1c6275572b6",
+   "bounds": [
+    183,
+    160,
+    273,
+    264
+   ],
+   "pixels": 4399,
+   "gold_pixels": 1100,
+   "copper_pixels": 1190,
+   "eyes": 1,
+   "steam": 196,
+   "light_W": 58.966,
+   "lamp": [
+    268.628,
+    175.569
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 8,
+   "clip": "Bite and vent high",
+   "name": "BC30008.PCX",
+   "indices_sha256": "6fb5bae4f088c866c3c13575eb68470ec0b7ad469a3d6e10775131b0f89792e1",
+   "frame": 251,
+   "plate": "27920ce275798955291eaedaf394d7562f0697585116cd6bea6a6f89c0284e58",
+   "projection": "59416c2c26030c543092cbee3d59ee7833b4359d8d171ad053cf09d8e601c84d",
+   "bounds": [
+    183,
+    160,
+    273,
+    264
+   ],
+   "pixels": 4402,
+   "gold_pixels": 1102,
+   "copper_pixels": 1189,
+   "eyes": 1,
+   "steam": 206,
+   "light_W": 57.034,
+   "lamp": [
+    268.5,
+    175.938
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 9,
+   "clip": "Bite and vent high",
+   "name": "BC30009.PCX",
+   "indices_sha256": "13fe5ae57edba5da5676bb9ff982400e6a1a415c0058143d0f183312232baf6e",
+   "frame": 252,
+   "plate": "aff3a14545018b45244c7e31bb138b0757b80f642e8e3f3e344d9e503a23602f",
+   "projection": "8298b96ad4edeb5d2e2e2a88a3173637df3d9a3e70aed589b88fd8aa451414df",
+   "bounds": [
+    183,
+    161,
+    272,
+    264
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1105,
+   "copper_pixels": 1174,
+   "eyes": 1,
+   "steam": 200,
+   "light_W": 55.977,
+   "lamp": [
+    267.587,
+    178.235
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 10,
+   "clip": "Bite and vent high",
+   "name": "BC30010.PCX",
+   "indices_sha256": "04a316f87d0916351713a86b2dfc1e57b4a0bf05190e29f65e94857261949174",
+   "frame": 253,
+   "plate": "354b927a72450a2bd2aa459b5a606571ccf3d8c9b5f29bb19d975de5caa4945c",
+   "projection": "89912d22941b17350a9eb7936a21a3f8e68a4b001c4bdc4ec4fd74b38164a541",
+   "bounds": [
+    183,
+    161,
+    272,
+    264
+   ],
+   "pixels": 4359,
+   "gold_pixels": 1117,
+   "copper_pixels": 1133,
+   "eyes": 1,
+   "steam": 197,
+   "light_W": 56.753,
+   "lamp": [
+    267.822,
+    179.154
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 11,
+   "clip": "Bite and vent high",
+   "name": "BC30011.PCX",
+   "indices_sha256": "b469a60cc5d41e0d6ee5c266a6a99d730e38acd676430fb6297225f32bb9d326",
+   "frame": 254,
+   "plate": "d24dc4db263a72edf6a8b0eb5448f592f7415e6a9336f59bee964c1fb6855b8d",
+   "projection": "4d10098010677351e6f9599fa9f7ecbc1b5bd634ca7158a385ba62d85cf990ea",
+   "bounds": [
+    183,
+    162,
+    273,
+    264
+   ],
+   "pixels": 4380,
+   "gold_pixels": 1105,
+   "copper_pixels": 1168,
+   "eyes": 1,
+   "steam": 204,
+   "light_W": 58.659,
+   "lamp": [
+    268.761,
+    178.732
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 12,
+   "clip": "Bite and vent high",
+   "name": "BC30012.PCX",
+   "indices_sha256": "2b186e2d12428d8426b334cbeea92f7cf4c6236884e9fce813fe9e6175c5274b",
+   "frame": 255,
+   "plate": "dca1139226e270b3be056fa959e6e5a7cab9b97d559b57b1866b18e603593b3f",
+   "projection": "fbb8a0779f7bc1de0ddef63db56145492707aeb383428d69546684706ada72fd",
+   "bounds": [
+    183,
+    162,
+    274,
+    264
+   ],
+   "pixels": 4353,
+   "gold_pixels": 1115,
+   "copper_pixels": 1168,
+   "eyes": 1,
+   "steam": 215,
+   "light_W": 59.968,
+   "lamp": [
+    269.266,
+    179.375
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 13,
+   "clip": "Bite and vent high",
+   "name": "BC30013.PCX",
+   "indices_sha256": "0023a5cc95e2df3bed5b32c0d469ceb96fabd7802440a21a0684d0d9bc5f30bb",
+   "frame": 257,
+   "plate": "ead6b249ebdff49a09ed870489dfd54345db94509a75c3c4aad943e4523f8227",
+   "projection": "d85ba762ca114500b05933071728574956fa6719b9028b50ab23edbc2370fa80",
+   "bounds": [
+    182,
+    163,
+    270,
+    258
+   ],
+   "pixels": 4214,
+   "gold_pixels": 1130,
+   "copper_pixels": 1119,
+   "eyes": 1,
+   "steam": 188,
+   "light_W": 57.666,
+   "lamp": [
+    266.581,
+    185.246
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 14,
+   "clip": "Bite and vent high",
+   "name": "BC30014.PCX",
+   "indices_sha256": "b7b27900b255c0c77b8370fa813c2f46332de30486cd12ae1259cb94e3c4f742",
+   "frame": 259,
+   "plate": "c5e729c67a747b93a5b16505720e86e17ae7636cdf6ffa46bc8c7490371f88d8",
+   "projection": "26d571f15f29326caec3ef5d5321776239b2c8f04de75aef88e06368ae0aa9a7",
+   "bounds": [
+    173,
+    165,
+    262,
+    262
+   ],
+   "pixels": 4261,
+   "gold_pixels": 1149,
+   "copper_pixels": 1116,
+   "eyes": 1,
+   "steam": 160,
+   "light_W": 56.301,
+   "lamp": [
+    258.403,
+    193.259
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 15,
+   "clip": "Bite and vent high",
+   "name": "BC30015.PCX",
+   "indices_sha256": "3479ad8343a05b90806b897b2980cb635e39e86d2904aea08671b242476a07c2",
+   "frame": 260,
+   "plate": "2fd047da6fecb970b42042c291507e12212bb451569cbdf52793cc7c530eab34",
+   "projection": "34d19d6e805033c7f891a03b5a14a1c07d36c20cd758e3cadb67784c1e666acb",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4269,
+   "gold_pixels": 1138,
+   "copper_pixels": 1112,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 16,
+   "clip": "Bite and vent high",
+   "name": "BC30016.PCX",
+   "indices_sha256": "7d44ff38f8df0300d5dce1c26267d6bdff7fa701476b3fa2c02fa1ada8cbbb4a",
+   "frame": 202,
+   "plate": "e085ea5a3c005d00e7c30ff47efef234a144eeb8495fdadfd1e70de7ab5165ac",
+   "projection": "96be3f2c5ff8b2af82719638fd17fb1545445f586534c191e76fe9ccdd4987a0",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4259,
+   "gold_pixels": 1154,
+   "copper_pixels": 1129,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 59.875,
+   "lamp": [
+    258.628,
+    194.315
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 17,
+   "clip": "Bite and vent high",
+   "name": "BC30017.PCX",
+   "indices_sha256": "c68d1a4733317f6e6a590e8ca034e5ce945540eb87ce13fc7a6723cd0dd09b38",
+   "frame": 204,
+   "plate": "bad3a87436a10614238e4eda9adf2bcdf659ce68b2826f8f41103927d21e33a5",
+   "projection": "b8e54aa4ab297181d79dacc64db6ccbaca612128fac2a10529039e242fadd39f",
+   "bounds": [
+    174,
+    169,
+    265,
+    263
+   ],
+   "pixels": 4195,
+   "gold_pixels": 1162,
+   "copper_pixels": 1076,
+   "eyes": 1,
+   "steam": 157,
+   "light_W": 57.223,
+   "lamp": [
+    261.027,
+    200.011
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 18,
+   "clip": "Bite and vent high",
+   "name": "BC30018.PCX",
+   "indices_sha256": "5f24ed94938c4ddbb9ad7546a6bfd1dddcf992388d823bfb896b8358cef39441",
+   "frame": 206,
+   "plate": "a0ecc94e4cd43d4c095367cf29564115625c0dc9e61b6fe96578fe45f6d060ea",
+   "projection": "5fb8ba8d3914817742f663078c4a6e7aaa5433e2a67cc799d541932b2de4624b",
+   "bounds": [
+    173,
+    167,
+    263,
+    263
+   ],
+   "pixels": 4262,
+   "gold_pixels": 1160,
+   "copper_pixels": 1072,
+   "eyes": 1,
+   "steam": 186,
+   "light_W": 57.223,
+   "lamp": [
+    258.855,
+    195.241
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 19,
+   "clip": "Bite and vent high",
+   "name": "BC30019.PCX",
+   "indices_sha256": "eb88de3e92578933b0f222b06c54e065cc605247ce90ed11a04236995fe900b1",
+   "frame": 208,
+   "plate": "59150fff9250dcedc9d18ef951ebcb69d6106aa0b98e66766f09608471c112c1",
+   "projection": "3ce82b7226b6bbb2f7c3ec6eb3fa5e4bbe8032e7cb04f301ac3cd20281fbaecd",
+   "bounds": [
+    170,
+    158,
+    255,
+    263
+   ],
+   "pixels": 4432,
+   "gold_pixels": 1080,
+   "copper_pixels": 1021,
+   "eyes": 1,
+   "steam": 199,
+   "light_W": 59.875,
+   "lamp": [
+    250.436,
+    178.783
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 20,
+   "clip": "Bite and vent high",
+   "name": "BC30020.PCX",
+   "indices_sha256": "f8969dcc94d30d4fa4e99638a110c5b3c0fa49bfd01b349787d9e5b51e21781f",
+   "frame": 210,
+   "plate": "a6ee3eab80735bb3abd7f8d7c83f3005d4d25bd286c4005d95cb2bda5fc8ae45",
+   "projection": "0dd515c104e723a09531e9bb9a617ca1ae3c9476e1c6520037ea16f6b345f93a",
+   "bounds": [
+    171,
+    160,
+    257,
+    263
+   ],
+   "pixels": 4426,
+   "gold_pixels": 1092,
+   "copper_pixels": 1028,
+   "eyes": 1,
+   "steam": 199,
+   "light_W": 56.125,
+   "lamp": [
+    252.994,
+    183.41
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 21,
+   "clip": "Bite and vent high",
+   "name": "BC30021.PCX",
+   "indices_sha256": "1120b8486b3399d9df4e5082f55a04b91c5986f35d677183ae210b34396fda03",
+   "frame": 212,
+   "plate": "cde0b9f084743aee954329beca525cf0bbfeb5f0bd378f4e0fa630baa80f5217",
+   "projection": "8579b4788f98a717d666441e73927dff4f79c3e3c679e9a298d384f434cb093f",
+   "bounds": [
+    173,
+    166,
+    263,
+    263
+   ],
+   "pixels": 4387,
+   "gold_pixels": 1143,
+   "copper_pixels": 1031,
+   "eyes": 1,
+   "steam": 175,
+   "light_W": 58.777,
+   "lamp": [
+    258.78,
+    195.282
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 22,
+   "clip": "Bite and vent high",
+   "name": "BC30022.PCX",
+   "indices_sha256": "5c59419ff9452b4bac9cba35e32b3795cb20f3806c918fe955033c48632f7494",
+   "frame": 214,
+   "plate": "977156e6a8630f02279e9a43e1ab6ed44ef152e99987db999d6b2e042eaf210e",
+   "projection": "20b6cb7404119fdc3bed14825f37435361fc551ee3458e227ff85a2e0b08e6ca",
+   "bounds": [
+    173,
+    166,
+    263,
+    263
+   ],
+   "pixels": 4346,
+   "gold_pixels": 1175,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.777,
+   "lamp": [
+    258.997,
+    195.524
+   ]
+  },
+  {
+   "group": 30,
+   "cel": 23,
+   "clip": "Bite and vent high",
+   "name": "BC30023.PCX",
+   "indices_sha256": "f60a6519e71d47f6e2d61ac47dd8bfe6198e1c3cca9c98315332d289dc138b99",
+   "frame": 217,
+   "plate": "ff05b3512bed0dfb6c5d3b16a57a1a565ea615a2c5c07b5c1786c55162fada98",
+   "projection": "a52261abaa1a3a8165aa274f0d3d70ad1432adcefe5de752463ce92cd3422e7d",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4367,
+   "gold_pixels": 1150,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 0,
+   "clip": "Bite and vent",
+   "name": "BC31000.PCX",
+   "indices_sha256": "7868e6ecd9828e7c335ff488a432e1fafa453cd3e21d08f24b91f410a53743b0",
+   "frame": 165,
+   "plate": "3defc112f22ff223d68bdca8cb2d33e31d2338917265c730c4aaf8cbb3668048",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4366,
+   "gold_pixels": 1149,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 1,
+   "clip": "Bite and vent",
+   "name": "BC31001.PCX",
+   "indices_sha256": "bee12d59bd2d46695df35192489872eefd2e7fbc0a40e528218bc335bf9d7ea0",
+   "frame": 167,
+   "plate": "3769c053939656db8430460eca398e3ead8e5b450f549d1edab7b242b97dce1c",
+   "projection": "70af837055aea449cbf58cd13c9b37fe2977a958bc41d9390d04322678a6d235",
+   "bounds": [
+    171,
+    166,
+    261,
+    263
+   ],
+   "pixels": 4379,
+   "gold_pixels": 1140,
+   "copper_pixels": 1049,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 59.859,
+   "lamp": [
+    257.375,
+    194.803
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 2,
+   "clip": "Bite and vent",
+   "name": "BC31002.PCX",
+   "indices_sha256": "8787f2fb4b3f0e9a64d6a19789bb46ad6981059b660f13b3069e53975bad34e2",
+   "frame": 169,
+   "plate": "98611c7a8a1e2e85fd6b01434ed22ec4d44026a5dbe47faa8c0070316b9b3210",
+   "projection": "355c90919612d46568432f294ea196273dbd834bc1baa419388b0c08e2d1bbc4",
+   "bounds": [
+    169,
+    166,
+    260,
+    262
+   ],
+   "pixels": 4373,
+   "gold_pixels": 1145,
+   "copper_pixels": 1025,
+   "eyes": 1,
+   "steam": 182,
+   "light_W": 56.506,
+   "lamp": [
+    255.728,
+    193.186
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 3,
+   "clip": "Bite and vent",
+   "name": "BC31003.PCX",
+   "indices_sha256": "c4142e6a5b347052a2eb239730902ccc4f2da59d090645082c746112f3f82078",
+   "frame": 170,
+   "plate": "404b888a8f7fc8bb4a64416c3249ffabefa9895d46990099d85f320e1092be6a",
+   "projection": "8b0d32a91b24576f0207a8a9cfd70eda32f624c3084046c53c98796a3a846d66",
+   "bounds": [
+    172,
+    165,
+    264,
+    260
+   ],
+   "pixels": 4395,
+   "gold_pixels": 1146,
+   "copper_pixels": 1026,
+   "eyes": 1,
+   "steam": 188,
+   "light_W": 56.032,
+   "lamp": [
+    258.41,
+    190.688
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 4,
+   "clip": "Bite and vent",
+   "name": "BC31004.PCX",
+   "indices_sha256": "315b1c0ca021fa891b16cd76048e3ac699d8d3f5b3416d425f5a566b5780ce3a",
+   "frame": 171,
+   "plate": "08fcf38d8b1b2b5ed1d2b9f803af566786fb076de60a3fd2b478a5859de6d292",
+   "projection": "afc3bc659ef9c465f98d10d7e4a3c8708f003e49503a98947a648faf3ca5d3be",
+   "bounds": [
+    179,
+    164,
+    269,
+    259
+   ],
+   "pixels": 4410,
+   "gold_pixels": 1130,
+   "copper_pixels": 1029,
+   "eyes": 1,
+   "steam": 191,
+   "light_W": 57.341,
+   "lamp": [
+    264.84,
+    188.509
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 5,
+   "clip": "Bite and vent",
+   "name": "BC31005.PCX",
+   "indices_sha256": "9e943022e933c7f921a0a0a7a7a0d94813321141fc3afbdfe5cda23e4b19a17e",
+   "frame": 172,
+   "plate": "77dcc26dfe713feefc623886076deaa5f80f59863f77f9c25ae51d10c053ae7e",
+   "projection": "9cd9073b19b7f981e0f4194c61c15a4a9124d5a9b402f1297d7ab4feac361350",
+   "bounds": [
+    183,
+    165,
+    277,
+    262
+   ],
+   "pixels": 4393,
+   "gold_pixels": 1176,
+   "copper_pixels": 1033,
+   "eyes": 1,
+   "steam": 195,
+   "light_W": 59.247,
+   "lamp": [
+    272.585,
+    188.654
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 6,
+   "clip": "Bite and vent",
+   "name": "BC31006.PCX",
+   "indices_sha256": "2099aff301c68ec6fc042c2004fe22699bfc08c052c2cccd2505714b4332e74a",
+   "frame": 173,
+   "plate": "b2d9159ce2497703672ab8735e17865607303878ce681d55194ce6bb26bb1c14",
+   "projection": "3ffa314905afe2b192f4e5b65e0e330bda5fc045b0dbae60f1b93cefcf1720af",
+   "bounds": [
+    183,
+    166,
+    283,
+    265
+   ],
+   "pixels": 4306,
+   "gold_pixels": 1147,
+   "copper_pixels": 1091,
+   "eyes": 1,
+   "steam": 185,
+   "light_W": 60.023,
+   "lamp": [
+    278.289,
+    190.687
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 7,
+   "clip": "Bite and vent",
+   "name": "BC31007.PCX",
+   "indices_sha256": "523286c4bbe4385bc4ec7cd9335400af54412a36d6d5fad838ea14099d57b1b2",
+   "frame": 174,
+   "plate": "76e9f94218ee2c38bec3ba999f7d13287416da262839fe03fb6763723026c8cf",
+   "projection": "b44f6d14df78602ff6c267fc52b51463cac44f9c7d37fe67737f81b0a152cd84",
+   "bounds": [
+    183,
+    167,
+    284,
+    265
+   ],
+   "pixels": 4275,
+   "gold_pixels": 1139,
+   "copper_pixels": 1124,
+   "eyes": 1,
+   "steam": 200,
+   "light_W": 58.966,
+   "lamp": [
+    279.659,
+    191.545
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 8,
+   "clip": "Bite and vent",
+   "name": "BC31008.PCX",
+   "indices_sha256": "4039d4f4ac29248d0979978cd4905def286c954478e96aae2d5155fedda4a404",
+   "frame": 175,
+   "plate": "ddcb5dfedbe602fa3aaa218c1e1f489d3144e2a33f34aa49cddabc7a5b37b95b",
+   "projection": "398eb94f33dbadd6ec9b359f9ec961fdc1b670629a97eb82732f319631d6d8f1",
+   "bounds": [
+    183,
+    167,
+    284,
+    265
+   ],
+   "pixels": 4277,
+   "gold_pixels": 1122,
+   "copper_pixels": 1138,
+   "eyes": 1,
+   "steam": 198,
+   "light_W": 57.034,
+   "lamp": [
+    279.175,
+    191.625
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 9,
+   "clip": "Bite and vent",
+   "name": "BC31009.PCX",
+   "indices_sha256": "a4ad3d5ce317da45482e047693f48afc1f768f674a605c749ca4492cf8492fd5",
+   "frame": 176,
+   "plate": "831af599d6d1ca182f67190526442b1b6a3b7ce4ed1f66f0a6019b6a5a1fb39b",
+   "projection": "cab2943e3603f1d115513544e1db9e93e1d808af5d3017f945ba9aa51ff43094",
+   "bounds": [
+    183,
+    166,
+    281,
+    265
+   ],
+   "pixels": 4318,
+   "gold_pixels": 1150,
+   "copper_pixels": 1116,
+   "eyes": 1,
+   "steam": 189,
+   "light_W": 55.977,
+   "lamp": [
+    276.241,
+    191.949
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 10,
+   "clip": "Bite and vent",
+   "name": "BC31010.PCX",
+   "indices_sha256": "cf67cbef047e9f3c103ac83d49badd404e62f4b10bf3a0d522489308ac34fb64",
+   "frame": 177,
+   "plate": "570d83fc7349302c068a476d769e15110c9e3267564d0b65e10e68d60fcf992e",
+   "projection": "df5faa3cb9abeb01fcd643291d9dd3aae52b4c04cb7f982b7eb12ffa841dd285",
+   "bounds": [
+    183,
+    167,
+    281,
+    265
+   ],
+   "pixels": 4348,
+   "gold_pixels": 1149,
+   "copper_pixels": 1079,
+   "eyes": 1,
+   "steam": 194,
+   "light_W": 56.753,
+   "lamp": [
+    276.261,
+    192.871
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 11,
+   "clip": "Bite and vent",
+   "name": "BC31011.PCX",
+   "indices_sha256": "9a5097205b7314beda07474a51de7ff97175b87c797334674c7b5335cce0c311",
+   "frame": 178,
+   "plate": "ae47d5a0dbc28aa2b05093991964469527a97a2ac44fe4d15f01eaf2f40079c1",
+   "projection": "d39e0fdfdc8a22511d80bd00033ee914008fbc067d247c8837e3f11f9b225292",
+   "bounds": [
+    183,
+    166,
+    283,
+    265
+   ],
+   "pixels": 4285,
+   "gold_pixels": 1116,
+   "copper_pixels": 1100,
+   "eyes": 1,
+   "steam": 200,
+   "light_W": 58.659,
+   "lamp": [
+    278.188,
+    193.75
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 12,
+   "clip": "Bite and vent",
+   "name": "BC31012.PCX",
+   "indices_sha256": "db299fea49b8715d9645feb0dafe310d0aed2979e92f4dd28eb6379db9d812bb",
+   "frame": 179,
+   "plate": "784849c93d8b70e9e48c17dbca0101420ec75241e1c6ed9a62fbeec69a9ce789",
+   "projection": "3a53ffec78406e333839a96dd5d80a0e599816b8954352a0e73e8b318c909d96",
+   "bounds": [
+    183,
+    168,
+    283,
+    265
+   ],
+   "pixels": 4265,
+   "gold_pixels": 1133,
+   "copper_pixels": 1106,
+   "eyes": 1,
+   "steam": 212,
+   "light_W": 59.968,
+   "lamp": [
+    278.307,
+    194.041
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 13,
+   "clip": "Bite and vent",
+   "name": "BC31013.PCX",
+   "indices_sha256": "737d2f99e67b9d26cc17976a44024fa3c7e1ef738004a27932321dc07cc2691a",
+   "frame": 181,
+   "plate": "bff1c756de21b68e94f1d8d140719cd73b0654e251b4d4bd99fb9c6e866859da",
+   "projection": "3f4a8360dbab153d49a2eda17cbd4168cdd624c42bfb77df0f0a519ef2804296",
+   "bounds": [
+    182,
+    167,
+    275,
+    259
+   ],
+   "pixels": 4163,
+   "gold_pixels": 1133,
+   "copper_pixels": 1100,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 57.666,
+   "lamp": [
+    270.911,
+    193.931
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 14,
+   "clip": "Bite and vent",
+   "name": "BC31014.PCX",
+   "indices_sha256": "a65196a2f72f4710d69cfa0d4fbefd1561aae1448df674d819b9ff90d17932af",
+   "frame": 183,
+   "plate": "d596eda7dbca8e4f0056379f73e2cbac3af0f027d6bb83d7555698c243b6613a",
+   "projection": "356ab446acdd7b086fc028834baeb6573d48772833f720fd457c08763314664d",
+   "bounds": [
+    173,
+    165,
+    262,
+    262
+   ],
+   "pixels": 4255,
+   "gold_pixels": 1149,
+   "copper_pixels": 1108,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 56.301,
+   "lamp": [
+    258.492,
+    193.497
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 15,
+   "clip": "Bite and vent",
+   "name": "BC31015.PCX",
+   "indices_sha256": "e30d0546379298d946677240bd4566c36ce47eaa17537380e5674ab922c7b96b",
+   "frame": 184,
+   "plate": "1b26076303e0a6001188e8c3c6cdc4e4c8b0fff8f9481bfe6b34ba37f613bc77",
+   "projection": "34d19d6e805033c7f891a03b5a14a1c07d36c20cd758e3cadb67784c1e666acb",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4272,
+   "gold_pixels": 1142,
+   "copper_pixels": 1109,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 16,
+   "clip": "Bite and vent",
+   "name": "BC31016.PCX",
+   "indices_sha256": "7d44ff38f8df0300d5dce1c26267d6bdff7fa701476b3fa2c02fa1ada8cbbb4a",
+   "frame": 202,
+   "plate": "e085ea5a3c005d00e7c30ff47efef234a144eeb8495fdadfd1e70de7ab5165ac",
+   "projection": "96be3f2c5ff8b2af82719638fd17fb1545445f586534c191e76fe9ccdd4987a0",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4259,
+   "gold_pixels": 1154,
+   "copper_pixels": 1129,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 59.875,
+   "lamp": [
+    258.628,
+    194.315
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 17,
+   "clip": "Bite and vent",
+   "name": "BC31017.PCX",
+   "indices_sha256": "c68d1a4733317f6e6a590e8ca034e5ce945540eb87ce13fc7a6723cd0dd09b38",
+   "frame": 204,
+   "plate": "bad3a87436a10614238e4eda9adf2bcdf659ce68b2826f8f41103927d21e33a5",
+   "projection": "b8e54aa4ab297181d79dacc64db6ccbaca612128fac2a10529039e242fadd39f",
+   "bounds": [
+    174,
+    169,
+    265,
+    263
+   ],
+   "pixels": 4195,
+   "gold_pixels": 1162,
+   "copper_pixels": 1076,
+   "eyes": 1,
+   "steam": 157,
+   "light_W": 57.223,
+   "lamp": [
+    261.027,
+    200.011
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 18,
+   "clip": "Bite and vent",
+   "name": "BC31018.PCX",
+   "indices_sha256": "5f24ed94938c4ddbb9ad7546a6bfd1dddcf992388d823bfb896b8358cef39441",
+   "frame": 206,
+   "plate": "a0ecc94e4cd43d4c095367cf29564115625c0dc9e61b6fe96578fe45f6d060ea",
+   "projection": "5fb8ba8d3914817742f663078c4a6e7aaa5433e2a67cc799d541932b2de4624b",
+   "bounds": [
+    173,
+    167,
+    263,
+    263
+   ],
+   "pixels": 4262,
+   "gold_pixels": 1160,
+   "copper_pixels": 1072,
+   "eyes": 1,
+   "steam": 186,
+   "light_W": 57.223,
+   "lamp": [
+    258.855,
+    195.241
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 19,
+   "clip": "Bite and vent",
+   "name": "BC31019.PCX",
+   "indices_sha256": "eb88de3e92578933b0f222b06c54e065cc605247ce90ed11a04236995fe900b1",
+   "frame": 208,
+   "plate": "59150fff9250dcedc9d18ef951ebcb69d6106aa0b98e66766f09608471c112c1",
+   "projection": "3ce82b7226b6bbb2f7c3ec6eb3fa5e4bbe8032e7cb04f301ac3cd20281fbaecd",
+   "bounds": [
+    170,
+    158,
+    255,
+    263
+   ],
+   "pixels": 4432,
+   "gold_pixels": 1080,
+   "copper_pixels": 1021,
+   "eyes": 1,
+   "steam": 199,
+   "light_W": 59.875,
+   "lamp": [
+    250.436,
+    178.783
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 20,
+   "clip": "Bite and vent",
+   "name": "BC31020.PCX",
+   "indices_sha256": "f8969dcc94d30d4fa4e99638a110c5b3c0fa49bfd01b349787d9e5b51e21781f",
+   "frame": 210,
+   "plate": "a6ee3eab80735bb3abd7f8d7c83f3005d4d25bd286c4005d95cb2bda5fc8ae45",
+   "projection": "0dd515c104e723a09531e9bb9a617ca1ae3c9476e1c6520037ea16f6b345f93a",
+   "bounds": [
+    171,
+    160,
+    257,
+    263
+   ],
+   "pixels": 4426,
+   "gold_pixels": 1092,
+   "copper_pixels": 1028,
+   "eyes": 1,
+   "steam": 199,
+   "light_W": 56.125,
+   "lamp": [
+    252.994,
+    183.41
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 21,
+   "clip": "Bite and vent",
+   "name": "BC31021.PCX",
+   "indices_sha256": "1120b8486b3399d9df4e5082f55a04b91c5986f35d677183ae210b34396fda03",
+   "frame": 212,
+   "plate": "cde0b9f084743aee954329beca525cf0bbfeb5f0bd378f4e0fa630baa80f5217",
+   "projection": "8579b4788f98a717d666441e73927dff4f79c3e3c679e9a298d384f434cb093f",
+   "bounds": [
+    173,
+    166,
+    263,
+    263
+   ],
+   "pixels": 4387,
+   "gold_pixels": 1143,
+   "copper_pixels": 1031,
+   "eyes": 1,
+   "steam": 175,
+   "light_W": 58.777,
+   "lamp": [
+    258.78,
+    195.282
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 22,
+   "clip": "Bite and vent",
+   "name": "BC31022.PCX",
+   "indices_sha256": "5c59419ff9452b4bac9cba35e32b3795cb20f3806c918fe955033c48632f7494",
+   "frame": 214,
+   "plate": "977156e6a8630f02279e9a43e1ab6ed44ef152e99987db999d6b2e042eaf210e",
+   "projection": "20b6cb7404119fdc3bed14825f37435361fc551ee3458e227ff85a2e0b08e6ca",
+   "bounds": [
+    173,
+    166,
+    263,
+    263
+   ],
+   "pixels": 4346,
+   "gold_pixels": 1175,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.777,
+   "lamp": [
+    258.997,
+    195.524
+   ]
+  },
+  {
+   "group": 31,
+   "cel": 23,
+   "clip": "Bite and vent",
+   "name": "BC31023.PCX",
+   "indices_sha256": "f60a6519e71d47f6e2d61ac47dd8bfe6198e1c3cca9c98315332d289dc138b99",
+   "frame": 217,
+   "plate": "ff05b3512bed0dfb6c5d3b16a57a1a565ea615a2c5c07b5c1786c55162fada98",
+   "projection": "a52261abaa1a3a8165aa274f0d3d70ad1432adcefe5de752463ce92cd3422e7d",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4367,
+   "gold_pixels": 1150,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 0,
+   "clip": "Bite and vent low",
+   "name": "BC32000.PCX",
+   "indices_sha256": "652ef7fb7d41c4ab63eb3e27ddb2907c561aa1a79a87d159e4faee6a1db6806c",
+   "frame": 261,
+   "plate": "01323022b1914400ad38a3ac63414e0bf2259ca4803d15daeec78c2db40443e9",
+   "projection": "432458ac48308a3b60fc9938f5e4d50301e7c176599d627a9544587c81654547",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4362,
+   "gold_pixels": 1147,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 1,
+   "clip": "Bite and vent low",
+   "name": "BC32001.PCX",
+   "indices_sha256": "61b2a611a76f8d415ccf9ec7acb8925a0f6ccf8e086d298d06cbf0774db082f6",
+   "frame": 263,
+   "plate": "a144e91ec8a993d0e89997cd7d020a99692ef3f27f0cfb91355afcc130dfc726",
+   "projection": "70af837055aea449cbf58cd13c9b37fe2977a958bc41d9390d04322678a6d235",
+   "bounds": [
+    171,
+    166,
+    261,
+    263
+   ],
+   "pixels": 4374,
+   "gold_pixels": 1147,
+   "copper_pixels": 1048,
+   "eyes": 1,
+   "steam": 178,
+   "light_W": 59.859,
+   "lamp": [
+    257.375,
+    194.803
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 2,
+   "clip": "Bite and vent low",
+   "name": "BC32002.PCX",
+   "indices_sha256": "0da3ce0c2de513c2280b67d4f518948faf9481b29453cd85a8cf358383310635",
+   "frame": 265,
+   "plate": "e34934f7047d6cea62db4843dec0dfd15023d977985c4e243c1513eb3ea7fdaf",
+   "projection": "1f9b16efd37bd0750637b5506c5d352b9988650c1e1cbb85071859dbcdbea8a8",
+   "bounds": [
+    169,
+    166,
+    260,
+    262
+   ],
+   "pixels": 4370,
+   "gold_pixels": 1135,
+   "copper_pixels": 1031,
+   "eyes": 1,
+   "steam": 184,
+   "light_W": 56.506,
+   "lamp": [
+    255.715,
+    193.217
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 3,
+   "clip": "Bite and vent low",
+   "name": "BC32003.PCX",
+   "indices_sha256": "40dca436e91f85fd626921458fa3c690a6c88937ed2f32d66d4896c1156f3034",
+   "frame": 266,
+   "plate": "5a6d0ce71086e87b7a1f3fafbd09de1b88b83def4853fc99d9d4e73e74643557",
+   "projection": "86e3d4c9e5b63eddf7909f4dee91b015874c548855d43b6d2393c7e262133a77",
+   "bounds": [
+    171,
+    165,
+    261,
+    260
+   ],
+   "pixels": 4393,
+   "gold_pixels": 1129,
+   "copper_pixels": 1017,
+   "eyes": 1,
+   "steam": 180,
+   "light_W": 56.032,
+   "lamp": [
+    257.136,
+    193.67
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 4,
+   "clip": "Bite and vent low",
+   "name": "BC32004.PCX",
+   "indices_sha256": "5708c93a2153994edbec6fc24c934f0faa2c5e848c039e7919434bb5b49adbd0",
+   "frame": 267,
+   "plate": "e9db9c7f6a66c2bcf4fb4c6e2183273370e3734d0d78b79bc92a7dd27340419b",
+   "projection": "cc06204a78efd56116799267bda439f477e13d000102eca3120ba9f8b9a9268e",
+   "bounds": [
+    175,
+    169,
+    265,
+    260
+   ],
+   "pixels": 4375,
+   "gold_pixels": 1142,
+   "copper_pixels": 1012,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 57.341,
+   "lamp": [
+    260.88,
+    197.529
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 5,
+   "clip": "Bite and vent low",
+   "name": "BC32005.PCX",
+   "indices_sha256": "2de6cb56ce95ee8c63146095dd605303171c02c439561f37ad556773cb962fe7",
+   "frame": 268,
+   "plate": "ba4cee185a64709505581104663212590d5c23829294f4bcb1f7fe5a5d3c00a7",
+   "projection": "e1f3bc23245acf541e31b4adc40fe07b6348eabe9b24ad93d884f3f7a4326b20",
+   "bounds": [
+    181,
+    168,
+    269,
+    264
+   ],
+   "pixels": 4347,
+   "gold_pixels": 1153,
+   "copper_pixels": 1039,
+   "eyes": 1,
+   "steam": 178,
+   "light_W": 59.247,
+   "lamp": [
+    265.081,
+    204.51
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 6,
+   "clip": "Bite and vent low",
+   "name": "BC32006.PCX",
+   "indices_sha256": "8c570be69aff35de5d81143b16483fa77345a4214222d8eefafd6c8f0921ac14",
+   "frame": 269,
+   "plate": "bbb6a3399dd36710c11bfb41639321ad1cad5d5b01dfe50b681f8e1185844e35",
+   "projection": "6a57554b1580f43617dcd5ee0efc90178125f5a380b6ceda3f4bcb3950002fab",
+   "bounds": [
+    183,
+    166,
+    272,
+    266
+   ],
+   "pixels": 4254,
+   "gold_pixels": 1172,
+   "copper_pixels": 1060,
+   "eyes": 1,
+   "steam": 174,
+   "light_W": 60.023,
+   "lamp": [
+    267.545,
+    211.659
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 7,
+   "clip": "Bite and vent low",
+   "name": "BC32007.PCX",
+   "indices_sha256": "05f7a65ec9f18999d0756b07a1300564bb9c31bb3b15399cde4eda81defffb75",
+   "frame": 270,
+   "plate": "ca02b773ff7a2e85f0c3306a433ca83275be6ef98cd319289111f924a60b5c1e",
+   "projection": "b967cc12f541705bde6580ca468241041197a4c5dcb5ddfa96d24a61c1d18240",
+   "bounds": [
+    183,
+    165,
+    272,
+    266
+   ],
+   "pixels": 4191,
+   "gold_pixels": 1164,
+   "copper_pixels": 1099,
+   "eyes": 1,
+   "steam": 185,
+   "light_W": 58.966,
+   "lamp": [
+    268.048,
+    213.695
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 8,
+   "clip": "Bite and vent low",
+   "name": "BC32008.PCX",
+   "indices_sha256": "17828afbef5c7501c3968c1e695ddeda1a9c736602d3f20dc83bf875f83fda19",
+   "frame": 271,
+   "plate": "e117289f231b007dfbfcb995fed555917031ca3d96117795313a6291dee0b0ef",
+   "projection": "fd36aec21da84944c08013aaac2fd1f6509c8b53bef1b48a773c6dfb9d035734",
+   "bounds": [
+    183,
+    165,
+    272,
+    266
+   ],
+   "pixels": 4187,
+   "gold_pixels": 1167,
+   "copper_pixels": 1114,
+   "eyes": 1,
+   "steam": 194,
+   "light_W": 57.034,
+   "lamp": [
+    267.863,
+    213.242
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 9,
+   "clip": "Bite and vent low",
+   "name": "BC32009.PCX",
+   "indices_sha256": "1cd671eff93a013c1bfaff2da2c88da45bcd53b465ed986a0360edc9aa7f51f1",
+   "frame": 272,
+   "plate": "216dfaeb6377dd098cfd05af97500e177314f9dc3bac1bfbad4da855ac08628b",
+   "projection": "bed44dabaa74626a1bd20d1715af48219a7c9852e6fefdc98c1a08b14b1c6b19",
+   "bounds": [
+    183,
+    167,
+    271,
+    266
+   ],
+   "pixels": 4241,
+   "gold_pixels": 1152,
+   "copper_pixels": 1075,
+   "eyes": 1,
+   "steam": 168,
+   "light_W": 55.977,
+   "lamp": [
+    266.79,
+    210.392
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 10,
+   "clip": "Bite and vent low",
+   "name": "BC32010.PCX",
+   "indices_sha256": "6bafda284ffb9f7c32ec00a69802a6265ce4199063af5b82a4c38132a9207baf",
+   "frame": 273,
+   "plate": "cdb12ff8d056b57644b739981ea48fb30b7d89df1a34977369fde916ccd7de46",
+   "projection": "51607a87a7d3b5fb5ff8579ca12e88f6aad46e3d947bfca6352125a276dfa97c",
+   "bounds": [
+    183,
+    165,
+    271,
+    266
+   ],
+   "pixels": 4282,
+   "gold_pixels": 1186,
+   "copper_pixels": 1051,
+   "eyes": 1,
+   "steam": 173,
+   "light_W": 56.753,
+   "lamp": [
+    266.688,
+    211.239
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 11,
+   "clip": "Bite and vent low",
+   "name": "BC32011.PCX",
+   "indices_sha256": "3f436cecbc655d78cf312ecbce81c001ed5b71b8a7298bfda197986ad41eb37c",
+   "frame": 274,
+   "plate": "31da067d6eeeac9032bb810c18e432364125c81ecdb95fdf75ffc9eefded66dc",
+   "projection": "574d2c6113bbdaec1d708c7c4b2970f4ee37567b1a30021137c7b46096c4f8bc",
+   "bounds": [
+    183,
+    165,
+    271,
+    266
+   ],
+   "pixels": 4226,
+   "gold_pixels": 1152,
+   "copper_pixels": 1092,
+   "eyes": 1,
+   "steam": 183,
+   "light_W": 58.659,
+   "lamp": [
+    267.25,
+    214.064
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 12,
+   "clip": "Bite and vent low",
+   "name": "BC32012.PCX",
+   "indices_sha256": "e50084c288c02fa06d2e2f376eb96009108f89c9ac6795fa5b44a0f4dce6906a",
+   "frame": 275,
+   "plate": "c6e26d1b9629a54683881c3c2295833cfa1b7b2525d71d0f8df80a1352e8b830",
+   "projection": "829ea21a28a4ad4c2f49270d1a7024ebde60ae650385d1efc561051d187c0d40",
+   "bounds": [
+    183,
+    164,
+    271,
+    266
+   ],
+   "pixels": 4199,
+   "gold_pixels": 1163,
+   "copper_pixels": 1124,
+   "eyes": 1,
+   "steam": 188,
+   "light_W": 59.968,
+   "lamp": [
+    267.618,
+    213.854
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 13,
+   "clip": "Bite and vent low",
+   "name": "BC32013.PCX",
+   "indices_sha256": "2fe929c9e2e69bc366121e6679d55bbb23d113003b9dd4425ee63b1aa49cd45e",
+   "frame": 277,
+   "plate": "d82ca96c81f3dd36a9343163a763fae8d74704a26b1f005348c0aa45797c73e0",
+   "projection": "73387c688de8329ba4c4635f54f6066eb2cd98c31e2fc99bc7534b5ae438298e",
+   "bounds": [
+    177,
+    166,
+    269,
+    260
+   ],
+   "pixels": 4109,
+   "gold_pixels": 1137,
+   "copper_pixels": 1096,
+   "eyes": 1,
+   "steam": 181,
+   "light_W": 57.666,
+   "lamp": [
+    265.303,
+    205.092
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 14,
+   "clip": "Bite and vent low",
+   "name": "BC32014.PCX",
+   "indices_sha256": "3ae28a7d745be760c5d094c917a25339c4e4bf797c0b5014382f8c9fbe549937",
+   "frame": 279,
+   "plate": "ac9acbc956c699abc063abcc4479be670102ab953f005e7f6e398bde7cd902a4",
+   "projection": "9897f3327085ea1828b67147c350836b5d31fe818aa3a1a79167c1ae7da38c12",
+   "bounds": [
+    172,
+    165,
+    262,
+    262
+   ],
+   "pixels": 4247,
+   "gold_pixels": 1146,
+   "copper_pixels": 1114,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 56.301,
+   "lamp": [
+    258.365,
+    193.783
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 15,
+   "clip": "Bite and vent low",
+   "name": "BC32015.PCX",
+   "indices_sha256": "3479ad8343a05b90806b897b2980cb635e39e86d2904aea08671b242476a07c2",
+   "frame": 280,
+   "plate": "d6699d28d8fbea5f16b870482ee6b234e08c5019e0562d33a5d8dc3ff6606395",
+   "projection": "34d19d6e805033c7f891a03b5a14a1c07d36c20cd758e3cadb67784c1e666acb",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4269,
+   "gold_pixels": 1138,
+   "copper_pixels": 1112,
+   "eyes": 1,
+   "steam": 152,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 16,
+   "clip": "Bite and vent low",
+   "name": "BC32016.PCX",
+   "indices_sha256": "7d44ff38f8df0300d5dce1c26267d6bdff7fa701476b3fa2c02fa1ada8cbbb4a",
+   "frame": 202,
+   "plate": "e085ea5a3c005d00e7c30ff47efef234a144eeb8495fdadfd1e70de7ab5165ac",
+   "projection": "96be3f2c5ff8b2af82719638fd17fb1545445f586534c191e76fe9ccdd4987a0",
+   "bounds": [
+    173,
+    165,
+    263,
+    263
+   ],
+   "pixels": 4259,
+   "gold_pixels": 1154,
+   "copper_pixels": 1129,
+   "eyes": 1,
+   "steam": 166,
+   "light_W": 59.875,
+   "lamp": [
+    258.628,
+    194.315
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 17,
+   "clip": "Bite and vent low",
+   "name": "BC32017.PCX",
+   "indices_sha256": "c68d1a4733317f6e6a590e8ca034e5ce945540eb87ce13fc7a6723cd0dd09b38",
+   "frame": 204,
+   "plate": "bad3a87436a10614238e4eda9adf2bcdf659ce68b2826f8f41103927d21e33a5",
+   "projection": "b8e54aa4ab297181d79dacc64db6ccbaca612128fac2a10529039e242fadd39f",
+   "bounds": [
+    174,
+    169,
+    265,
+    263
+   ],
+   "pixels": 4195,
+   "gold_pixels": 1162,
+   "copper_pixels": 1076,
+   "eyes": 1,
+   "steam": 157,
+   "light_W": 57.223,
+   "lamp": [
+    261.027,
+    200.011
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 18,
+   "clip": "Bite and vent low",
+   "name": "BC32018.PCX",
+   "indices_sha256": "5f24ed94938c4ddbb9ad7546a6bfd1dddcf992388d823bfb896b8358cef39441",
+   "frame": 206,
+   "plate": "a0ecc94e4cd43d4c095367cf29564115625c0dc9e61b6fe96578fe45f6d060ea",
+   "projection": "5fb8ba8d3914817742f663078c4a6e7aaa5433e2a67cc799d541932b2de4624b",
+   "bounds": [
+    173,
+    167,
+    263,
+    263
+   ],
+   "pixels": 4262,
+   "gold_pixels": 1160,
+   "copper_pixels": 1072,
+   "eyes": 1,
+   "steam": 186,
+   "light_W": 57.223,
+   "lamp": [
+    258.855,
+    195.241
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 19,
+   "clip": "Bite and vent low",
+   "name": "BC32019.PCX",
+   "indices_sha256": "eb88de3e92578933b0f222b06c54e065cc605247ce90ed11a04236995fe900b1",
+   "frame": 208,
+   "plate": "59150fff9250dcedc9d18ef951ebcb69d6106aa0b98e66766f09608471c112c1",
+   "projection": "3ce82b7226b6bbb2f7c3ec6eb3fa5e4bbe8032e7cb04f301ac3cd20281fbaecd",
+   "bounds": [
+    170,
+    158,
+    255,
+    263
+   ],
+   "pixels": 4432,
+   "gold_pixels": 1080,
+   "copper_pixels": 1021,
+   "eyes": 1,
+   "steam": 199,
+   "light_W": 59.875,
+   "lamp": [
+    250.436,
+    178.783
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 20,
+   "clip": "Bite and vent low",
+   "name": "BC32020.PCX",
+   "indices_sha256": "f8969dcc94d30d4fa4e99638a110c5b3c0fa49bfd01b349787d9e5b51e21781f",
+   "frame": 210,
+   "plate": "a6ee3eab80735bb3abd7f8d7c83f3005d4d25bd286c4005d95cb2bda5fc8ae45",
+   "projection": "0dd515c104e723a09531e9bb9a617ca1ae3c9476e1c6520037ea16f6b345f93a",
+   "bounds": [
+    171,
+    160,
+    257,
+    263
+   ],
+   "pixels": 4426,
+   "gold_pixels": 1092,
+   "copper_pixels": 1028,
+   "eyes": 1,
+   "steam": 199,
+   "light_W": 56.125,
+   "lamp": [
+    252.994,
+    183.41
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 21,
+   "clip": "Bite and vent low",
+   "name": "BC32021.PCX",
+   "indices_sha256": "1120b8486b3399d9df4e5082f55a04b91c5986f35d677183ae210b34396fda03",
+   "frame": 212,
+   "plate": "cde0b9f084743aee954329beca525cf0bbfeb5f0bd378f4e0fa630baa80f5217",
+   "projection": "8579b4788f98a717d666441e73927dff4f79c3e3c679e9a298d384f434cb093f",
+   "bounds": [
+    173,
+    166,
+    263,
+    263
+   ],
+   "pixels": 4387,
+   "gold_pixels": 1143,
+   "copper_pixels": 1031,
+   "eyes": 1,
+   "steam": 175,
+   "light_W": 58.777,
+   "lamp": [
+    258.78,
+    195.282
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 22,
+   "clip": "Bite and vent low",
+   "name": "BC32022.PCX",
+   "indices_sha256": "5c59419ff9452b4bac9cba35e32b3795cb20f3806c918fe955033c48632f7494",
+   "frame": 214,
+   "plate": "977156e6a8630f02279e9a43e1ab6ed44ef152e99987db999d6b2e042eaf210e",
+   "projection": "20b6cb7404119fdc3bed14825f37435361fc551ee3458e227ff85a2e0b08e6ca",
+   "bounds": [
+    173,
+    166,
+    263,
+    263
+   ],
+   "pixels": 4346,
+   "gold_pixels": 1175,
+   "copper_pixels": 1042,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.777,
+   "lamp": [
+    258.997,
+    195.524
+   ]
+  },
+  {
+   "group": 32,
+   "cel": 23,
+   "clip": "Bite and vent low",
+   "name": "BC32023.PCX",
+   "indices_sha256": "f60a6519e71d47f6e2d61ac47dd8bfe6198e1c3cca9c98315332d289dc138b99",
+   "frame": 217,
+   "plate": "ff05b3512bed0dfb6c5d3b16a57a1a565ea615a2c5c07b5c1786c55162fada98",
+   "projection": "a52261abaa1a3a8165aa274f0d3d70ad1432adcefe5de752463ce92cd3422e7d",
+   "bounds": [
+    173,
+    164,
+    262,
+    263
+   ],
+   "pixels": 4367,
+   "gold_pixels": 1150,
+   "copper_pixels": 1038,
+   "eyes": 1,
+   "steam": 156,
+   "light_W": 58.0,
+   "lamp": [
+    258.093,
+    193.061
+   ]
+  }
+ ]
+}

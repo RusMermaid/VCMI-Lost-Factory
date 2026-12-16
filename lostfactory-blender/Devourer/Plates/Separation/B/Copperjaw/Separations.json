@@ -1,0 +1,33 @@
+{
+  "unit": "Copperjaw",
+  "source": "f1220662b9f62a12983cc7fb350e9bcf9ba5df59f8c84f460ccb4f2fccf7d40d",
+  "sha": "f3c7b3bb22afe33a3e29278ec0ecfb080fbb5e8dc9aef9ff2dc3faac16a7846d",
+  "shot": "B",
+  "camera": "Portrait",
+  "setup": [
+    54.5,
+    16.4,
+    4.651,
+    [
+      0.37,
+      0.0,
+      3.257
+    ]
+  ],
+  "focus": [
+    24.507,
+    26.346
+  ],
+  "lamp": [
+    47.37,
+    24.674
+  ],
+  "size": [
+    348,
+    384
+  ],
+  "samples": 3,
+  "gold": "3ad269629d3fc8e9a399766e78214eb53949c52bbbf98f36e87ee185d2d3d0bb",
+  "copper": "aaef32c1f84cc020bd866b7e7b8f09c6e9c788bfff507b8f7f333539b74adbc4",
+  "annealed": "7a0f275f3bd5eff02be912902598780e3f3bae244fa79bb9df78e5885a3c3b1b"
+}

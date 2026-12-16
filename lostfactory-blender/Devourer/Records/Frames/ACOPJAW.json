@@ -1,0 +1,984 @@
+{
+ "definition": "ACOPJAW.def",
+ "unit": "Copperjaw",
+ "draft": false,
+ "signature": [
+  67,
+  96,
+  64
+ ],
+ "source_count": 38,
+ "palette_sha256": "948e515d6d3ef839d6372f11b3eed611edf51fd83cdc358673bf2a08a6503e0a",
+ "def_sha256": "f6bd93d8b446859010bfc6aa817bb6309377a0bf2f4355a85a34637b328b4b26",
+ "unique_views": 36,
+ "perceptual_error": [
+  0.00404,
+  0.01884,
+  0.03319,
+  0.11316
+ ],
+ "frames": [
+  {
+   "group": 0,
+   "cel": 0,
+   "clip": "Map inspection",
+   "name": "MC00000.PCX",
+   "indices_sha256": "d576f7aae9046b6abb53d92cf10fc0547bab551bc2a39a55ff99bd67fb8489be",
+   "frame": 1,
+   "plate": "0e18f3727f1afb4e0a685e8dbac4450507cbe7199207f39c9ee7454e28ee6295",
+   "projection": "8bce36e08cdbef1b56c3bd2b7b0f9f0d97b161074277baea39956425dc8132d6",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1361,
+   "gold_pixels": 301,
+   "copper_pixels": 288,
+   "eyes": 1,
+   "steam": 48,
+   "light_W": 58.0,
+   "lamp": [
+    68.604,
+    24.773
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 1,
+   "clip": "Map inspection",
+   "name": "MC00001.PCX",
+   "indices_sha256": "a96582f0497ad8147bd55345b65055f695f696c89cbaa9855d3466929f656755",
+   "frame": 2,
+   "plate": "c1fa85f0bf67793d0ed90c82b8f4e5f3a6ac10843aada83c95e5d9069744cdde",
+   "projection": "973e9e7af422133febeb9e639c77f1547c1fbabef328b7ec65dbd0a05f55657a",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1363,
+   "gold_pixels": 297,
+   "copper_pixels": 292,
+   "eyes": 1,
+   "steam": 45,
+   "light_W": 59.435,
+   "lamp": [
+    68.456,
+    24.696
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 2,
+   "clip": "Map inspection",
+   "name": "MC00002.PCX",
+   "indices_sha256": "4c7dc42ac18df7d6d56dc6beab583fa95422e5c4fb74dcc0fae9097d3e2b8381",
+   "frame": 3,
+   "plate": "181d2714721f75a0bfa8e6787f8a676960b387df332e54309f7befb73c870dad",
+   "projection": "6b839d90474fb7aff3dd3683e9bc76d9e8334f76ffd6e6d81169a94a2c4e5898",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1361,
+   "gold_pixels": 297,
+   "copper_pixels": 297,
+   "eyes": 1,
+   "steam": 45,
+   "light_W": 60.03,
+   "lamp": [
+    68.299,
+    24.593
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 3,
+   "clip": "Map inspection",
+   "name": "MC00003.PCX",
+   "indices_sha256": "1dab529f76cdac0c2334d10a51f58c39d8573e5ad7beeea882cb4f56834c5bf0",
+   "frame": 4,
+   "plate": "ee78eab69cc7a15443a3cc6fde425600e64dbf990511b402c9304963069e1993",
+   "projection": "06a0c12d667755243d46767ba4fa6a9c1ddc2077b9dc702ea6052e1d3bc4ba96",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1365,
+   "gold_pixels": 302,
+   "copper_pixels": 300,
+   "eyes": 1,
+   "steam": 47,
+   "light_W": 59.435,
+   "lamp": [
+    68.139,
+    24.455
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 4,
+   "clip": "Map inspection",
+   "name": "MC00004.PCX",
+   "indices_sha256": "ef154f991a9c61177aa57339ac7c4ba576a750a3214fe4669d4034cbb25da6b9",
+   "frame": 5,
+   "plate": "9bf82d3aa2653c3587e5d3455394b8de81d5aec63050964eb3baec15344c3a70",
+   "projection": "d2309160394b5729abbfe549726f8e7413398a76119bfe4dd8ba31eb5feeec02",
+   "bounds": [
+    21,
+    9,
+    70,
+    63
+   ],
+   "pixels": 1366,
+   "gold_pixels": 302,
+   "copper_pixels": 303,
+   "eyes": 1,
+   "steam": 44,
+   "light_W": 58.0,
+   "lamp": [
+    67.986,
+    24.288
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 5,
+   "clip": "Map inspection",
+   "name": "MC00005.PCX",
+   "indices_sha256": "c22e5c21e2750b604c00548ff1c1c527d20de910f60ba7af0a4ce726d77072b2",
+   "frame": 6,
+   "plate": "85f7a9c46a2924342b9fe58120cd0d5cea44386da2dc80f1e1fc2f56bd5b362e",
+   "projection": "70638bf408073fc3e8aa5e59e2d9d1806a605a467d97d69ec1e7c6a852fc11d9",
+   "bounds": [
+    21,
+    9,
+    70,
+    63
+   ],
+   "pixels": 1367,
+   "gold_pixels": 307,
+   "copper_pixels": 301,
+   "eyes": 1,
+   "steam": 43,
+   "light_W": 56.565,
+   "lamp": [
+    67.854,
+    24.115
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 6,
+   "clip": "Map inspection",
+   "name": "MC00006.PCX",
+   "indices_sha256": "0d67c25cb4ba9b8326d9494c31d2b97fd57b19180a74f1d4d59ead05e10e2c7a",
+   "frame": 7,
+   "plate": "90649b57b87879e1cba46d404e80695a1211966baaad353860cfa716e2ad5c72",
+   "projection": "faf9d594e6dea56c0772cde24b9d074f7136f7515f6601761c5051e2b7959eb2",
+   "bounds": [
+    21,
+    9,
+    70,
+    63
+   ],
+   "pixels": 1365,
+   "gold_pixels": 300,
+   "copper_pixels": 300,
+   "eyes": 1,
+   "steam": 44,
+   "light_W": 55.97,
+   "lamp": [
+    67.761,
+    23.966
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 7,
+   "clip": "Map inspection",
+   "name": "MC00007.PCX",
+   "indices_sha256": "6bf2b77e5814c49dcd55e54b02ef749ff649a07ab4e9c27a204dfec55e69ef69",
+   "frame": 8,
+   "plate": "884c13e669ec63f128d037854b51ac2b605d7ab208708b269d10167e2ce3292a",
+   "projection": "7ebbc46efa812cb927c32c17290af953c4143338a4c3cb79d2fab1fc71618786",
+   "bounds": [
+    21,
+    9,
+    70,
+    63
+   ],
+   "pixels": 1367,
+   "gold_pixels": 305,
+   "copper_pixels": 290,
+   "eyes": 1,
+   "steam": 48,
+   "light_W": 56.565,
+   "lamp": [
+    67.724,
+    23.874
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 8,
+   "clip": "Map inspection",
+   "name": "MC00008.PCX",
+   "indices_sha256": "321acad417950784c81a2de887523d104efecafa39919654d8be9f749c509856",
+   "frame": 9,
+   "plate": "43ffc157695e542aad8428a56c767a2080f5b44d7be128eac34e023d1909d86a",
+   "projection": "c25569e333a50770552e9b368bfbcb7941d02f84ba3af7abc4f80f0256152549",
+   "bounds": [
+    21,
+    9,
+    70,
+    63
+   ],
+   "pixels": 1371,
+   "gold_pixels": 302,
+   "copper_pixels": 285,
+   "eyes": 1,
+   "steam": 50,
+   "light_W": 58.0,
+   "lamp": [
+    67.756,
+    23.868
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 9,
+   "clip": "Map inspection",
+   "name": "MC00009.PCX",
+   "indices_sha256": "f96ca45af3bf5c7df2897099ce016a2f38a8aa6717740d65e7f4686df60dcf16",
+   "frame": 10,
+   "plate": "27cbcc731982ad0e6704631b96f382b999479e31691f0ed3ab641de5835f76fd",
+   "projection": "bbaa4d8fb15ea774a73cb36ba6477731d6ddd1c15ca398bd7995662442cb0d18",
+   "bounds": [
+    21,
+    9,
+    70,
+    63
+   ],
+   "pixels": 1365,
+   "gold_pixels": 300,
+   "copper_pixels": 288,
+   "eyes": 1,
+   "steam": 47,
+   "light_W": 59.435,
+   "lamp": [
+    67.863,
+    23.964
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 10,
+   "clip": "Map inspection",
+   "name": "MC00010.PCX",
+   "indices_sha256": "02d9149bfa1c4a14d61ad264371dbb1aebf934234c0110b65fcb3b705361d4ff",
+   "frame": 11,
+   "plate": "194812314c6f57f608f9fafcce31d926b31b72de6578c3cbcd468cce4cf7eadc",
+   "projection": "d1081c083e72d538fa34b5f8883567df79a23df841a236d6ec72048e92a157a8",
+   "bounds": [
+    21,
+    9,
+    70,
+    63
+   ],
+   "pixels": 1365,
+   "gold_pixels": 299,
+   "copper_pixels": 292,
+   "eyes": 1,
+   "steam": 48,
+   "light_W": 60.03,
+   "lamp": [
+    68.038,
+    24.163
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 11,
+   "clip": "Map inspection",
+   "name": "MC00011.PCX",
+   "indices_sha256": "8cf6ade0b93631cae0ec7a90815acac92a7a8ac54439a6ca279f712db060a18f",
+   "frame": 12,
+   "plate": "3fdd3f5cc58ee593c4f6aaf3fa69df092004f71f6923eddcdf23155dbffa66ad",
+   "projection": "bf27e33b4d9e0fbcd8743e6fabc3fbaf252efe6efcdac02595da164d027b9c1f",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1357,
+   "gold_pixels": 302,
+   "copper_pixels": 298,
+   "eyes": 1,
+   "steam": 48,
+   "light_W": 59.435,
+   "lamp": [
+    68.262,
+    24.444
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 12,
+   "clip": "Map inspection",
+   "name": "MC00012.PCX",
+   "indices_sha256": "351037f1dc4a0cc783a18945958b79cb281bc907ecf632b6721a7865d897a508",
+   "frame": 25,
+   "plate": "5e8de8728a8ce634513beac9ea28b1ef133f2c6c3832e4768a4ff735b3fbdee3",
+   "projection": "8bce36e08cdbef1b56c3bd2b7b0f9f0d97b161074277baea39956425dc8132d6",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1360,
+   "gold_pixels": 302,
+   "copper_pixels": 287,
+   "eyes": 1,
+   "steam": 46,
+   "light_W": 58.0,
+   "lamp": [
+    68.558,
+    24.772
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 13,
+   "clip": "Map inspection",
+   "name": "MC00013.PCX",
+   "indices_sha256": "7dbc93f8d606dfefd2f286c943cb0beef2884a871dae94f62909220853b789e8",
+   "frame": 26,
+   "plate": "d1b16c64454fe07c8316adf62e8fdeb2969f855c7c2049531aff38968d8e72c4",
+   "projection": "86550804044f2133ca75c9f56060a74b78b4a8524ee082782ffce1a3eadcb970",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1357,
+   "gold_pixels": 305,
+   "copper_pixels": 286,
+   "eyes": 1,
+   "steam": 49,
+   "light_W": 59.642,
+   "lamp": [
+    68.602,
+    24.811
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 14,
+   "clip": "Map inspection",
+   "name": "MC00014.PCX",
+   "indices_sha256": "d54809e86ac55b3a46b7a8b2fea2615c65cf0861a3de6b0bd5e59fed557a8a23",
+   "frame": 27,
+   "plate": "b5e849167f190ca3677f711dc66721f756e4fa38e99ea2fec4593041bb145476",
+   "projection": "9629024fc9cae0b4018b4e78c7ecc207339379a32060107765d99b3f24f216da",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1346,
+   "gold_pixels": 306,
+   "copper_pixels": 296,
+   "eyes": 1,
+   "steam": 48,
+   "light_W": 59.931,
+   "lamp": [
+    68.586,
+    24.837
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 15,
+   "clip": "Map inspection",
+   "name": "MC00015.PCX",
+   "indices_sha256": "c714195565e51a52bd686d5d40d8487add4dbf0163f19739484616cbe0684570",
+   "frame": 28,
+   "plate": "a9e7b2109d6439fdda4a98d756217a38281b9c754719f3cdec7553b38b175b68",
+   "projection": "c30f929ec755632c7a6c753f99dbdf769ca77f6ff0d43f2d565de2ee81bc2f00",
+   "bounds": [
+    21,
+    10,
+    71,
+    63
+   ],
+   "pixels": 1336,
+   "gold_pixels": 294,
+   "copper_pixels": 312,
+   "eyes": 1,
+   "steam": 46,
+   "light_W": 58.627,
+   "lamp": [
+    68.378,
+    24.818
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 16,
+   "clip": "Map inspection",
+   "name": "MC00016.PCX",
+   "indices_sha256": "50fab65ed02b6bc93176d75f17c84fb319777fabbf6de7d77c42168874c31a77",
+   "frame": 29,
+   "plate": "0aa5f983033cbf2b9cf289b00e3008a0ed9b5cbc2039bf88b4c7a8b6f111ffae",
+   "projection": "07c54b29ad0cf1367fd96285626938c5415f7cf6de9a9ff465e44807c0432389",
+   "bounds": [
+    21,
+    10,
+    70,
+    63
+   ],
+   "pixels": 1326,
+   "gold_pixels": 306,
+   "copper_pixels": 307,
+   "eyes": 1,
+   "steam": 46,
+   "light_W": 56.807,
+   "lamp": [
+    67.848,
+    24.752
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 17,
+   "clip": "Map inspection",
+   "name": "MC00017.PCX",
+   "indices_sha256": "cf89b9f20cc57e7551f59a286ecb976494b1634f1cb5c3be91bf9e54275f8f5e",
+   "frame": 30,
+   "plate": "57af51a44e0a0fdbcde7630ad5a5a920c450f1c2c544b36f1fc0bdf4a99f332a",
+   "projection": "677223ef02f04e26a220ae33d68488c2737b3f000dad99676f0f3ae6b905be94",
+   "bounds": [
+    21,
+    10,
+    69,
+    63
+   ],
+   "pixels": 1308,
+   "gold_pixels": 309,
+   "copper_pixels": 307,
+   "eyes": 1,
+   "steam": 46,
+   "light_W": 55.97,
+   "lamp": [
+    66.963,
+    24.623
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 18,
+   "clip": "Map inspection",
+   "name": "MC00018.PCX",
+   "indices_sha256": "9c04b159d62af9b47e590c2295603ce07f05e167100d842d30b33d9c41f9c1e2",
+   "frame": 31,
+   "plate": "2144ec2f19c4d159bb701d5e4693dde5ca19611db25976a36b09bad61b79fce2",
+   "projection": "4d4f48b8b1c2f6cabec3b71a868d862111ad0a0da12e371e55447e26ec77a779",
+   "bounds": [
+    21,
+    10,
+    68,
+    63
+   ],
+   "pixels": 1307,
+   "gold_pixels": 300,
+   "copper_pixels": 301,
+   "eyes": 1,
+   "steam": 47,
+   "light_W": 56.807,
+   "lamp": [
+    65.852,
+    24.368
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 19,
+   "clip": "Map inspection",
+   "name": "MC00019.PCX",
+   "indices_sha256": "b378ce45c43c7bb363a2172e361c697c6c7e913ed51b4487fbe5564fb00bc0e1",
+   "frame": 32,
+   "plate": "7eb60bdcd7bffbff0619f2899173e879e96f58abc0c37a44768569d7f3d51075",
+   "projection": "3ba3eb69044128fae6e0c275407781d7a15487c9ea3838105fd019107305eb7b",
+   "bounds": [
+    21,
+    9,
+    68,
+    63
+   ],
+   "pixels": 1311,
+   "gold_pixels": 305,
+   "copper_pixels": 295,
+   "eyes": 1,
+   "steam": 43,
+   "light_W": 58.627,
+   "lamp": [
+    64.791,
+    23.939
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 20,
+   "clip": "Map inspection",
+   "name": "MC00020.PCX",
+   "indices_sha256": "111b2f7ca680cb496562977df172af4257212bafac66ec5a391840aca73eac19",
+   "frame": 33,
+   "plate": "f8a7d9fb1187ed26bd13ba9dd9a0bb37302b139e9a5f2fe99249679260eb821e",
+   "projection": "ea82e827da604b92acbd72193c3f2a4cc600762b3bcc95985464d9d4a78bcc4c",
+   "bounds": [
+    21,
+    9,
+    68,
+    63
+   ],
+   "pixels": 1323,
+   "gold_pixels": 291,
+   "copper_pixels": 300,
+   "eyes": 1,
+   "steam": 45,
+   "light_W": 59.931,
+   "lamp": [
+    64.095,
+    23.351
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 21,
+   "clip": "Map inspection",
+   "name": "MC00021.PCX",
+   "indices_sha256": "bf3101cfa53aae197e463df1230d489fa32bca859ba8463bebe5d424a2cfac4e",
+   "frame": 34,
+   "plate": "64cd3326bf4849f03ba1cf81093b71e8e8fffe0c4754a08f358bf6a52b723734",
+   "projection": "5c045df6b43bfd23386bd0aff61321429ecf530749962e90f95298349d8e342c",
+   "bounds": [
+    21,
+    8,
+    68,
+    63
+   ],
+   "pixels": 1336,
+   "gold_pixels": 294,
+   "copper_pixels": 292,
+   "eyes": 1,
+   "steam": 46,
+   "light_W": 59.642,
+   "lamp": [
+    63.981,
+    22.77
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 22,
+   "clip": "Map inspection",
+   "name": "MC00022.PCX",
+   "indices_sha256": "6286825be328914db84c6059789c7e99dc6f0ea018328f60b7a1376c709ef8ac",
+   "frame": 35,
+   "plate": "6f87ed613a0e6a36fe9b37d7a8af73c29952d16c109b70eb7791d8f9305199b5",
+   "projection": "b2991eecf789435be8d8d013db6c499b534daae71e4eb8ec1c9f544716901740",
+   "bounds": [
+    21,
+    8,
+    68,
+    63
+   ],
+   "pixels": 1349,
+   "gold_pixels": 291,
+   "copper_pixels": 281,
+   "eyes": 1,
+   "steam": 50,
+   "light_W": 58.0,
+   "lamp": [
+    64.478,
+    22.335
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 23,
+   "clip": "Map inspection",
+   "name": "MC00023.PCX",
+   "indices_sha256": "fcf4dad4875b282098bc0501f0eef5f46b25bc91bec092518ab330a096337b63",
+   "frame": 36,
+   "plate": "945915d44c0fd5bcbf517406f77b82d4d95d8d7d351fca2e721c16bff15e93b3",
+   "projection": "504e0338508dddadd1dbd641fa2a12cb5b23e891cf993829bce25ac692761585",
+   "bounds": [
+    21,
+    7,
+    68,
+    63
+   ],
+   "pixels": 1355,
+   "gold_pixels": 293,
+   "copper_pixels": 279,
+   "eyes": 1,
+   "steam": 44,
+   "light_W": 56.358,
+   "lamp": [
+    65.374,
+    22.113
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 24,
+   "clip": "Map inspection",
+   "name": "MC00024.PCX",
+   "indices_sha256": "bfa9c941a1efa43a1477ccdafcc8062ff55d3d421975c17493dfad0002a8508b",
+   "frame": 37,
+   "plate": "2019a3c963c5a1b93394c409230fa550579b907f9a5b85caad95d881664fca28",
+   "projection": "f12651f6f76d9b63cbadca21e76988a655ce993111b2cc55d8d6c04f428d4fee",
+   "bounds": [
+    21,
+    8,
+    69,
+    63
+   ],
+   "pixels": 1359,
+   "gold_pixels": 290,
+   "copper_pixels": 280,
+   "eyes": 1,
+   "steam": 46,
+   "light_W": 56.069,
+   "lamp": [
+    66.324,
+    22.144
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 25,
+   "clip": "Map inspection",
+   "name": "MC00025.PCX",
+   "indices_sha256": "ef700f3c3dbebde2f186c66cefda1e34c016a0cccf65f43fe753ce08c09677e0",
+   "frame": 38,
+   "plate": "33deb4f1ef046912523fbee85f5140e1eeb40c15ae8c1533775c9c008d965e91",
+   "projection": "ce94f49a0f61530601f7223027dab339cc0db303a8a928540b09d177aa280df6",
+   "bounds": [
+    21,
+    8,
+    69,
+    63
+   ],
+   "pixels": 1360,
+   "gold_pixels": 293,
+   "copper_pixels": 271,
+   "eyes": 1,
+   "steam": 50,
+   "light_W": 57.373,
+   "lamp": [
+    67.144,
+    22.368
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 26,
+   "clip": "Map inspection",
+   "name": "MC00026.PCX",
+   "indices_sha256": "66e303bf9316a29cd6c9d49d48ff6d4454c8b347597bdbe0545a4bf7e76961ec",
+   "frame": 39,
+   "plate": "f4eb199d6bf31c1885fd960a6f7ce2ad4fc8cf334ee91f452a9bd914fea0c102",
+   "projection": "4d5e1029575b651b773f6e6bd38c86704da6b11cc1fe1f6c28c0735dbe7f1437",
+   "bounds": [
+    21,
+    8,
+    70,
+    63
+   ],
+   "pixels": 1372,
+   "gold_pixels": 302,
+   "copper_pixels": 274,
+   "eyes": 1,
+   "steam": 50,
+   "light_W": 59.193,
+   "lamp": [
+    67.744,
+    22.737
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 27,
+   "clip": "Map inspection",
+   "name": "MC00027.PCX",
+   "indices_sha256": "2bf1c54fb0905d88f0358e60e603cc739e7abfefe5ffd7c33a165493e6b3c49e",
+   "frame": 40,
+   "plate": "b98318df333ed4efa0d899deb0246bb01967de5672b32002d7ddf7a058f3ec6a",
+   "projection": "bd202eb6e3ce71d008aaf3a133e64c0222857e391cbdeff9155e265c91855c65",
+   "bounds": [
+    21,
+    8,
+    70,
+    63
+   ],
+   "pixels": 1368,
+   "gold_pixels": 293,
+   "copper_pixels": 286,
+   "eyes": 1,
+   "steam": 52,
+   "light_W": 60.03,
+   "lamp": [
+    68.089,
+    23.175
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 28,
+   "clip": "Map inspection",
+   "name": "MC00028.PCX",
+   "indices_sha256": "7eac494967a3099ef132092bae5550e46921fbd17bf60fdab2f52c7a720caa02",
+   "frame": 41,
+   "plate": "5537ada9e0a24b4bdd74c1f22b747811aed02a4c3186b69e41fe4132dac2e51a",
+   "projection": "89dbe7248c902a3bb45e204dc8ecc171b3f7d6f03e3f6a3d98df14f644716150",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1360,
+   "gold_pixels": 310,
+   "copper_pixels": 293,
+   "eyes": 1,
+   "steam": 46,
+   "light_W": 59.193,
+   "lamp": [
+    68.273,
+    23.595
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 29,
+   "clip": "Map inspection",
+   "name": "MC00029.PCX",
+   "indices_sha256": "97762cdbad8507080d0234b88b920508df919d1fcc99d7ecd356b1c85cd397de",
+   "frame": 42,
+   "plate": "6257d1cdb8ee1f0ed705466cfeef258709abe50d44438a3fb8e1d8b8cb98def8",
+   "projection": "7f7d97f5cfc49d1f3f9749e4dd4ec156e4772aa373e0b54c57f17767ef4acd30",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1376,
+   "gold_pixels": 301,
+   "copper_pixels": 295,
+   "eyes": 1,
+   "steam": 51,
+   "light_W": 57.373,
+   "lamp": [
+    68.417,
+    23.983
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 30,
+   "clip": "Map inspection",
+   "name": "MC00030.PCX",
+   "indices_sha256": "273f73ce952eef0be4d7e50432f3ad4d7a87584ea0edbf7c0d522a872f5c56af",
+   "frame": 43,
+   "plate": "be02e9f95cea68629724891b7524f6f61ef7f2ac4eae15866b95b1dbbcc1f52c",
+   "projection": "3e65b3d1ac17e37d8e22252525ae34d7e6213c6870ab896096e537ff29c6b73e",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1363,
+   "gold_pixels": 307,
+   "copper_pixels": 297,
+   "eyes": 1,
+   "steam": 50,
+   "light_W": 56.069,
+   "lamp": [
+    68.491,
+    24.385
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 31,
+   "clip": "Map inspection",
+   "name": "MC00031.PCX",
+   "indices_sha256": "e8df9a4495242a2bfdd48138bedccd359fbb8c3a64091ce16f99780764b8b9f4",
+   "frame": 44,
+   "plate": "227ad3c24e9fec7619a4f2e0458dfe0a9234a42d2f71e210230aabc18ce774b7",
+   "projection": "b415f9dbfe4245c79bbdfb12e2d0086d27d0d8f22a6b13ddbdec6bd7fab41306",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1360,
+   "gold_pixels": 299,
+   "copper_pixels": 281,
+   "eyes": 1,
+   "steam": 49,
+   "light_W": 56.358,
+   "lamp": [
+    68.516,
+    24.685
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 32,
+   "clip": "Map inspection",
+   "name": "MC00032.PCX",
+   "indices_sha256": "351037f1dc4a0cc783a18945958b79cb281bc907ecf632b6721a7865d897a508",
+   "frame": 45,
+   "plate": "062a3c118c388ebc99b1338c90527e2fe388e11b3ac5d1c4390b14f0bbe8326e",
+   "projection": "8bce36e08cdbef1b56c3bd2b7b0f9f0d97b161074277baea39956425dc8132d6",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1360,
+   "gold_pixels": 302,
+   "copper_pixels": 287,
+   "eyes": 1,
+   "steam": 46,
+   "light_W": 58.0,
+   "lamp": [
+    68.558,
+    24.772
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 33,
+   "clip": "Map inspection",
+   "name": "MC00033.PCX",
+   "indices_sha256": "f5369dcc50da03fa12c8be8de7176c0544b00f2fd4ff3756737247abf5149133",
+   "frame": 21,
+   "plate": "fd1245b83326ac2753788e37ff070c01fbb0836fbb4d285434dd2f2702f38764",
+   "projection": "2172492dac4a2101b3d2aa6ed2e4f52697b0d38ad6ff0e6f048659b00a9c8ce1",
+   "bounds": [
+    21,
+    10,
+    71,
+    63
+   ],
+   "pixels": 1350,
+   "gold_pixels": 304,
+   "copper_pixels": 284,
+   "eyes": 1,
+   "steam": 45,
+   "light_W": 58.0,
+   "lamp": [
+    69.108,
+    25.183
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 34,
+   "clip": "Map inspection",
+   "name": "MC00034.PCX",
+   "indices_sha256": "0e636b6d83453ea19a32b889577e8eba011c91328c8ce9093ca82240b50ccda7",
+   "frame": 22,
+   "plate": "8f59f6a82cd8012219a7ca91277ea93307840c4542323de441f86685f7f527b9",
+   "projection": "95e2de773e71a7ed15795b5c4e8bbc6a5d5c1c5e34f6e38318a3b9b6e62b9c3c",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1355,
+   "gold_pixels": 296,
+   "copper_pixels": 287,
+   "eyes": 1,
+   "steam": 50,
+   "light_W": 56.565,
+   "lamp": [
+    68.997,
+    25.036
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 35,
+   "clip": "Map inspection",
+   "name": "MC00035.PCX",
+   "indices_sha256": "95a9a6a6c837f53602827dbf0f9864d5ce5978204e26b02832b20a997fda60e8",
+   "frame": 23,
+   "plate": "d6c4529e356753372da890ab9ebe60115f376fabda83e5cbb300e5e2d35dd28f",
+   "projection": "3826925663c953502fb24516ea5167bd152b482eeaac7254bf8bbe1f13d6c3ac",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1358,
+   "gold_pixels": 305,
+   "copper_pixels": 281,
+   "eyes": 1,
+   "steam": 51,
+   "light_W": 55.97,
+   "lamp": [
+    68.874,
+    24.923
+   ]
+  },
+  {
+   "group": 0,
+   "cel": 36,
+   "clip": "Map inspection",
+   "name": "MC00036.PCX",
+   "indices_sha256": "9f4bb70f75bc2d0901fdb9bcf9844be087f7267d7173db88cb4b2e4b8c487628",
+   "frame": 24,
+   "plate": "74d9d4b5dea4f62e88ee1364d2a4b0589645d37c57092fb0e797def9ea08bee7",
+   "projection": "184348f23bcfd2a5a7b592c3dfdc30a5053cffadf6f8114d8d0fab329ae3f643",
+   "bounds": [
+    21,
+    9,
+    71,
+    63
+   ],
+   "pixels": 1360,
+   "gold_pixels": 302,
+   "copper_pixels": 286,
+   "eyes": 1,
+   "steam": 47,
+   "light_W": 56.565,
+   "lamp": [
+    68.743,
+    24.841
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "hota.factory:factory": {
+    "town": {
+      "structures": {
+        "dwellingLvl8": {
+          "animation": "devourer/works/Gantry",
+          "border": "devourer/works/Gantry-edge",
+          "campaignBonus": "devourer/works/Gantry-bonus"
+        },
+        "dwellingUpLvl8": {
+          "animation": "devourer/works/Gantry-Up",
+          "border": "devourer/works/Gantry-Up-edge",
+          "campaignBonus": "devourer/works/Gantry-Up-bonus"
+        }
+      },
+      "buildings": {
+        "dwellingLvl7": {
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl5"
+            ],
+            [
+              "mageGuild1"
+            ],
+            [
+              "noneOf",
+              [
+                "dwellingUpLvl8"
+              ],
+              [
+                "dwellingLvl8"
+              ],
+              [
+                "dwellingUpLvl8"
+              ]
+            ]
+          ]
+        },
+        "dwellingLvl8": {
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl6"
+            ],
+            [
+              "noneOf",
+              [
+                "dwellingUpLvl7"
+              ],
+              [
+                "dwellingLvl7"
+              ],
+              [
+                "dwellingUpLvl7"
+              ]
+            ]
+          ]
+        }
+      },
+      "hallBackground": "devourer/works/AssemblyHall.png"
+    }
+  }
+}

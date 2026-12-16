@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "native": "Colour",
+  "detail": "Detail",
+  "material": "Metal",
+  "channels": [
+    "gold",
+    "copper",
+    "annealed"
+  ],
+  "master": 1664,
+  "map": [
+    92,
+    99
+  ],
+  "battle": [
+    166,
+    184
+  ]
+}

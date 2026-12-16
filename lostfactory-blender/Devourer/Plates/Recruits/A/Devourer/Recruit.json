@@ -1,0 +1,30 @@
+{
+  "unit": "Devourer",
+  "source": "e8b9bab317af02ead9a819c61e065773a3ab97d591075b25739eb2415b43f7ff",
+  "sha": "13633fd23000df387d08b66feee3a84c30cd856d4fe31dcde2dfb2121fa1d0a2",
+  "shot": "A",
+  "camera": "Portrait",
+  "setup": [
+    62.0,
+    11.2,
+    4.39,
+    [
+      0.265,
+      0.0,
+      3.189
+    ]
+  ],
+  "focus": [
+    23.018,
+    23.717
+  ],
+  "lamp": [
+    45.145,
+    21.034
+  ],
+  "size": [
+    696,
+    768
+  ],
+  "samples": 16
+}

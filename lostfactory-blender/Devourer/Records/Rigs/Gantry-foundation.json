@@ -1,0 +1,9 @@
+{
+  "mounted": 1850,
+  "shells": 1850,
+  "margin": 0.012,
+  "possibleGaps": [],
+  "master": "a077f3ed3a2fdc6f9b94c1cbd8ec540c78d080229be484560f2878deba16f2ca",
+  "frame": 1,
+  "test": "Static Hull shells only, axis-aligned bounds and 12 mm fit allowance"
+}

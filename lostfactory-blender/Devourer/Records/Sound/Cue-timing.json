@@ -1,0 +1,354 @@
+{
+  "devourer/startMoving": {
+    "duration": 0.46299,
+    "events": [],
+    "rate": 22050,
+    "samples": 10209
+  },
+  "devourer/move": {
+    "duration": 0.77501,
+    "events": [
+      [
+        0.0775,
+        "load left"
+      ],
+      [
+        0.27125,
+        "load right"
+      ],
+      [
+        0.465,
+        "load left"
+      ],
+      [
+        0.65875,
+        "load right"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 17089
+  },
+  "devourer/endMoving": {
+    "duration": 0.51601,
+    "events": [
+      [
+        0.205,
+        "load left"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 11378
+  },
+  "devourer/attack": {
+    "duration": 0.938,
+    "events": [
+      [
+        0.27645,
+        "load right"
+      ],
+      [
+        0.346,
+        "bite"
+      ],
+      [
+        0.403,
+        "slime de-aeration"
+      ],
+      [
+        0.495,
+        "chew"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 20683
+  },
+  "devourer/defend": {
+    "duration": 0.65102,
+    "events": [],
+    "rate": 22050,
+    "samples": 14355
+  },
+  "devourer/wince": {
+    "duration": 0.52,
+    "events": [],
+    "rate": 22050,
+    "samples": 11466
+  },
+  "devourer/killed": {
+    "duration": 1.52798,
+    "events": [],
+    "rate": 22050,
+    "samples": 33692
+  },
+  "devourer/cast": {
+    "duration": 1.63701,
+    "events": [
+      [
+        0.401,
+        "load right"
+      ],
+      [
+        0.535,
+        "bite"
+      ],
+      [
+        0.603,
+        "slime de-aeration"
+      ],
+      [
+        0.795,
+        "chew"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 36096
+  },
+  "devourer/trap": {
+    "duration": 1.27102,
+    "events": [
+      [
+        0.50038,
+        "load right"
+      ],
+      [
+        0.62626,
+        "bite"
+      ],
+      [
+        0.68326,
+        "slime de-aeration"
+      ],
+      [
+        0.89595,
+        "chew"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 28026
+  },
+  "devourer/spit": {
+    "duration": 1.07302,
+    "events": [
+      [
+        0.352,
+        "slime de-aeration"
+      ],
+      [
+        0.4,
+        "valve opens"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 23660
+  },
+  "devourer/stride": {
+    "duration": 1.33333,
+    "events": [
+      [
+        0.13333,
+        "load left"
+      ],
+      [
+        0.46667,
+        "load right"
+      ],
+      [
+        0.8,
+        "load left"
+      ],
+      [
+        1.13333,
+        "load right"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 29400
+  },
+  "copperjaw/startMoving": {
+    "duration": 0.46299,
+    "events": [],
+    "rate": 22050,
+    "samples": 10209
+  },
+  "copperjaw/move": {
+    "duration": 0.77501,
+    "events": [
+      [
+        0.0775,
+        "load left"
+      ],
+      [
+        0.27125,
+        "load right"
+      ],
+      [
+        0.465,
+        "load left"
+      ],
+      [
+        0.65875,
+        "load right"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 17089
+  },
+  "copperjaw/endMoving": {
+    "duration": 0.51601,
+    "events": [
+      [
+        0.205,
+        "load left"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 11378
+  },
+  "copperjaw/attack": {
+    "duration": 0.938,
+    "events": [
+      [
+        0.27645,
+        "load right"
+      ],
+      [
+        0.346,
+        "bite"
+      ],
+      [
+        0.403,
+        "compound steam branch"
+      ],
+      [
+        0.495,
+        "chew"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 20683
+  },
+  "copperjaw/defend": {
+    "duration": 0.65102,
+    "events": [],
+    "rate": 22050,
+    "samples": 14355
+  },
+  "copperjaw/wince": {
+    "duration": 0.52,
+    "events": [],
+    "rate": 22050,
+    "samples": 11466
+  },
+  "copperjaw/killed": {
+    "duration": 1.52798,
+    "events": [],
+    "rate": 22050,
+    "samples": 33692
+  },
+  "copperjaw/cast": {
+    "duration": 1.63701,
+    "events": [
+      [
+        0.401,
+        "load right"
+      ],
+      [
+        0.535,
+        "bite"
+      ],
+      [
+        0.603,
+        "compound steam branch"
+      ],
+      [
+        0.795,
+        "chew"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 36096
+  },
+  "copperjaw/trap": {
+    "duration": 1.27102,
+    "events": [
+      [
+        0.50038,
+        "load right"
+      ],
+      [
+        0.62626,
+        "bite"
+      ],
+      [
+        0.68326,
+        "compound steam branch"
+      ],
+      [
+        0.89595,
+        "chew"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 28026
+  },
+  "copperjaw/spit": {
+    "duration": 1.07302,
+    "events": [
+      [
+        0.352,
+        "compound steam branch"
+      ],
+      [
+        0.4,
+        "valve opens"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 23660
+  },
+  "copperjaw/stride": {
+    "duration": 1.33333,
+    "events": [
+      [
+        0.13333,
+        "load left"
+      ],
+      [
+        0.46667,
+        "load right"
+      ],
+      [
+        0.8,
+        "load left"
+      ],
+      [
+        1.13333,
+        "load right"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 29400
+  },
+  "shared/latch": {
+    "duration": 0.70698,
+    "events": [
+      [
+        0.0,
+        "receiver closes"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 15589
+  },
+  "shared/release": {
+    "duration": 0.75202,
+    "events": [
+      [
+        0.028,
+        "valve opens"
+      ]
+    ],
+    "rate": 22050,
+    "samples": 16582
+  }
+}

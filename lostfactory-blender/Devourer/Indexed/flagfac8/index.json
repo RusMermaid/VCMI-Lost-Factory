@@ -1,0 +1,19 @@
+{
+  "filename": "flagfac8.def",
+  "signature": [
+    71,
+    50,
+    50
+  ],
+  "sha256": "ff34b685f362dc83eef2666aa95eeeb95add12d2d36d76014cd83af11d412671",
+  "palette_sha256": "ac8d9d863f3d3211f0e895e54db67d8fe80320092de86db1711965e6ccbdd0e7",
+  "frames": [
+    {
+      "group": 0,
+      "number": 0,
+      "pcx": "GXPOR000.PCX",
+      "png": "00/000.png",
+      "sha256": "56aa2e2a982ab4b79a2a69651f060e7bb0efa8a7a635217b88911b79f89c89c5"
+    }
+  ]
+}

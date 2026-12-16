@@ -1,0 +1,33 @@
+{
+  "unit": "Devourer",
+  "source": "e8b9bab317af02ead9a819c61e065773a3ab97d591075b25739eb2415b43f7ff",
+  "sha": "08fa9da6f1a962514bae9443979a9aed0a8d2f9c54ab9c829eb9f98a2e754460",
+  "shot": "A",
+  "camera": "Portrait",
+  "setup": [
+    62.0,
+    11.2,
+    4.39,
+    [
+      0.265,
+      0.0,
+      3.189
+    ]
+  ],
+  "focus": [
+    23.018,
+    23.717
+  ],
+  "lamp": [
+    45.145,
+    21.034
+  ],
+  "size": [
+    348,
+    384
+  ],
+  "samples": 3,
+  "gold": "f8c9cd67d53da5ab0255aa4f958e82e2607d74976b0fe4c2de3362e04c740f29",
+  "copper": "62bf2e2f92d7227d3955672eb48c2076002400361cd3f9d5cb15e6f7cdbc19fb",
+  "annealed": "adb958898299d5734d7a2b3c945581fe5957ed063f115a9d8eb4f20aeb03f366"
+}

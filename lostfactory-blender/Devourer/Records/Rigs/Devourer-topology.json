@@ -1,0 +1,8124 @@
+{
+ "unit": "Devourer",
+ "mesh_count": 811,
+ "physical_totals": {
+  "vertices": 306946,
+  "edges": 587894,
+  "polygons": 284584,
+  "triangles": 606620
+ },
+ "rig_bones": 74,
+ "blend_sha256": "1bc832515a2ebfa3e4a80bc4c95b8bf6d75dc0fdca617026d37275c1cebd3ea5",
+ "meshes": [
+  {
+   "part": "Swivel eye",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 0,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Hanging link",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 360,
+   "vertices": 320,
+   "edges": 640,
+   "polygons": 320,
+   "triangles": 640
+  },
+  {
+   "part": "Bail • rolled outer cap",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 680,
+   "vertices": 936,
+   "edges": 1848,
+   "polygons": 916,
+   "triangles": 1864
+  },
+  {
+   "part": "Bail • copper web",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 1616,
+   "vertices": 546,
+   "edges": 1078,
+   "polygons": 534,
+   "triangles": 1088
+  },
+  {
+   "part": "Bail mounting pin",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 2162,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 52,
+   "triangles": 184
+  },
+  {
+   "part": "Bail pin centre",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 2258,
+   "vertices": 56,
+   "edges": 84,
+   "polygons": 32,
+   "triangles": 104
+  },
+  {
+   "part": "Canopy • vented cap",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 2314,
+   "vertices": 288,
+   "edges": 544,
+   "polygons": 258,
+   "triangles": 572
+  },
+  {
+   "part": "Canopy bright return",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 2602,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Canopy rim",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 3082,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Roof top button",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 3562,
+   "vertices": 192,
+   "edges": 352,
+   "polygons": 162,
+   "triangles": 380
+  },
+  {
+   "part": "Lantern cap fillet",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 3754,
+   "vertices": 400,
+   "edges": 800,
+   "polygons": 400,
+   "triangles": 800
+  },
+  {
+   "part": "Chimney vent",
+   "link": "Pendulum",
+   "finish": 2,
+   "position": 4154,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 72,
+   "triangles": 144
+  },
+  {
+   "part": "Wick reservoir",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 4250,
+   "vertices": 224,
+   "edges": 416,
+   "polygons": 194,
+   "triangles": 444
+  },
+  {
+   "part": "Cage shoe",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 4474,
+   "vertices": 400,
+   "edges": 800,
+   "polygons": 400,
+   "triangles": 800
+  },
+  {
+   "part": "Lower sole",
+   "link": "Pendulum",
+   "finish": 8,
+   "position": 4874,
+   "vertices": 400,
+   "edges": 800,
+   "polygons": 400,
+   "triangles": 800
+  },
+  {
+   "part": "Amber mica chimney",
+   "link": "Pendulum",
+   "finish": 14,
+   "position": 5274,
+   "vertices": 224,
+   "edges": 416,
+   "polygons": 194,
+   "triangles": 444
+  },
+  {
+   "part": "Glass attenuation",
+   "link": "Pendulum",
+   "finish": 14,
+   "position": 5498,
+   "vertices": 256,
+   "edges": 512,
+   "polygons": 256,
+   "triangles": 512
+  },
+  {
+   "part": "Jacket end",
+   "link": "Pendulum",
+   "finish": 2,
+   "position": 5754,
+   "vertices": 880,
+   "edges": 1760,
+   "polygons": 880,
+   "triangles": 1760
+  },
+  {
+   "part": "Amber mantle • vertical cut",
+   "link": "Pendulum",
+   "finish": 16,
+   "position": 6634,
+   "vertices": 360,
+   "edges": 648,
+   "polygons": 300,
+   "triangles": 696
+  },
+  {
+   "part": "Frame • cage upright",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 6994,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 36,
+   "triangles": 72
+  },
+  {
+   "part": "Frame • copper inset",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 7042,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 36,
+   "triangles": 72
+  },
+  {
+   "part": "Basket screw",
+   "link": "Pendulum",
+   "finish": 3,
+   "position": 7090,
+   "vertices": 144,
+   "edges": 216,
+   "polygons": 96,
+   "triangles": 240
+  },
+  {
+   "part": "Glass door hinge",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 7234,
+   "vertices": 320,
+   "edges": 640,
+   "polygons": 320,
+   "triangles": 640
+  },
+  {
+   "part": "Door hinge pin",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 7554,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 88,
+   "triangles": 304
+  },
+  {
+   "part": "Wick adjuster",
+   "link": "Pendulum",
+   "finish": 13,
+   "position": 7714,
+   "vertices": 64,
+   "edges": 112,
+   "polygons": 50,
+   "triangles": 124
+  },
+  {
+   "part": "Valve bevel",
+   "link": "Pendulum",
+   "finish": 6,
+   "position": 7778,
+   "vertices": 280,
+   "edges": 560,
+   "polygons": 280,
+   "triangles": 560
+  },
+  {
+   "part": "Boiler • standing seams",
+   "link": "Hull",
+   "finish": 2,
+   "position": 8058,
+   "vertices": 1080,
+   "edges": 2088,
+   "polygons": 1010,
+   "triangles": 2156
+  },
+  {
+   "part": "Raised strake 1 / 1",
+   "link": "Hull",
+   "finish": 7,
+   "position": 9138,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Strake rivets",
+   "link": "Hull",
+   "finish": 3,
+   "position": 9242,
+   "vertices": 1008,
+   "edges": 1512,
+   "polygons": 672,
+   "triangles": 1680
+  },
+  {
+   "part": "Raised strake 1 / 2",
+   "link": "Hull",
+   "finish": 6,
+   "position": 10250,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 1 / 3",
+   "link": "Hull",
+   "finish": 6,
+   "position": 10354,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 1 / 4",
+   "link": "Hull",
+   "finish": 7,
+   "position": 10458,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 1 / 5",
+   "link": "Hull",
+   "finish": 6,
+   "position": 10562,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 1 / 6",
+   "link": "Hull",
+   "finish": 6,
+   "position": 10666,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 1 / 7",
+   "link": "Hull",
+   "finish": 7,
+   "position": 10770,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 1 / 8",
+   "link": "Hull",
+   "finish": 6,
+   "position": 10874,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 2 / 1",
+   "link": "Hull",
+   "finish": 6,
+   "position": 10978,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Raised strake 2 / 2",
+   "link": "Hull",
+   "finish": 6,
+   "position": 11056,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Raised strake 2 / 3",
+   "link": "Hull",
+   "finish": 7,
+   "position": 11134,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Port surround",
+   "link": "Hull",
+   "finish": 7,
+   "position": 11212,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Starboard surround",
+   "link": "Hull",
+   "finish": 7,
+   "position": 11290,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Raised strake 2 / 5",
+   "link": "Hull",
+   "finish": 6,
+   "position": 11368,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Raised strake 2 / 6",
+   "link": "Hull",
+   "finish": 7,
+   "position": 11446,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Raised strake 2 / 7",
+   "link": "Hull",
+   "finish": 6,
+   "position": 11524,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Raised strake 3 / 1",
+   "link": "Hull",
+   "finish": 6,
+   "position": 11602,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Strake rivets.001",
+   "link": "Hull",
+   "finish": 9,
+   "position": 11706,
+   "vertices": 384,
+   "edges": 576,
+   "polygons": 256,
+   "triangles": 640
+  },
+  {
+   "part": "Raised strake 3 / 2",
+   "link": "Hull",
+   "finish": 7,
+   "position": 12090,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 3 / 3",
+   "link": "Hull",
+   "finish": 6,
+   "position": 12194,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 3 / 4",
+   "link": "Hull",
+   "finish": 6,
+   "position": 12298,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 3 / 5",
+   "link": "Hull",
+   "finish": 7,
+   "position": 12402,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 3 / 6",
+   "link": "Hull",
+   "finish": 6,
+   "position": 12506,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 3 / 7",
+   "link": "Hull",
+   "finish": 6,
+   "position": 12610,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 3 / 8",
+   "link": "Hull",
+   "finish": 7,
+   "position": 12714,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 4 / 1",
+   "link": "Hull",
+   "finish": 6,
+   "position": 12818,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 4 / 2",
+   "link": "Hull",
+   "finish": 6,
+   "position": 12922,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 4 / 3",
+   "link": "Hull",
+   "finish": 6,
+   "position": 13026,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 4 / 4",
+   "link": "Hull",
+   "finish": 6,
+   "position": 13130,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 4 / 5",
+   "link": "Hull",
+   "finish": 6,
+   "position": 13234,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 4 / 6",
+   "link": "Hull",
+   "finish": 6,
+   "position": 13338,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Raised strake 4 / 7",
+   "link": "Hull",
+   "finish": 6,
+   "position": 13442,
+   "vertices": 104,
+   "edges": 182,
+   "polygons": 80,
+   "triangles": 204
+  },
+  {
+   "part": "Tray hoop 0",
+   "link": "Hull",
+   "finish": 3,
+   "position": 13546,
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768
+  },
+  {
+   "part": "Hoop dogs",
+   "link": "Hull",
+   "finish": 9,
+   "position": 13930,
+   "vertices": 360,
+   "edges": 540,
+   "polygons": 240,
+   "triangles": 600
+  },
+  {
+   "part": "Tray hoop 1",
+   "link": "Hull",
+   "finish": 3,
+   "position": 14290,
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768
+  },
+  {
+   "part": "Breather cowl",
+   "link": "Hull",
+   "finish": 6,
+   "position": 14674,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Breather flange",
+   "link": "Hull",
+   "finish": 3,
+   "position": 15034,
+   "vertices": 208,
+   "edges": 416,
+   "polygons": 208,
+   "triangles": 416
+  },
+  {
+   "part": "Exhaust cavity",
+   "link": "Hull",
+   "finish": 1,
+   "position": 15242,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Transverse gold keeper",
+   "link": "Hull",
+   "finish": 9,
+   "position": 15322,
+   "vertices": 234,
+   "edges": 462,
+   "polygons": 230,
+   "triangles": 464
+  },
+  {
+   "part": "Keeper • rolled edges",
+   "link": "Hull",
+   "finish": 9,
+   "position": 15556,
+   "vertices": 780,
+   "edges": 1540,
+   "polygons": 764,
+   "triangles": 1552
+  },
+  {
+   "part": "Keeper screws",
+   "link": "Hull",
+   "finish": 13,
+   "position": 16336,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Blackened saddle",
+   "link": "Hull",
+   "finish": 13,
+   "position": 16384,
+   "vertices": 78,
+   "edges": 130,
+   "polygons": 54,
+   "triangles": 152
+  },
+  {
+   "part": "Vent slat 01",
+   "link": "Hull",
+   "finish": 2,
+   "position": 16462,
+   "vertices": 138,
+   "edges": 270,
+   "polygons": 134,
+   "triangles": 272
+  },
+  {
+   "part": "Vent slat 02",
+   "link": "Hull",
+   "finish": 13,
+   "position": 16600,
+   "vertices": 138,
+   "edges": 270,
+   "polygons": 134,
+   "triangles": 272
+  },
+  {
+   "part": "Vent slat 03",
+   "link": "Hull",
+   "finish": 2,
+   "position": 16738,
+   "vertices": 138,
+   "edges": 270,
+   "polygons": 134,
+   "triangles": 272
+  },
+  {
+   "part": "Vent slat 04",
+   "link": "Hull",
+   "finish": 13,
+   "position": 16876,
+   "vertices": 138,
+   "edges": 270,
+   "polygons": 134,
+   "triangles": 272
+  },
+  {
+   "part": "Vent slat 05",
+   "link": "Hull",
+   "finish": 2,
+   "position": 17014,
+   "vertices": 138,
+   "edges": 270,
+   "polygons": 134,
+   "triangles": 272
+  },
+  {
+   "part": "Vent slat 06",
+   "link": "Hull",
+   "finish": 13,
+   "position": 17152,
+   "vertices": 138,
+   "edges": 270,
+   "polygons": 134,
+   "triangles": 272
+  },
+  {
+   "part": "Hatch side clips",
+   "link": "Hull",
+   "finish": 13,
+   "position": 17290,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Hatch fasteners",
+   "link": "Hull",
+   "finish": 4,
+   "position": 17306,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Cover returns",
+   "link": "Hull",
+   "finish": 13,
+   "position": 17354,
+   "vertices": 460,
+   "edges": 900,
+   "polygons": 444,
+   "triangles": 912
+  },
+  {
+   "part": "Vent clamps • washers",
+   "link": "Hull",
+   "finish": 1,
+   "position": 17814,
+   "vertices": 384,
+   "edges": 576,
+   "polygons": 216,
+   "triangles": 720
+  },
+  {
+   "part": "Vent clamps",
+   "link": "Hull",
+   "finish": 9,
+   "position": 18198,
+   "vertices": 144,
+   "edges": 216,
+   "polygons": 96,
+   "triangles": 240
+  },
+  {
+   "part": "Vent impeller",
+   "link": "Flywheel",
+   "finish": 3,
+   "position": 18342,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 56,
+   "triangles": 128
+  },
+  {
+   "part": "Fan boss • socket",
+   "link": "Flywheel",
+   "finish": 3,
+   "position": 18422,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 50,
+   "triangles": 188
+  },
+  {
+   "part": "Fan boss • insert",
+   "link": "Flywheel",
+   "finish": 2,
+   "position": 18518,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Fan boss • turned edge",
+   "link": "Flywheel",
+   "finish": 8,
+   "position": 18598,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Vent guard",
+   "link": "Hull",
+   "finish": 2,
+   "position": 19078,
+   "vertices": 32,
+   "edges": 48,
+   "polygons": 24,
+   "triangles": 48
+  },
+  {
+   "part": "Fan guard",
+   "link": "Hull",
+   "finish": 10,
+   "position": 19110,
+   "vertices": 208,
+   "edges": 416,
+   "polygons": 208,
+   "triangles": 416
+  },
+  {
+   "part": "Crankcase",
+   "link": "Hull",
+   "finish": 7,
+   "position": 19318,
+   "vertices": 288,
+   "edges": 528,
+   "polygons": 242,
+   "triangles": 572
+  },
+  {
+   "part": "Sump gasket",
+   "link": "Hull",
+   "finish": 3,
+   "position": 19606,
+   "vertices": 208,
+   "edges": 416,
+   "polygons": 208,
+   "triangles": 416
+  },
+  {
+   "part": "Sump access",
+   "link": "Hull",
+   "finish": 2,
+   "position": 19814,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 14,
+   "triangles": 44
+  },
+  {
+   "part": "Truck axle",
+   "link": "Hull",
+   "finish": 2,
+   "position": 19838,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 84,
+   "triangles": 312
+  },
+  {
+   "part": "Crosshead bracket",
+   "link": "Hull",
+   "finish": 3,
+   "position": 19998,
+   "vertices": 32,
+   "edges": 48,
+   "polygons": 24,
+   "triangles": 48
+  },
+  {
+   "part": "Outrigger",
+   "link": "Hull",
+   "finish": 6,
+   "position": 20030,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 44,
+   "triangles": 152
+  },
+  {
+   "part": "Outrigger collar",
+   "link": "Hull",
+   "finish": 3,
+   "position": 20110,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 52,
+   "triangles": 184
+  },
+  {
+   "part": "Intake funnel",
+   "link": "Neck",
+   "finish": 2,
+   "position": 20206,
+   "vertices": 512,
+   "edges": 1024,
+   "polygons": 512,
+   "triangles": 1024
+  },
+  {
+   "part": "Black throat",
+   "link": "Neck",
+   "finish": 1,
+   "position": 20718,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Throat rings",
+   "link": "Neck",
+   "finish": 2,
+   "position": 20798,
+   "vertices": 960,
+   "edges": 1920,
+   "polygons": 960,
+   "triangles": 1920
+  },
+  {
+   "part": "Throat rings.001",
+   "link": "Neck",
+   "finish": 3,
+   "position": 21758,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Intake drum",
+   "link": "Neck",
+   "finish": 1,
+   "position": 22238,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 38,
+   "triangles": 140
+  },
+  {
+   "part": "Intake drum shoulder",
+   "link": "Neck",
+   "finish": 2,
+   "position": 22310,
+   "vertices": 320,
+   "edges": 640,
+   "polygons": 320,
+   "triangles": 640
+  },
+  {
+   "part": "Bulb jacket",
+   "link": "Hull",
+   "finish": 2,
+   "position": 22630,
+   "vertices": 600,
+   "edges": 1200,
+   "polygons": 600,
+   "triangles": 1200
+  },
+  {
+   "part": "Cast oval sump mounting",
+   "link": "Hull",
+   "finish": 2,
+   "position": 23230,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 50,
+   "triangles": 188
+  },
+  {
+   "part": "Pump shoulder",
+   "link": "Hull",
+   "finish": 6,
+   "position": 23326,
+   "vertices": 392,
+   "edges": 784,
+   "polygons": 392,
+   "triangles": 784
+  },
+  {
+   "part": "Seal",
+   "link": "Hull",
+   "finish": 3,
+   "position": 23718,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Valve body studs • washers",
+   "link": "Hull",
+   "finish": 1,
+   "position": 24198,
+   "vertices": 384,
+   "edges": 576,
+   "polygons": 216,
+   "triangles": 720
+  },
+  {
+   "part": "Valve body studs",
+   "link": "Hull",
+   "finish": 9,
+   "position": 24582,
+   "vertices": 144,
+   "edges": 216,
+   "polygons": 96,
+   "triangles": 240
+  },
+  {
+   "part": "Rubber backing",
+   "link": "Hull",
+   "finish": 1,
+   "position": 24726,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 50,
+   "triangles": 188
+  },
+  {
+   "part": "Pressure washer",
+   "link": "Hull",
+   "finish": 9,
+   "position": 24822,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Slime • elastic meniscus",
+   "link": "Hull",
+   "finish": 17,
+   "position": 25302,
+   "vertices": 4116,
+   "edges": 8148,
+   "polygons": 4034,
+   "triangles": 8228
+  },
+  {
+   "part": "Viscous blister L01",
+   "link": "Hull",
+   "finish": 18,
+   "position": 29418,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L02",
+   "link": "Hull",
+   "finish": 17,
+   "position": 29778,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L03",
+   "link": "Hull",
+   "finish": 18,
+   "position": 30138,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L04",
+   "link": "Hull",
+   "finish": 18,
+   "position": 30498,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L05",
+   "link": "Hull",
+   "finish": 17,
+   "position": 30858,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L06",
+   "link": "Hull",
+   "finish": 18,
+   "position": 31218,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L07",
+   "link": "Hull",
+   "finish": 18,
+   "position": 31578,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L08",
+   "link": "Hull",
+   "finish": 17,
+   "position": 31938,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L09",
+   "link": "Hull",
+   "finish": 18,
+   "position": 32298,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L10",
+   "link": "Hull",
+   "finish": 18,
+   "position": 32658,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Viscous blister L11",
+   "link": "Hull",
+   "finish": 17,
+   "position": 33018,
+   "vertices": 360,
+   "edges": 696,
+   "polygons": 338,
+   "triangles": 716
+  },
+  {
+   "part": "Wet seal",
+   "link": "Hull",
+   "finish": 2,
+   "position": 33378,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Seal rivets",
+   "link": "Hull",
+   "finish": 13,
+   "position": 33858,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 128,
+   "triangles": 320
+  },
+  {
+   "part": "Sight guard",
+   "link": "Hull",
+   "finish": 3,
+   "position": 34050,
+   "vertices": 608,
+   "edges": 1184,
+   "polygons": 580,
+   "triangles": 1208
+  },
+  {
+   "part": "Sight bridge",
+   "link": "Hull",
+   "finish": 2,
+   "position": 34658,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 72,
+   "triangles": 240
+  },
+  {
+   "part": "Sight bridge screw",
+   "link": "Hull",
+   "finish": 9,
+   "position": 34786,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Pressure graduations",
+   "link": "Hull",
+   "finish": 9,
+   "position": 34834,
+   "vertices": 40,
+   "edges": 60,
+   "polygons": 30,
+   "triangles": 60
+  },
+  {
+   "part": "Supply",
+   "link": "Hull",
+   "finish": 11,
+   "position": 34874,
+   "vertices": 204,
+   "edges": 396,
+   "polygons": 194,
+   "triangles": 404
+  },
+  {
+   "part": "Compression fittings",
+   "link": "Hull",
+   "finish": 3,
+   "position": 35078,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 40,
+   "triangles": 112
+  },
+  {
+   "part": "Armoured line ribs",
+   "link": "Hull",
+   "finish": 3,
+   "position": 35142,
+   "vertices": 280,
+   "edges": 420,
+   "polygons": 160,
+   "triangles": 520
+  },
+  {
+   "part": "Return",
+   "link": "Hull",
+   "finish": 11,
+   "position": 35422,
+   "vertices": 204,
+   "edges": 396,
+   "polygons": 194,
+   "triangles": 404
+  },
+  {
+   "part": "Cast stack elbow",
+   "link": "Hull",
+   "finish": 3,
+   "position": 35626,
+   "vertices": 560,
+   "edges": 1040,
+   "polygons": 484,
+   "triangles": 1112
+  },
+  {
+   "part": "Collar",
+   "link": "Hull",
+   "finish": 8,
+   "position": 36186,
+   "vertices": 384,
+   "edges": 576,
+   "polygons": 204,
+   "triangles": 744
+  },
+  {
+   "part": "Flared funnel",
+   "link": "Hull",
+   "finish": 2,
+   "position": 36570,
+   "vertices": 672,
+   "edges": 1344,
+   "polygons": 672,
+   "triangles": 1344
+  },
+  {
+   "part": "Cowl bead L",
+   "link": "Hull",
+   "finish": 4,
+   "position": 37242,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Soot",
+   "link": "Hull",
+   "finish": 1,
+   "position": 37722,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 84,
+   "triangles": 312
+  },
+  {
+   "part": "Pipe patch",
+   "link": "Hull",
+   "finish": 7,
+   "position": 37882,
+   "vertices": 20,
+   "edges": 30,
+   "polygons": 14,
+   "triangles": 32
+  },
+  {
+   "part": "Flue patch rivets",
+   "link": "Hull",
+   "finish": 3,
+   "position": 37902,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Steam bypass",
+   "link": "Hull",
+   "finish": 8,
+   "position": 37974,
+   "vertices": 408,
+   "edges": 792,
+   "polygons": 388,
+   "triangles": 808
+  },
+  {
+   "part": "Cowl bead R",
+   "link": "Hull",
+   "finish": 4,
+   "position": 38382,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Transverse gudgeon",
+   "link": "Neck",
+   "finish": 2,
+   "position": 38862,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Lower ring",
+   "link": "Neck",
+   "finish": 2,
+   "position": 38990,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 100,
+   "triangles": 376
+  },
+  {
+   "part": "Trunnion shoulder",
+   "link": "Neck",
+   "finish": 3,
+   "position": 39182,
+   "vertices": 224,
+   "edges": 336,
+   "polygons": 116,
+   "triangles": 440
+  },
+  {
+   "part": "Outer pivot",
+   "link": "Maxilla",
+   "finish": 4,
+   "position": 39406,
+   "vertices": 448,
+   "edges": 896,
+   "polygons": 448,
+   "triangles": 896
+  },
+  {
+   "part": "Recessed studs • washers",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 39854,
+   "vertices": 512,
+   "edges": 768,
+   "polygons": 288,
+   "triangles": 960
+  },
+  {
+   "part": "Recessed studs",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 40366,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 128,
+   "triangles": 320
+  },
+  {
+   "part": "Pivot seat",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 40558,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 100,
+   "triangles": 376
+  },
+  {
+   "part": "Oiled bearing",
+   "link": "Mandible",
+   "finish": 9,
+   "position": 40750,
+   "vertices": 960,
+   "edges": 1920,
+   "polygons": 960,
+   "triangles": 1920
+  },
+  {
+   "part": "Pivot block",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 41710,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 28,
+   "triangles": 88
+  },
+  {
+   "part": "Locking nut",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 41758,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Centre pin",
+   "link": "Mandible",
+   "finish": 4,
+   "position": 41782,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 36,
+   "triangles": 120
+  },
+  {
+   "part": "Regulator base",
+   "link": "Hull",
+   "finish": 2,
+   "position": 41846,
+   "vertices": 384,
+   "edges": 704,
+   "polygons": 322,
+   "triangles": 764
+  },
+  {
+   "part": "Band clamp",
+   "link": "Hull",
+   "finish": 3,
+   "position": 42230,
+   "vertices": 224,
+   "edges": 448,
+   "polygons": 224,
+   "triangles": 448
+  },
+  {
+   "part": "Clamp lock • washers",
+   "link": "Hull",
+   "finish": 1,
+   "position": 42454,
+   "vertices": 384,
+   "edges": 576,
+   "polygons": 216,
+   "triangles": 720
+  },
+  {
+   "part": "Clamp lock",
+   "link": "Hull",
+   "finish": 13,
+   "position": 42838,
+   "vertices": 144,
+   "edges": 216,
+   "polygons": 96,
+   "triangles": 240
+  },
+  {
+   "part": "Stepped cover",
+   "link": "Hull",
+   "finish": 6,
+   "position": 42982,
+   "vertices": 420,
+   "edges": 780,
+   "polygons": 362,
+   "triangles": 836
+  },
+  {
+   "part": "Eccentric trim",
+   "link": "Hull",
+   "finish": 8,
+   "position": 43402,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Crank well",
+   "link": "Hull",
+   "finish": 1,
+   "position": 43882,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 50,
+   "triangles": 188
+  },
+  {
+   "part": "Oiling flute",
+   "link": "Hull",
+   "finish": 7,
+   "position": 43978,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 72,
+   "triangles": 144
+  },
+  {
+   "part": "Pressure crank",
+   "link": "Gauge.R",
+   "finish": 3,
+   "position": 44074,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Counterweight",
+   "link": "Gauge.R",
+   "finish": 10,
+   "position": 44154,
+   "vertices": 440,
+   "edges": 880,
+   "polygons": 440,
+   "triangles": 880
+  },
+  {
+   "part": "Crank pin • socket",
+   "link": "Gauge.R",
+   "finish": 13,
+   "position": 44594,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 50,
+   "triangles": 188
+  },
+  {
+   "part": "Crank pin • insert",
+   "link": "Gauge.R",
+   "finish": 2,
+   "position": 44690,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Crank pin • turned edge",
+   "link": "Gauge.R",
+   "finish": 9,
+   "position": 44770,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Regulator nut • washers",
+   "link": "Gauge.R",
+   "finish": 1,
+   "position": 45250,
+   "vertices": 32,
+   "edges": 48,
+   "polygons": 18,
+   "triangles": 60
+  },
+  {
+   "part": "Regulator nut",
+   "link": "Gauge.R",
+   "finish": 9,
+   "position": 45282,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Regulator tap",
+   "link": "Hull",
+   "finish": 8,
+   "position": 45294,
+   "vertices": 544,
+   "edges": 1056,
+   "polygons": 516,
+   "triangles": 1080
+  },
+  {
+   "part": "Tap shoulder",
+   "link": "Hull",
+   "finish": 3,
+   "position": 45838,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 36,
+   "triangles": 120
+  },
+  {
+   "part": "Channeled iron lining",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 45902,
+   "vertices": 2376,
+   "edges": 4686,
+   "polygons": 2312,
+   "triangles": 4748
+  },
+  {
+   "part": "Forged crown bed",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 48278,
+   "vertices": 2376,
+   "edges": 4686,
+   "polygons": 2312,
+   "triangles": 4748
+  },
+  {
+   "part": "Nape • starboard • raised quarter",
+   "link": "Maxilla",
+   "finish": 6,
+   "position": 50654,
+   "vertices": 1058,
+   "edges": 2070,
+   "polygons": 1014,
+   "triangles": 2112
+  },
+  {
+   "part": "Nape • starboard • welt",
+   "link": "Maxilla",
+   "finish": 8,
+   "position": 51712,
+   "vertices": 380,
+   "edges": 740,
+   "polygons": 364,
+   "triangles": 752
+  },
+  {
+   "part": "Nape • starboard • folded edge",
+   "link": "Maxilla",
+   "finish": 8,
+   "position": 52092,
+   "vertices": 190,
+   "edges": 370,
+   "polygons": 182,
+   "triangles": 376
+  },
+  {
+   "part": "Nape • starboard • flat head",
+   "link": "Maxilla",
+   "finish": 10,
+   "position": 52282,
+   "vertices": 36,
+   "edges": 54,
+   "polygons": 24,
+   "triangles": 60
+  },
+  {
+   "part": "Nose • starboard • raised quarter",
+   "link": "Maxilla",
+   "finish": 13,
+   "position": 52318,
+   "vertices": 1058,
+   "edges": 2070,
+   "polygons": 1014,
+   "triangles": 2112
+  },
+  {
+   "part": "Nose • starboard • welt",
+   "link": "Maxilla",
+   "finish": 9,
+   "position": 53376,
+   "vertices": 380,
+   "edges": 740,
+   "polygons": 364,
+   "triangles": 752
+  },
+  {
+   "part": "Nose • starboard • folded edge",
+   "link": "Maxilla",
+   "finish": 9,
+   "position": 53756,
+   "vertices": 190,
+   "edges": 370,
+   "polygons": 182,
+   "triangles": 376
+  },
+  {
+   "part": "Nose • starboard • flat head",
+   "link": "Maxilla",
+   "finish": 10,
+   "position": 53946,
+   "vertices": 36,
+   "edges": 54,
+   "polygons": 24,
+   "triangles": 60
+  },
+  {
+   "part": "Nape • port • raised quarter",
+   "link": "Maxilla",
+   "finish": 13,
+   "position": 53982,
+   "vertices": 1058,
+   "edges": 2070,
+   "polygons": 1014,
+   "triangles": 2112
+  },
+  {
+   "part": "Nape • port • welt",
+   "link": "Maxilla",
+   "finish": 9,
+   "position": 55040,
+   "vertices": 380,
+   "edges": 740,
+   "polygons": 364,
+   "triangles": 752
+  },
+  {
+   "part": "Nape • port • folded edge",
+   "link": "Maxilla",
+   "finish": 9,
+   "position": 55420,
+   "vertices": 190,
+   "edges": 370,
+   "polygons": 182,
+   "triangles": 376
+  },
+  {
+   "part": "Nape • port • flat head",
+   "link": "Maxilla",
+   "finish": 10,
+   "position": 55610,
+   "vertices": 36,
+   "edges": 54,
+   "polygons": 24,
+   "triangles": 60
+  },
+  {
+   "part": "Nose • port • raised quarter",
+   "link": "Maxilla",
+   "finish": 6,
+   "position": 55646,
+   "vertices": 1058,
+   "edges": 2070,
+   "polygons": 1014,
+   "triangles": 2112
+  },
+  {
+   "part": "Nose • port • welt",
+   "link": "Maxilla",
+   "finish": 8,
+   "position": 56704,
+   "vertices": 380,
+   "edges": 740,
+   "polygons": 364,
+   "triangles": 752
+  },
+  {
+   "part": "Nose • port • folded edge",
+   "link": "Maxilla",
+   "finish": 8,
+   "position": 57084,
+   "vertices": 190,
+   "edges": 370,
+   "polygons": 182,
+   "triangles": 376
+  },
+  {
+   "part": "Nose • port • flat head",
+   "link": "Maxilla",
+   "finish": 10,
+   "position": 57274,
+   "vertices": 36,
+   "edges": 54,
+   "polygons": 24,
+   "triangles": 60
+  },
+  {
+   "part": "Crown rib • scarf across",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 57310,
+   "vertices": 329,
+   "edges": 651,
+   "polygons": 324,
+   "triangles": 654
+  },
+  {
+   "part": "Crown rib • through tenon",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 57639,
+   "vertices": 301,
+   "edges": 595,
+   "polygons": 296,
+   "triangles": 598
+  },
+  {
+   "part": "Seam rivets",
+   "link": "Maxilla",
+   "finish": 4,
+   "position": 57940,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 64,
+   "triangles": 160
+  },
+  {
+   "part": "Joining plate",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 58036,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 10,
+   "triangles": 28
+  },
+  {
+   "part": "Crown key • washers",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 58052,
+   "vertices": 32,
+   "edges": 48,
+   "polygons": 18,
+   "triangles": 60
+  },
+  {
+   "part": "Crown key",
+   "link": "Maxilla",
+   "finish": 9,
+   "position": 58084,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Nose shield",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 58096,
+   "vertices": 406,
+   "edges": 754,
+   "polygons": 350,
+   "triangles": 808
+  },
+  {
+   "part": "Cap at rim",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 58502,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Interior flutes",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 58978,
+   "vertices": 1600,
+   "edges": 3136,
+   "polygons": 1544,
+   "triangles": 3184
+  },
+  {
+   "part": "U • bumper",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 60578,
+   "vertices": 1862,
+   "edges": 3710,
+   "polygons": 1850,
+   "triangles": 3720
+  },
+  {
+   "part": "Rolled lip • 5",
+   "link": "Maxilla",
+   "finish": 4,
+   "position": 62440,
+   "vertices": 1330,
+   "edges": 2650,
+   "polygons": 1322,
+   "triangles": 2656
+  },
+  {
+   "part": "Rolled lip • 9",
+   "link": "Maxilla",
+   "finish": 13,
+   "position": 63770,
+   "vertices": 1330,
+   "edges": 2650,
+   "polygons": 1322,
+   "triangles": 2656
+  },
+  {
+   "part": "U • compression seal",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 65100,
+   "vertices": 1596,
+   "edges": 3180,
+   "polygons": 1586,
+   "triangles": 3188
+  },
+  {
+   "part": "Maxillary welt 00",
+   "link": "Maxilla",
+   "finish": 6,
+   "position": 66696,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Rolled jaw return",
+   "link": "Maxilla",
+   "finish": 8,
+   "position": 66926,
+   "vertices": 1150,
+   "edges": 2250,
+   "polygons": 1110,
+   "triangles": 2280
+  },
+  {
+   "part": "Band keeper • seat",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 68076,
+   "vertices": 320,
+   "edges": 480,
+   "polygons": 180,
+   "triangles": 600
+  },
+  {
+   "part": "Band keeper • rivet",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 68396,
+   "vertices": 400,
+   "edges": 600,
+   "polygons": 220,
+   "triangles": 760
+  },
+  {
+   "part": "Maxillary welt 01",
+   "link": "Maxilla",
+   "finish": 7,
+   "position": 68796,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Maxillary welt 02",
+   "link": "Maxilla",
+   "finish": 6,
+   "position": 69026,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Maxillary welt 03",
+   "link": "Maxilla",
+   "finish": 7,
+   "position": 69256,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Maxillary welt 04",
+   "link": "Maxilla",
+   "finish": 6,
+   "position": 69486,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Tension plug",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 69716,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 90,
+   "triangles": 300
+  },
+  {
+   "part": "Seal screw",
+   "link": "Maxilla",
+   "finish": 10,
+   "position": 69876,
+   "vertices": 60,
+   "edges": 90,
+   "polygons": 40,
+   "triangles": 100
+  },
+  {
+   "part": "Tooth socket",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 69936,
+   "vertices": 440,
+   "edges": 660,
+   "polygons": 242,
+   "triangles": 836
+  },
+  {
+   "part": "Tooth ferrule",
+   "link": "Maxilla",
+   "finish": 4,
+   "position": 70376,
+   "vertices": 704,
+   "edges": 1056,
+   "polygons": 374,
+   "triangles": 1364
+  },
+  {
+   "part": "Forged tooth 01",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 71080,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Tooth gasket",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 71720,
+   "vertices": 2464,
+   "edges": 4928,
+   "polygons": 2464,
+   "triangles": 4928
+  },
+  {
+   "part": "Coined socket edge",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 74184,
+   "vertices": 2464,
+   "edges": 4928,
+   "polygons": 2464,
+   "triangles": 4928
+  },
+  {
+   "part": "Gilded tip 02",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 76648,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Forged tooth 03",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 77352,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Gilded tip 04",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 77992,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Forged tooth 05",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 78696,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Gilded tip 06",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 79336,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Forged tooth 07",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 80040,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Gilded tip 08",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 80680,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Forged tooth 09",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 81384,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Gilded tip 10",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 82024,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Forged tooth 11",
+   "link": "Maxilla",
+   "finish": 5,
+   "position": 82728,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Cheek stay",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 83368,
+   "vertices": 32,
+   "edges": 48,
+   "polygons": 20,
+   "triangles": 56
+  },
+  {
+   "part": "Raised cheek rib",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 83400,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Auxiliary pin boss",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 83416,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 52,
+   "triangles": 184
+  },
+  {
+   "part": "Clevis pin • washers",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 83512,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 36,
+   "triangles": 120
+  },
+  {
+   "part": "Clevis pin",
+   "link": "Maxilla",
+   "finish": 9,
+   "position": 83576,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Searchlight • bed",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 83600,
+   "vertices": 1152,
+   "edges": 2304,
+   "polygons": 1152,
+   "triangles": 2304
+  },
+  {
+   "part": "Searchlight • bollard",
+   "link": "Maxilla",
+   "finish": 7,
+   "position": 84752,
+   "vertices": 896,
+   "edges": 1792,
+   "polygons": 896,
+   "triangles": 1792
+  },
+  {
+   "part": "Rolled optical seam",
+   "link": "Maxilla",
+   "finish": 4,
+   "position": 85648,
+   "vertices": 1536,
+   "edges": 3072,
+   "polygons": 1536,
+   "triangles": 3072
+  },
+  {
+   "part": "Recessed seal",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 87184,
+   "vertices": 1536,
+   "edges": 3072,
+   "polygons": 1536,
+   "triangles": 3072
+  },
+  {
+   "part": "Optic nut seat",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 88720,
+   "vertices": 720,
+   "edges": 1080,
+   "polygons": 400,
+   "triangles": 1360
+  },
+  {
+   "part": "Optic nut",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 89440,
+   "vertices": 240,
+   "edges": 360,
+   "polygons": 160,
+   "triangles": 400
+  },
+  {
+   "part": "Fluted lamp rim",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 89680,
+   "vertices": 768,
+   "edges": 1536,
+   "polygons": 768,
+   "triangles": 1536
+  },
+  {
+   "part": "Lens unbroken light edge",
+   "link": "Maxilla",
+   "finish": 4,
+   "position": 90448,
+   "vertices": 1152,
+   "edges": 2304,
+   "polygons": 1152,
+   "triangles": 2304
+  },
+  {
+   "part": "Dark lamp chamber",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 91600,
+   "vertices": 256,
+   "edges": 384,
+   "polygons": 132,
+   "triangles": 504
+  },
+  {
+   "part": "Parabolic amber cup",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 91856,
+   "vertices": 1008,
+   "edges": 2016,
+   "polygons": 1008,
+   "triangles": 2016
+  },
+  {
+   "part": "Reflector cuts",
+   "link": "Maxilla",
+   "finish": 12,
+   "position": 92864,
+   "vertices": 240,
+   "edges": 420,
+   "polygons": 204,
+   "triangles": 432
+  },
+  {
+   "part": "Reflector cuts.001",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 93104,
+   "vertices": 480,
+   "edges": 840,
+   "polygons": 408,
+   "triangles": 864
+  },
+  {
+   "part": "Amber lens lock",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 93584,
+   "vertices": 1280,
+   "edges": 2560,
+   "polygons": 1280,
+   "triangles": 2560
+  },
+  {
+   "part": "Iris aperture",
+   "link": "Maxilla",
+   "finish": 1,
+   "position": 94864,
+   "vertices": 1280,
+   "edges": 2560,
+   "polygons": 1280,
+   "triangles": 2560
+  },
+  {
+   "part": "Iris ring of light",
+   "link": "Maxilla",
+   "finish": 10,
+   "position": 96144,
+   "vertices": 1280,
+   "edges": 2560,
+   "polygons": 1280,
+   "triangles": 2560
+  },
+  {
+   "part": "Arc lamp • ferrule",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 97424,
+   "vertices": 896,
+   "edges": 1792,
+   "polygons": 896,
+   "triangles": 1792
+  },
+  {
+   "part": "Searchlight • electric core",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 98320,
+   "vertices": 2304,
+   "edges": 4512,
+   "polygons": 2212,
+   "triangles": 4600
+  },
+  {
+   "part": "Searchlight • arc mantle",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 100624,
+   "vertices": 672,
+   "edges": 1232,
+   "polygons": 564,
+   "triangles": 1336
+  },
+  {
+   "part": "Focussing stops",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 101296,
+   "vertices": 144,
+   "edges": 240,
+   "polygons": 120,
+   "triangles": 240
+  },
+  {
+   "part": "Lamp • top glint",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 101440,
+   "vertices": 624,
+   "edges": 1200,
+   "polygons": 580,
+   "triangles": 1240
+  },
+  {
+   "part": "Lamp • outer glint",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 102064,
+   "vertices": 360,
+   "edges": 684,
+   "polygons": 328,
+   "triangles": 712
+  },
+  {
+   "part": "Curved sight glass",
+   "link": "Maxilla",
+   "finish": 15,
+   "position": 102424,
+   "vertices": 2432,
+   "edges": 4736,
+   "polygons": 2308,
+   "triangles": 4856
+  },
+  {
+   "part": "Crescent lamp shroud",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 104856,
+   "vertices": 810,
+   "edges": 1602,
+   "polygons": 796,
+   "triangles": 1612
+  },
+  {
+   "part": "Shroud rolled bead",
+   "link": "Maxilla",
+   "finish": 4,
+   "position": 105666,
+   "vertices": 900,
+   "edges": 1780,
+   "polygons": 884,
+   "triangles": 1792
+  },
+  {
+   "part": "Upper sun shield • dark return",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 106566,
+   "vertices": 900,
+   "edges": 1780,
+   "polygons": 884,
+   "triangles": 1792
+  },
+  {
+   "part": "Hood rivet",
+   "link": "Maxilla",
+   "finish": 13,
+   "position": 107466,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 64,
+   "triangles": 160
+  },
+  {
+   "part": "Relief vent",
+   "link": "Maxilla",
+   "finish": 2,
+   "position": 107562,
+   "vertices": 2952,
+   "edges": 5832,
+   "polygons": 2892,
+   "triangles": 5880
+  },
+  {
+   "part": "Drawn lip",
+   "link": "Maxilla",
+   "finish": 13,
+   "position": 110514,
+   "vertices": 2952,
+   "edges": 5832,
+   "polygons": 2892,
+   "triangles": 5880
+  },
+  {
+   "part": "Flush cramp",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 113466,
+   "vertices": 1080,
+   "edges": 2120,
+   "polygons": 1048,
+   "triangles": 2144
+  },
+  {
+   "part": "Cramp shoe",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 114546,
+   "vertices": 256,
+   "edges": 384,
+   "polygons": 144,
+   "triangles": 480
+  },
+  {
+   "part": "Cramp stud",
+   "link": "Maxilla",
+   "finish": 9,
+   "position": 114802,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 64,
+   "triangles": 160
+  },
+  {
+   "part": "Pump block",
+   "link": "Neck",
+   "finish": 2,
+   "position": 114898,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 28,
+   "triangles": 88
+  },
+  {
+   "part": "Block pin",
+   "link": "Neck",
+   "finish": 9,
+   "position": 114946,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Hydraulic take-off",
+   "link": "Maxilla",
+   "finish": 3,
+   "position": 114970,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 36,
+   "triangles": 120
+  },
+  {
+   "part": "Dog pin",
+   "link": "Maxilla",
+   "finish": 9,
+   "position": 115034,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Jaw drive L • Cylinder",
+   "link": "Jaw drive L.Barrel",
+   "finish": 7,
+   "position": 115058,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Jaw drive L • Gland",
+   "link": "Jaw drive L.Barrel",
+   "finish": 3,
+   "position": 115122,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Jaw drive L • Eye",
+   "link": "Jaw drive L.Barrel",
+   "finish": 7,
+   "position": 115250,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Jaw drive L • Chromed rod",
+   "link": "Jaw drive L.Ram",
+   "finish": 4,
+   "position": 115726,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Jaw drive L • Pin",
+   "link": "Jaw drive L.Ram",
+   "finish": 7,
+   "position": 115790,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Jaw drive R • Cylinder",
+   "link": "Jaw drive R.Barrel",
+   "finish": 7,
+   "position": 116266,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Jaw drive R • Gland",
+   "link": "Jaw drive R.Barrel",
+   "finish": 3,
+   "position": 116330,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Jaw drive R • Eye",
+   "link": "Jaw drive R.Barrel",
+   "finish": 7,
+   "position": 116458,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Jaw drive R • Chromed rod",
+   "link": "Jaw drive R.Ram",
+   "finish": 4,
+   "position": 116934,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Jaw drive R • Pin",
+   "link": "Jaw drive R.Ram",
+   "finish": 7,
+   "position": 116998,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Channeled iron lining.001",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 117474,
+   "vertices": 2376,
+   "edges": 4686,
+   "polygons": 2312,
+   "triangles": 4748
+  },
+  {
+   "part": "Cupped armour 1.1",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 119850,
+   "vertices": 312,
+   "edges": 598,
+   "polygons": 288,
+   "triangles": 620
+  },
+  {
+   "part": "Cupped armour 1.2",
+   "link": "Mandible",
+   "finish": 7,
+   "position": 120162,
+   "vertices": 312,
+   "edges": 598,
+   "polygons": 288,
+   "triangles": 620
+  },
+  {
+   "part": "Cupped armour 1.3",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 120474,
+   "vertices": 312,
+   "edges": 598,
+   "polygons": 288,
+   "triangles": 620
+  },
+  {
+   "part": "Folded transverse seam",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 120786,
+   "vertices": 750,
+   "edges": 1470,
+   "polygons": 726,
+   "triangles": 1488
+  },
+  {
+   "part": "Cupped armour 2.1",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 121536,
+   "vertices": 312,
+   "edges": 598,
+   "polygons": 288,
+   "triangles": 620
+  },
+  {
+   "part": "Cupped armour 2.2",
+   "link": "Mandible",
+   "finish": 7,
+   "position": 121848,
+   "vertices": 312,
+   "edges": 598,
+   "polygons": 288,
+   "triangles": 620
+  },
+  {
+   "part": "Cupped armour 2.3",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 122160,
+   "vertices": 312,
+   "edges": 598,
+   "polygons": 288,
+   "triangles": 620
+  },
+  {
+   "part": "Cupped armour 3.1",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 122472,
+   "vertices": 312,
+   "edges": 598,
+   "polygons": 288,
+   "triangles": 620
+  },
+  {
+   "part": "Cupped armour 4.1",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 122784,
+   "vertices": 950,
+   "edges": 1850,
+   "polygons": 902,
+   "triangles": 1896
+  },
+  {
+   "part": "Cap at rim.001",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 123734,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Interior flutes.001",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 124210,
+   "vertices": 1600,
+   "edges": 3136,
+   "polygons": 1544,
+   "triangles": 3184
+  },
+  {
+   "part": "Feeder crossbar",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 125810,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 72,
+   "triangles": 240
+  },
+  {
+   "part": "U • bumper.001",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 125938,
+   "vertices": 1862,
+   "edges": 3710,
+   "polygons": 1850,
+   "triangles": 3720
+  },
+  {
+   "part": "Rolled lip • 5.001",
+   "link": "Mandible",
+   "finish": 4,
+   "position": 127800,
+   "vertices": 1330,
+   "edges": 2650,
+   "polygons": 1322,
+   "triangles": 2656
+  },
+  {
+   "part": "Rolled lip • 9.001",
+   "link": "Mandible",
+   "finish": 13,
+   "position": 129130,
+   "vertices": 1330,
+   "edges": 2650,
+   "polygons": 1322,
+   "triangles": 2656
+  },
+  {
+   "part": "U • compression seal.001",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 130460,
+   "vertices": 1596,
+   "edges": 3180,
+   "polygons": 1586,
+   "triangles": 3188
+  },
+  {
+   "part": "Gantry shoe 00",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 132056,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Rolled jaw return.001",
+   "link": "Mandible",
+   "finish": 8,
+   "position": 132286,
+   "vertices": 1150,
+   "edges": 2250,
+   "polygons": 1110,
+   "triangles": 2280
+  },
+  {
+   "part": "Band keeper • seat.001",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 133436,
+   "vertices": 320,
+   "edges": 480,
+   "polygons": 180,
+   "triangles": 600
+  },
+  {
+   "part": "Band keeper • rivet.001",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 133756,
+   "vertices": 400,
+   "edges": 600,
+   "polygons": 220,
+   "triangles": 760
+  },
+  {
+   "part": "Gantry shoe 01",
+   "link": "Mandible",
+   "finish": 7,
+   "position": 134156,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Gantry shoe 02",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 134386,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Gantry shoe 03",
+   "link": "Mandible",
+   "finish": 7,
+   "position": 134616,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Gantry shoe 04",
+   "link": "Mandible",
+   "finish": 6,
+   "position": 134846,
+   "vertices": 230,
+   "edges": 450,
+   "polygons": 222,
+   "triangles": 456
+  },
+  {
+   "part": "Bite seat • inner bearer",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 135076,
+   "vertices": 2128,
+   "edges": 4240,
+   "polygons": 2114,
+   "triangles": 4252
+  },
+  {
+   "part": "Chin groove",
+   "link": "Mandible",
+   "finish": 7,
+   "position": 137204,
+   "vertices": 720,
+   "edges": 1416,
+   "polygons": 700,
+   "triangles": 1432
+  },
+  {
+   "part": "Chin • polished lip",
+   "link": "Mandible",
+   "finish": 8,
+   "position": 137924,
+   "vertices": 600,
+   "edges": 1180,
+   "polygons": 584,
+   "triangles": 1192
+  },
+  {
+   "part": "Recessed socket bed",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 138524,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 54,
+   "triangles": 108
+  },
+  {
+   "part": "Tooth socket.001",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 138596,
+   "vertices": 360,
+   "edges": 540,
+   "polygons": 198,
+   "triangles": 684
+  },
+  {
+   "part": "Tooth ferrule.001",
+   "link": "Mandible",
+   "finish": 4,
+   "position": 138956,
+   "vertices": 576,
+   "edges": 864,
+   "polygons": 306,
+   "triangles": 1116
+  },
+  {
+   "part": "Gilded tip 01",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 139532,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Tooth gasket.001",
+   "link": "Mandible",
+   "finish": 1,
+   "position": 140236,
+   "vertices": 2016,
+   "edges": 4032,
+   "polygons": 2016,
+   "triangles": 4032
+  },
+  {
+   "part": "Coined socket edge.001",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 142252,
+   "vertices": 2016,
+   "edges": 4032,
+   "polygons": 2016,
+   "triangles": 4032
+  },
+  {
+   "part": "Forged tooth 02",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 144268,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Gilded tip 03",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 144908,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Forged tooth 04",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 145612,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Gilded tip 05",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 146252,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Forged tooth 06",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 146956,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Gilded tip 07",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 147596,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Forged tooth 08",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 148300,
+   "vertices": 640,
+   "edges": 1248,
+   "polygons": 610,
+   "triangles": 1276
+  },
+  {
+   "part": "Gilded tip 09",
+   "link": "Mandible",
+   "finish": 5,
+   "position": 148940,
+   "vertices": 704,
+   "edges": 1376,
+   "polygons": 674,
+   "triangles": 1404
+  },
+  {
+   "part": "Charge feed",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 149644,
+   "vertices": 504,
+   "edges": 984,
+   "polygons": 484,
+   "triangles": 1000
+  },
+  {
+   "part": "Pressure jet",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 150148,
+   "vertices": 104,
+   "edges": 156,
+   "polygons": 56,
+   "triangles": 200
+  },
+  {
+   "part": "Mouth gland",
+   "link": "Mandible",
+   "finish": 9,
+   "position": 150252,
+   "vertices": 960,
+   "edges": 1920,
+   "polygons": 960,
+   "triangles": 1920
+  },
+  {
+   "part": "Cheek stay.001",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 151212,
+   "vertices": 32,
+   "edges": 48,
+   "polygons": 20,
+   "triangles": 56
+  },
+  {
+   "part": "Raised cheek rib.001",
+   "link": "Mandible",
+   "finish": 2,
+   "position": 151244,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Auxiliary pin boss.001",
+   "link": "Mandible",
+   "finish": 3,
+   "position": 151260,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 52,
+   "triangles": 184
+  },
+  {
+   "part": "Clevis pin • washers.001",
+   "link": "Mandible",
+   "finish": 1,
+   "position": 151356,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 36,
+   "triangles": 120
+  },
+  {
+   "part": "Clevis pin.001",
+   "link": "Mandible",
+   "finish": 9,
+   "position": 151420,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Drain recess",
+   "link": "Mandible",
+   "finish": 1,
+   "position": 151444,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 36,
+   "triangles": 72
+  },
+  {
+   "part": "Gimballed trunnion",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 151492,
+   "vertices": 736,
+   "edges": 1440,
+   "polygons": 706,
+   "triangles": 1468
+  },
+  {
+   "part": "Shoulder • crown bearing",
+   "link": "Femur.F.L",
+   "finish": 13,
+   "position": 152228,
+   "vertices": 768,
+   "edges": 1488,
+   "polygons": 722,
+   "triangles": 1532
+  },
+  {
+   "part": "Shoulder • oiler groove",
+   "link": "Femur.F.L",
+   "finish": 7,
+   "position": 152996,
+   "vertices": 936,
+   "edges": 1872,
+   "polygons": 936,
+   "triangles": 1872
+  },
+  {
+   "part": "Shoulder • lip",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 153932,
+   "vertices": 1040,
+   "edges": 2080,
+   "polygons": 1040,
+   "triangles": 2080
+  },
+  {
+   "part": "Shoulder • oil seal",
+   "link": "Femur.F.L",
+   "finish": 1,
+   "position": 154972,
+   "vertices": 352,
+   "edges": 704,
+   "polygons": 352,
+   "triangles": 704
+  },
+  {
+   "part": "Shoulder • back plate",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 155324,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Shoulder • back seam",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 155404,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Shoulder • back nut",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 155764,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Shoulder • cast collar",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 155776,
+   "vertices": 336,
+   "edges": 672,
+   "polygons": 336,
+   "triangles": 672
+  },
+  {
+   "part": "Shoulder • trim",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 156112,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Shoulder • recessed hub",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 156592,
+   "vertices": 88,
+   "edges": 132,
+   "polygons": 46,
+   "triangles": 172
+  },
+  {
+   "part": "Shoulder • packing",
+   "link": "Femur.F.L",
+   "finish": 1,
+   "position": 156680,
+   "vertices": 396,
+   "edges": 792,
+   "polygons": 396,
+   "triangles": 792
+  },
+  {
+   "part": "Grease cup",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 157076,
+   "vertices": 160,
+   "edges": 280,
+   "polygons": 122,
+   "triangles": 316
+  },
+  {
+   "part": "Axle boss",
+   "link": "Femur.F.L",
+   "finish": 9,
+   "position": 157236,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Oil pin",
+   "link": "Femur.F.L",
+   "finish": 10,
+   "position": 157248,
+   "vertices": 256,
+   "edges": 384,
+   "polygons": 144,
+   "triangles": 480
+  },
+  {
+   "part": "Oil pin head",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 157504,
+   "vertices": 224,
+   "edges": 336,
+   "polygons": 128,
+   "triangles": 416
+  },
+  {
+   "part": "Knee • crown bearing",
+   "link": "Femur.F.L",
+   "finish": 13,
+   "position": 157728,
+   "vertices": 768,
+   "edges": 1488,
+   "polygons": 722,
+   "triangles": 1532
+  },
+  {
+   "part": "Knee • oiler groove",
+   "link": "Femur.F.L",
+   "finish": 7,
+   "position": 158496,
+   "vertices": 936,
+   "edges": 1872,
+   "polygons": 936,
+   "triangles": 1872
+  },
+  {
+   "part": "Knee • lip",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 159432,
+   "vertices": 1040,
+   "edges": 2080,
+   "polygons": 1040,
+   "triangles": 2080
+  },
+  {
+   "part": "Knee • oil seal",
+   "link": "Femur.F.L",
+   "finish": 1,
+   "position": 160472,
+   "vertices": 352,
+   "edges": 704,
+   "polygons": 352,
+   "triangles": 704
+  },
+  {
+   "part": "Knee • back plate",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 160824,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Knee • back seam",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 160904,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Knee • back nut",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 161264,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Knee • cast collar",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 161276,
+   "vertices": 336,
+   "edges": 672,
+   "polygons": 336,
+   "triangles": 672
+  },
+  {
+   "part": "Knee • trim",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 161612,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Knee • recessed hub",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 162092,
+   "vertices": 88,
+   "edges": 132,
+   "polygons": 46,
+   "triangles": 172
+  },
+  {
+   "part": "Knee • packing",
+   "link": "Femur.F.L",
+   "finish": 1,
+   "position": 162180,
+   "vertices": 396,
+   "edges": 792,
+   "polygons": 396,
+   "triangles": 792
+  },
+  {
+   "part": "Knee • cam",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 162576,
+   "vertices": 48,
+   "edges": 84,
+   "polygons": 38,
+   "triangles": 92
+  },
+  {
+   "part": "Knee • inspection screw • head",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 162624,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Knee • inspection screw • slot",
+   "link": "Femur.F.L",
+   "finish": 1,
+   "position": 162688,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Knee • inspection screw • slot lip",
+   "link": "Femur.F.L",
+   "finish": 10,
+   "position": 162696,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Tapered steel backbone",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 162704,
+   "vertices": 200,
+   "edges": 392,
+   "polygons": 194,
+   "triangles": 396
+  },
+  {
+   "part": "Forged channel",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 162904,
+   "vertices": 500,
+   "edges": 980,
+   "polygons": 484,
+   "triangles": 992
+  },
+  {
+   "part": "Truss web",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 163404,
+   "vertices": 168,
+   "edges": 328,
+   "polygons": 164,
+   "triangles": 328
+  },
+  {
+   "part": "Web highlight",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 163572,
+   "vertices": 672,
+   "edges": 1312,
+   "polygons": 648,
+   "triangles": 1328
+  },
+  {
+   "part": "Web stay",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 164244,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 64,
+   "triangles": 160
+  },
+  {
+   "part": "Flexor socket • head",
+   "link": "Femur.F.L",
+   "finish": 3,
+   "position": 164340,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Flexor socket • slot",
+   "link": "Femur.F.L",
+   "finish": 1,
+   "position": 164468,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Flexor socket • slot lip",
+   "link": "Femur.F.L",
+   "finish": 10,
+   "position": 164484,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Oil hood • pressed copper",
+   "link": "Femur.F.L",
+   "finish": 6,
+   "position": 164500,
+   "vertices": 1102,
+   "edges": 2146,
+   "polygons": 1046,
+   "triangles": 2200
+  },
+  {
+   "part": "Oil hood • pressed copper • binding",
+   "link": "Femur.F.L",
+   "finish": 8,
+   "position": 165602,
+   "vertices": 456,
+   "edges": 888,
+   "polygons": 436,
+   "triangles": 904
+  },
+  {
+   "part": "Oil hood • pressed copper • crease",
+   "link": "Femur.F.L",
+   "finish": 7,
+   "position": 166058,
+   "vertices": 306,
+   "edges": 594,
+   "polygons": 292,
+   "triangles": 604
+  },
+  {
+   "part": "Oil hood • pressed copper • rolled lip",
+   "link": "Femur.F.L",
+   "finish": 8,
+   "position": 166364,
+   "vertices": 580,
+   "edges": 1140,
+   "polygons": 564,
+   "triangles": 1152
+  },
+  {
+   "part": "Fastener cup",
+   "link": "Femur.F.L",
+   "finish": 7,
+   "position": 166944,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 88,
+   "triangles": 304
+  },
+  {
+   "part": "Cover tack",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 167104,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Oil hood • slit",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 167152,
+   "vertices": 756,
+   "edges": 1476,
+   "polygons": 726,
+   "triangles": 1500
+  },
+  {
+   "part": "Oil hood • raised lip",
+   "link": "Femur.F.L",
+   "finish": 8,
+   "position": 167908,
+   "vertices": 630,
+   "edges": 1230,
+   "polygons": 606,
+   "triangles": 1248
+  },
+  {
+   "part": "Hydraulic root",
+   "link": "Femur.F.L",
+   "finish": 13,
+   "position": 168538,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 26,
+   "triangles": 92
+  },
+  {
+   "part": "Hydraulic knuckle",
+   "link": "Femur.F.L",
+   "finish": 4,
+   "position": 168586,
+   "vertices": 36,
+   "edges": 54,
+   "polygons": 20,
+   "triangles": 68
+  },
+  {
+   "part": "Tie screw",
+   "link": "Femur.F.L",
+   "finish": 2,
+   "position": 168622,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Boot • central slide",
+   "link": "Tibia.F.L",
+   "finish": 2,
+   "position": 168634,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Forged boot fork",
+   "link": "Tibia.F.L",
+   "finish": 3,
+   "position": 168698,
+   "vertices": 456,
+   "edges": 888,
+   "polygons": 436,
+   "triangles": 904
+  },
+  {
+   "part": "Fork • oil line",
+   "link": "Tibia.F.L",
+   "finish": 2,
+   "position": 169154,
+   "vertices": 320,
+   "edges": 620,
+   "polygons": 304,
+   "triangles": 632
+  },
+  {
+   "part": "Fork fastener",
+   "link": "Tibia.F.L",
+   "finish": 4,
+   "position": 169474,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Forged toe link",
+   "link": "Tibia.F.L",
+   "finish": 13,
+   "position": 169546,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Fixed heel rod",
+   "link": "Tibia.F.L",
+   "finish": 4,
+   "position": 169554,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 52,
+   "triangles": 184
+  },
+  {
+   "part": "Spring sleeve",
+   "link": "Tibia.F.L",
+   "finish": 2,
+   "position": 169650,
+   "vertices": 384,
+   "edges": 704,
+   "polygons": 324,
+   "triangles": 760
+  },
+  {
+   "part": "Cuff rolled return",
+   "link": "Tibia.F.L",
+   "finish": 8,
+   "position": 170034,
+   "vertices": 1296,
+   "edges": 2592,
+   "polygons": 1296,
+   "triangles": 2592
+  },
+  {
+   "part": "Grease band",
+   "link": "Tibia.F.L",
+   "finish": 7,
+   "position": 171330,
+   "vertices": 288,
+   "edges": 576,
+   "polygons": 288,
+   "triangles": 576
+  },
+  {
+   "part": "Band clamp bolt",
+   "link": "Tibia.F.L",
+   "finish": 3,
+   "position": 171618,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Hock • arched shroud",
+   "link": "Tibia.F.L",
+   "finish": 3,
+   "position": 171666,
+   "vertices": 900,
+   "edges": 1750,
+   "polygons": 852,
+   "triangles": 1796
+  },
+  {
+   "part": "Turned hock hem",
+   "link": "Tibia.F.L",
+   "finish": 4,
+   "position": 172566,
+   "vertices": 500,
+   "edges": 980,
+   "polygons": 484,
+   "triangles": 992
+  },
+  {
+   "part": "Hock • side bead",
+   "link": "Tibia.F.L",
+   "finish": 2,
+   "position": 173066,
+   "vertices": 360,
+   "edges": 700,
+   "polygons": 344,
+   "triangles": 712
+  },
+  {
+   "part": "Cuff rivet",
+   "link": "Tibia.F.L",
+   "finish": 13,
+   "position": 173426,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Worn knee edge",
+   "link": "Tibia.F.L",
+   "finish": 13,
+   "position": 173474,
+   "vertices": 180,
+   "edges": 350,
+   "polygons": 172,
+   "triangles": 356
+  },
+  {
+   "part": "Tie rod • lower socket",
+   "link": "Tibia.F.L",
+   "finish": 13,
+   "position": 173654,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Tie rod • collar",
+   "link": "Tibia.F.L",
+   "finish": 3,
+   "position": 173718,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 26,
+   "triangles": 92
+  },
+  {
+   "part": "Tie rod • clamp",
+   "link": "Tibia.F.L",
+   "finish": 8,
+   "position": 173766,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Ankle ring",
+   "link": "Tibia.F.L",
+   "finish": 13,
+   "position": 173778,
+   "vertices": 180,
+   "edges": 324,
+   "polygons": 146,
+   "triangles": 356
+  },
+  {
+   "part": "Ankle locking wire",
+   "link": "Tibia.F.L",
+   "finish": 3,
+   "position": 173958,
+   "vertices": 324,
+   "edges": 648,
+   "polygons": 324,
+   "triangles": 648
+  },
+  {
+   "part": "Flexor F.L • Cylinder",
+   "link": "Flexor F.L.Barrel",
+   "finish": 2,
+   "position": 174282,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor F.L • Gland",
+   "link": "Flexor F.L.Barrel",
+   "finish": 8,
+   "position": 174346,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Flexor F.L • Eye",
+   "link": "Flexor F.L.Barrel",
+   "finish": 2,
+   "position": 174474,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Flexor F.L • Floating sleeve",
+   "link": "Flexor F.L.Sleeve",
+   "finish": 4,
+   "position": 174950,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor F.L • Sleeve packing",
+   "link": "Flexor F.L.Sleeve",
+   "finish": 8,
+   "position": 175014,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor F.L • Chromed rod",
+   "link": "Flexor F.L.Ram",
+   "finish": 4,
+   "position": 175078,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor F.L • Pin",
+   "link": "Flexor F.L.Ram",
+   "finish": 2,
+   "position": 175142,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Heel • universal bearing",
+   "link": "Foot.F.L",
+   "finish": 2,
+   "position": 175618,
+   "vertices": 756,
+   "edges": 1476,
+   "polygons": 722,
+   "triangles": 1508
+  },
+  {
+   "part": "Ankle • bearing sleeve",
+   "link": "Foot.F.L",
+   "finish": 13,
+   "position": 176374,
+   "vertices": 180,
+   "edges": 324,
+   "polygons": 146,
+   "triangles": 356
+  },
+  {
+   "part": "Ankle lock",
+   "link": "Foot.F.L",
+   "finish": 3,
+   "position": 176554,
+   "vertices": 112,
+   "edges": 224,
+   "polygons": 112,
+   "triangles": 224
+  },
+  {
+   "part": "Grease seal",
+   "link": "Foot.F.L",
+   "finish": 2,
+   "position": 176666,
+   "vertices": 324,
+   "edges": 648,
+   "polygons": 324,
+   "triangles": 648
+  },
+  {
+   "part": "Ankle collar",
+   "link": "Foot.F.L",
+   "finish": 3,
+   "position": 176990,
+   "vertices": 20,
+   "edges": 30,
+   "polygons": 12,
+   "triangles": 36
+  },
+  {
+   "part": "Ankle key • head",
+   "link": "Foot.F.L",
+   "finish": 4,
+   "position": 177010,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Ankle key • slot",
+   "link": "Foot.F.L",
+   "finish": 1,
+   "position": 177074,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Ankle key • slot lip",
+   "link": "Foot.F.L",
+   "finish": 10,
+   "position": 177082,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Ankle thrust",
+   "link": "Foot.F.L",
+   "finish": 13,
+   "position": 177090,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Boot • bellows",
+   "link": "Foot.F.L",
+   "finish": 11,
+   "position": 177154,
+   "vertices": 720,
+   "edges": 1440,
+   "polygons": 720,
+   "triangles": 1440
+  },
+  {
+   "part": "Boot • bellows.001",
+   "link": "Foot.F.L",
+   "finish": 13,
+   "position": 177874,
+   "vertices": 720,
+   "edges": 1440,
+   "polygons": 720,
+   "triangles": 1440
+  },
+  {
+   "part": "Cast instep",
+   "link": "Foot.F.L",
+   "finish": 3,
+   "position": 178594,
+   "vertices": 384,
+   "edges": 720,
+   "polygons": 338,
+   "triangles": 764
+  },
+  {
+   "part": "Split shoe collar",
+   "link": "Foot.F.L",
+   "finish": 4,
+   "position": 178978,
+   "vertices": 528,
+   "edges": 1056,
+   "polygons": 528,
+   "triangles": 1056
+  },
+  {
+   "part": "Boot gasket",
+   "link": "Foot.F.L",
+   "finish": 1,
+   "position": 179506,
+   "vertices": 440,
+   "edges": 880,
+   "polygons": 440,
+   "triangles": 880
+  },
+  {
+   "part": "Grease cap",
+   "link": "Foot.F.L",
+   "finish": 2,
+   "position": 179946,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 108,
+   "triangles": 360
+  },
+  {
+   "part": "Instep studs",
+   "link": "Foot.F.L",
+   "finish": 4,
+   "position": 180138,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Thrust shoe • brake block",
+   "link": "Foot.F.L",
+   "finish": 2,
+   "position": 180210,
+   "vertices": 368,
+   "edges": 720,
+   "polygons": 356,
+   "triangles": 728
+  },
+  {
+   "part": "Hob • ground lug",
+   "link": "Foot.F.L",
+   "finish": 13,
+   "position": 180578,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 60,
+   "triangles": 120
+  },
+  {
+   "part": "Foot • drawn cap",
+   "link": "Foot.F.L",
+   "finish": 3,
+   "position": 180658,
+   "vertices": 1242,
+   "edges": 2430,
+   "polygons": 1192,
+   "triangles": 2476
+  },
+  {
+   "part": "Toe slot",
+   "link": "Foot.F.L",
+   "finish": 2,
+   "position": 181900,
+   "vertices": 840,
+   "edges": 1640,
+   "polygons": 808,
+   "triangles": 1664
+  },
+  {
+   "part": "Toe impression",
+   "link": "Foot.F.L",
+   "finish": 4,
+   "position": 182740,
+   "vertices": 840,
+   "edges": 1640,
+   "polygons": 808,
+   "triangles": 1664
+  },
+  {
+   "part": "Tread • polished seam",
+   "link": "Foot.F.L",
+   "finish": 4,
+   "position": 183580,
+   "vertices": 260,
+   "edges": 500,
+   "polygons": 244,
+   "triangles": 512
+  },
+  {
+   "part": "Toe nail",
+   "link": "Foot.F.L",
+   "finish": 2,
+   "position": 183840,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Scuff guard",
+   "link": "Foot.F.L",
+   "finish": 13,
+   "position": 183864,
+   "vertices": 420,
+   "edges": 756,
+   "polygons": 340,
+   "triangles": 832
+  },
+  {
+   "part": "Heel boss",
+   "link": "Foot.F.L",
+   "finish": 3,
+   "position": 184284,
+   "vertices": 144,
+   "edges": 264,
+   "polygons": 122,
+   "triangles": 284
+  },
+  {
+   "part": "Heel • replaceable tread",
+   "link": "Foot.F.L",
+   "finish": 2,
+   "position": 184428,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Heel • tread seal",
+   "link": "Foot.F.L",
+   "finish": 4,
+   "position": 184436,
+   "vertices": 320,
+   "edges": 640,
+   "polygons": 320,
+   "triangles": 640
+  },
+  {
+   "part": "Gimballed trunnion.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 184756,
+   "vertices": 736,
+   "edges": 1440,
+   "polygons": 706,
+   "triangles": 1468
+  },
+  {
+   "part": "Shoulder • crown bearing.001",
+   "link": "Femur.F.R",
+   "finish": 13,
+   "position": 185492,
+   "vertices": 768,
+   "edges": 1488,
+   "polygons": 722,
+   "triangles": 1532
+  },
+  {
+   "part": "Shoulder • oiler groove.001",
+   "link": "Femur.F.R",
+   "finish": 7,
+   "position": 186260,
+   "vertices": 936,
+   "edges": 1872,
+   "polygons": 936,
+   "triangles": 1872
+  },
+  {
+   "part": "Shoulder • lip.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 187196,
+   "vertices": 1040,
+   "edges": 2080,
+   "polygons": 1040,
+   "triangles": 2080
+  },
+  {
+   "part": "Shoulder • oil seal.001",
+   "link": "Femur.F.R",
+   "finish": 1,
+   "position": 188236,
+   "vertices": 352,
+   "edges": 704,
+   "polygons": 352,
+   "triangles": 704
+  },
+  {
+   "part": "Shoulder • back plate.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 188588,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Shoulder • back seam.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 188668,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Shoulder • back nut.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 189028,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Shoulder • cast collar.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 189040,
+   "vertices": 336,
+   "edges": 672,
+   "polygons": 336,
+   "triangles": 672
+  },
+  {
+   "part": "Shoulder • trim.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 189376,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Shoulder • recessed hub.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 189856,
+   "vertices": 88,
+   "edges": 132,
+   "polygons": 46,
+   "triangles": 172
+  },
+  {
+   "part": "Shoulder • packing.001",
+   "link": "Femur.F.R",
+   "finish": 1,
+   "position": 189944,
+   "vertices": 396,
+   "edges": 792,
+   "polygons": 396,
+   "triangles": 792
+  },
+  {
+   "part": "Grease cup.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 190340,
+   "vertices": 160,
+   "edges": 280,
+   "polygons": 122,
+   "triangles": 316
+  },
+  {
+   "part": "Axle boss.001",
+   "link": "Femur.F.R",
+   "finish": 9,
+   "position": 190500,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Oil pin.001",
+   "link": "Femur.F.R",
+   "finish": 10,
+   "position": 190512,
+   "vertices": 256,
+   "edges": 384,
+   "polygons": 144,
+   "triangles": 480
+  },
+  {
+   "part": "Oil pin head.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 190768,
+   "vertices": 224,
+   "edges": 336,
+   "polygons": 128,
+   "triangles": 416
+  },
+  {
+   "part": "Knee • crown bearing.001",
+   "link": "Femur.F.R",
+   "finish": 13,
+   "position": 190992,
+   "vertices": 768,
+   "edges": 1488,
+   "polygons": 722,
+   "triangles": 1532
+  },
+  {
+   "part": "Knee • oiler groove.001",
+   "link": "Femur.F.R",
+   "finish": 7,
+   "position": 191760,
+   "vertices": 936,
+   "edges": 1872,
+   "polygons": 936,
+   "triangles": 1872
+  },
+  {
+   "part": "Knee • lip.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 192696,
+   "vertices": 1040,
+   "edges": 2080,
+   "polygons": 1040,
+   "triangles": 2080
+  },
+  {
+   "part": "Knee • oil seal.001",
+   "link": "Femur.F.R",
+   "finish": 1,
+   "position": 193736,
+   "vertices": 352,
+   "edges": 704,
+   "polygons": 352,
+   "triangles": 704
+  },
+  {
+   "part": "Knee • back plate.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 194088,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Knee • back seam.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 194168,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Knee • back nut.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 194528,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Knee • cast collar.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 194540,
+   "vertices": 336,
+   "edges": 672,
+   "polygons": 336,
+   "triangles": 672
+  },
+  {
+   "part": "Knee • trim.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 194876,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Knee • recessed hub.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 195356,
+   "vertices": 88,
+   "edges": 132,
+   "polygons": 46,
+   "triangles": 172
+  },
+  {
+   "part": "Knee • packing.001",
+   "link": "Femur.F.R",
+   "finish": 1,
+   "position": 195444,
+   "vertices": 396,
+   "edges": 792,
+   "polygons": 396,
+   "triangles": 792
+  },
+  {
+   "part": "Knee • cam.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 195840,
+   "vertices": 48,
+   "edges": 84,
+   "polygons": 38,
+   "triangles": 92
+  },
+  {
+   "part": "Knee • inspection screw • head.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 195888,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Knee • inspection screw • slot.001",
+   "link": "Femur.F.R",
+   "finish": 1,
+   "position": 195952,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Knee • inspection screw • slot lip.001",
+   "link": "Femur.F.R",
+   "finish": 10,
+   "position": 195960,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Tapered steel backbone.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 195968,
+   "vertices": 200,
+   "edges": 392,
+   "polygons": 194,
+   "triangles": 396
+  },
+  {
+   "part": "Forged channel.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 196168,
+   "vertices": 500,
+   "edges": 980,
+   "polygons": 484,
+   "triangles": 992
+  },
+  {
+   "part": "Truss web.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 196668,
+   "vertices": 168,
+   "edges": 328,
+   "polygons": 164,
+   "triangles": 328
+  },
+  {
+   "part": "Web highlight.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 196836,
+   "vertices": 672,
+   "edges": 1312,
+   "polygons": 648,
+   "triangles": 1328
+  },
+  {
+   "part": "Web stay.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 197508,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 64,
+   "triangles": 160
+  },
+  {
+   "part": "Flexor socket • head.001",
+   "link": "Femur.F.R",
+   "finish": 3,
+   "position": 197604,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Flexor socket • slot.001",
+   "link": "Femur.F.R",
+   "finish": 1,
+   "position": 197732,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Flexor socket • slot lip.001",
+   "link": "Femur.F.R",
+   "finish": 10,
+   "position": 197748,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Oil hood • pressed copper.001",
+   "link": "Femur.F.R",
+   "finish": 6,
+   "position": 197764,
+   "vertices": 1102,
+   "edges": 2146,
+   "polygons": 1046,
+   "triangles": 2200
+  },
+  {
+   "part": "Oil hood • pressed copper • binding.001",
+   "link": "Femur.F.R",
+   "finish": 8,
+   "position": 198866,
+   "vertices": 456,
+   "edges": 888,
+   "polygons": 436,
+   "triangles": 904
+  },
+  {
+   "part": "Oil hood • pressed copper • crease.001",
+   "link": "Femur.F.R",
+   "finish": 7,
+   "position": 199322,
+   "vertices": 306,
+   "edges": 594,
+   "polygons": 292,
+   "triangles": 604
+  },
+  {
+   "part": "Oil hood • pressed copper • rolled lip.001",
+   "link": "Femur.F.R",
+   "finish": 8,
+   "position": 199628,
+   "vertices": 580,
+   "edges": 1140,
+   "polygons": 564,
+   "triangles": 1152
+  },
+  {
+   "part": "Fastener cup.001",
+   "link": "Femur.F.R",
+   "finish": 7,
+   "position": 200208,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 88,
+   "triangles": 304
+  },
+  {
+   "part": "Cover tack.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 200368,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Oil hood • slit.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 200416,
+   "vertices": 756,
+   "edges": 1476,
+   "polygons": 726,
+   "triangles": 1500
+  },
+  {
+   "part": "Oil hood • raised lip.001",
+   "link": "Femur.F.R",
+   "finish": 8,
+   "position": 201172,
+   "vertices": 630,
+   "edges": 1230,
+   "polygons": 606,
+   "triangles": 1248
+  },
+  {
+   "part": "Hydraulic root.001",
+   "link": "Femur.F.R",
+   "finish": 13,
+   "position": 201802,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 26,
+   "triangles": 92
+  },
+  {
+   "part": "Hydraulic knuckle.001",
+   "link": "Femur.F.R",
+   "finish": 4,
+   "position": 201850,
+   "vertices": 36,
+   "edges": 54,
+   "polygons": 20,
+   "triangles": 68
+  },
+  {
+   "part": "Tie screw.001",
+   "link": "Femur.F.R",
+   "finish": 2,
+   "position": 201886,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Boot • central slide.001",
+   "link": "Tibia.F.R",
+   "finish": 2,
+   "position": 201898,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Forged boot fork.001",
+   "link": "Tibia.F.R",
+   "finish": 3,
+   "position": 201962,
+   "vertices": 456,
+   "edges": 888,
+   "polygons": 436,
+   "triangles": 904
+  },
+  {
+   "part": "Fork • oil line.001",
+   "link": "Tibia.F.R",
+   "finish": 2,
+   "position": 202418,
+   "vertices": 320,
+   "edges": 620,
+   "polygons": 304,
+   "triangles": 632
+  },
+  {
+   "part": "Fork fastener.001",
+   "link": "Tibia.F.R",
+   "finish": 4,
+   "position": 202738,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Forged toe link.001",
+   "link": "Tibia.F.R",
+   "finish": 13,
+   "position": 202810,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Fixed heel rod.001",
+   "link": "Tibia.F.R",
+   "finish": 4,
+   "position": 202818,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 52,
+   "triangles": 184
+  },
+  {
+   "part": "Spring sleeve.001",
+   "link": "Tibia.F.R",
+   "finish": 2,
+   "position": 202914,
+   "vertices": 384,
+   "edges": 704,
+   "polygons": 324,
+   "triangles": 760
+  },
+  {
+   "part": "Cuff rolled return.001",
+   "link": "Tibia.F.R",
+   "finish": 8,
+   "position": 203298,
+   "vertices": 1296,
+   "edges": 2592,
+   "polygons": 1296,
+   "triangles": 2592
+  },
+  {
+   "part": "Grease band.001",
+   "link": "Tibia.F.R",
+   "finish": 7,
+   "position": 204594,
+   "vertices": 288,
+   "edges": 576,
+   "polygons": 288,
+   "triangles": 576
+  },
+  {
+   "part": "Band clamp bolt.001",
+   "link": "Tibia.F.R",
+   "finish": 3,
+   "position": 204882,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Hock • arched shroud.001",
+   "link": "Tibia.F.R",
+   "finish": 3,
+   "position": 204930,
+   "vertices": 900,
+   "edges": 1750,
+   "polygons": 852,
+   "triangles": 1796
+  },
+  {
+   "part": "Turned hock hem.001",
+   "link": "Tibia.F.R",
+   "finish": 4,
+   "position": 205830,
+   "vertices": 500,
+   "edges": 980,
+   "polygons": 484,
+   "triangles": 992
+  },
+  {
+   "part": "Hock • side bead.001",
+   "link": "Tibia.F.R",
+   "finish": 2,
+   "position": 206330,
+   "vertices": 360,
+   "edges": 700,
+   "polygons": 344,
+   "triangles": 712
+  },
+  {
+   "part": "Cuff rivet.001",
+   "link": "Tibia.F.R",
+   "finish": 13,
+   "position": 206690,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Worn knee edge.001",
+   "link": "Tibia.F.R",
+   "finish": 13,
+   "position": 206738,
+   "vertices": 180,
+   "edges": 350,
+   "polygons": 172,
+   "triangles": 356
+  },
+  {
+   "part": "Tie rod • lower socket.001",
+   "link": "Tibia.F.R",
+   "finish": 13,
+   "position": 206918,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Tie rod • collar.001",
+   "link": "Tibia.F.R",
+   "finish": 3,
+   "position": 206982,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 26,
+   "triangles": 92
+  },
+  {
+   "part": "Tie rod • clamp.001",
+   "link": "Tibia.F.R",
+   "finish": 8,
+   "position": 207030,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Ankle ring.001",
+   "link": "Tibia.F.R",
+   "finish": 13,
+   "position": 207042,
+   "vertices": 180,
+   "edges": 324,
+   "polygons": 146,
+   "triangles": 356
+  },
+  {
+   "part": "Ankle locking wire.001",
+   "link": "Tibia.F.R",
+   "finish": 3,
+   "position": 207222,
+   "vertices": 324,
+   "edges": 648,
+   "polygons": 324,
+   "triangles": 648
+  },
+  {
+   "part": "Flexor F.R • Cylinder",
+   "link": "Flexor F.R.Barrel",
+   "finish": 2,
+   "position": 207546,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor F.R • Gland",
+   "link": "Flexor F.R.Barrel",
+   "finish": 8,
+   "position": 207610,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Flexor F.R • Eye",
+   "link": "Flexor F.R.Barrel",
+   "finish": 2,
+   "position": 207738,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Flexor F.R • Floating sleeve",
+   "link": "Flexor F.R.Sleeve",
+   "finish": 4,
+   "position": 208214,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor F.R • Sleeve packing",
+   "link": "Flexor F.R.Sleeve",
+   "finish": 8,
+   "position": 208278,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor F.R • Chromed rod",
+   "link": "Flexor F.R.Ram",
+   "finish": 4,
+   "position": 208342,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor F.R • Pin",
+   "link": "Flexor F.R.Ram",
+   "finish": 2,
+   "position": 208406,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Heel • universal bearing.001",
+   "link": "Foot.F.R",
+   "finish": 2,
+   "position": 208882,
+   "vertices": 756,
+   "edges": 1476,
+   "polygons": 722,
+   "triangles": 1508
+  },
+  {
+   "part": "Ankle • bearing sleeve.001",
+   "link": "Foot.F.R",
+   "finish": 13,
+   "position": 209638,
+   "vertices": 180,
+   "edges": 324,
+   "polygons": 146,
+   "triangles": 356
+  },
+  {
+   "part": "Ankle lock.001",
+   "link": "Foot.F.R",
+   "finish": 3,
+   "position": 209818,
+   "vertices": 112,
+   "edges": 224,
+   "polygons": 112,
+   "triangles": 224
+  },
+  {
+   "part": "Grease seal.001",
+   "link": "Foot.F.R",
+   "finish": 2,
+   "position": 209930,
+   "vertices": 324,
+   "edges": 648,
+   "polygons": 324,
+   "triangles": 648
+  },
+  {
+   "part": "Ankle collar.001",
+   "link": "Foot.F.R",
+   "finish": 3,
+   "position": 210254,
+   "vertices": 20,
+   "edges": 30,
+   "polygons": 12,
+   "triangles": 36
+  },
+  {
+   "part": "Ankle key • head.001",
+   "link": "Foot.F.R",
+   "finish": 4,
+   "position": 210274,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Ankle key • slot.001",
+   "link": "Foot.F.R",
+   "finish": 1,
+   "position": 210338,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Ankle key • slot lip.001",
+   "link": "Foot.F.R",
+   "finish": 10,
+   "position": 210346,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Ankle thrust.001",
+   "link": "Foot.F.R",
+   "finish": 13,
+   "position": 210354,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Boot • bellows.002",
+   "link": "Foot.F.R",
+   "finish": 11,
+   "position": 210418,
+   "vertices": 720,
+   "edges": 1440,
+   "polygons": 720,
+   "triangles": 1440
+  },
+  {
+   "part": "Boot • bellows.003",
+   "link": "Foot.F.R",
+   "finish": 13,
+   "position": 211138,
+   "vertices": 720,
+   "edges": 1440,
+   "polygons": 720,
+   "triangles": 1440
+  },
+  {
+   "part": "Cast instep.001",
+   "link": "Foot.F.R",
+   "finish": 3,
+   "position": 211858,
+   "vertices": 384,
+   "edges": 720,
+   "polygons": 338,
+   "triangles": 764
+  },
+  {
+   "part": "Split shoe collar.001",
+   "link": "Foot.F.R",
+   "finish": 4,
+   "position": 212242,
+   "vertices": 528,
+   "edges": 1056,
+   "polygons": 528,
+   "triangles": 1056
+  },
+  {
+   "part": "Boot gasket.001",
+   "link": "Foot.F.R",
+   "finish": 1,
+   "position": 212770,
+   "vertices": 440,
+   "edges": 880,
+   "polygons": 440,
+   "triangles": 880
+  },
+  {
+   "part": "Grease cap.001",
+   "link": "Foot.F.R",
+   "finish": 2,
+   "position": 213210,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 108,
+   "triangles": 360
+  },
+  {
+   "part": "Instep studs.001",
+   "link": "Foot.F.R",
+   "finish": 4,
+   "position": 213402,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Thrust shoe • brake block.001",
+   "link": "Foot.F.R",
+   "finish": 2,
+   "position": 213474,
+   "vertices": 368,
+   "edges": 720,
+   "polygons": 356,
+   "triangles": 728
+  },
+  {
+   "part": "Hob • ground lug.001",
+   "link": "Foot.F.R",
+   "finish": 13,
+   "position": 213842,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 60,
+   "triangles": 120
+  },
+  {
+   "part": "Foot • drawn cap.001",
+   "link": "Foot.F.R",
+   "finish": 3,
+   "position": 213922,
+   "vertices": 1242,
+   "edges": 2430,
+   "polygons": 1192,
+   "triangles": 2476
+  },
+  {
+   "part": "Toe slot.001",
+   "link": "Foot.F.R",
+   "finish": 2,
+   "position": 215164,
+   "vertices": 840,
+   "edges": 1640,
+   "polygons": 808,
+   "triangles": 1664
+  },
+  {
+   "part": "Toe impression.001",
+   "link": "Foot.F.R",
+   "finish": 4,
+   "position": 216004,
+   "vertices": 840,
+   "edges": 1640,
+   "polygons": 808,
+   "triangles": 1664
+  },
+  {
+   "part": "Tread • polished seam.001",
+   "link": "Foot.F.R",
+   "finish": 4,
+   "position": 216844,
+   "vertices": 260,
+   "edges": 500,
+   "polygons": 244,
+   "triangles": 512
+  },
+  {
+   "part": "Toe nail.001",
+   "link": "Foot.F.R",
+   "finish": 2,
+   "position": 217104,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Scuff guard.001",
+   "link": "Foot.F.R",
+   "finish": 13,
+   "position": 217128,
+   "vertices": 420,
+   "edges": 756,
+   "polygons": 340,
+   "triangles": 832
+  },
+  {
+   "part": "Heel boss.001",
+   "link": "Foot.F.R",
+   "finish": 3,
+   "position": 217548,
+   "vertices": 144,
+   "edges": 264,
+   "polygons": 122,
+   "triangles": 284
+  },
+  {
+   "part": "Heel • replaceable tread.001",
+   "link": "Foot.F.R",
+   "finish": 2,
+   "position": 217692,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Heel • tread seal.001",
+   "link": "Foot.F.R",
+   "finish": 4,
+   "position": 217700,
+   "vertices": 320,
+   "edges": 640,
+   "polygons": 320,
+   "triangles": 640
+  },
+  {
+   "part": "Gimballed trunnion.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 218020,
+   "vertices": 736,
+   "edges": 1440,
+   "polygons": 706,
+   "triangles": 1468
+  },
+  {
+   "part": "Shoulder • crown bearing.002",
+   "link": "Femur.B.L",
+   "finish": 13,
+   "position": 218756,
+   "vertices": 768,
+   "edges": 1488,
+   "polygons": 722,
+   "triangles": 1532
+  },
+  {
+   "part": "Shoulder • oiler groove.002",
+   "link": "Femur.B.L",
+   "finish": 7,
+   "position": 219524,
+   "vertices": 936,
+   "edges": 1872,
+   "polygons": 936,
+   "triangles": 1872
+  },
+  {
+   "part": "Shoulder • lip.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 220460,
+   "vertices": 1040,
+   "edges": 2080,
+   "polygons": 1040,
+   "triangles": 2080
+  },
+  {
+   "part": "Shoulder • oil seal.002",
+   "link": "Femur.B.L",
+   "finish": 1,
+   "position": 221500,
+   "vertices": 352,
+   "edges": 704,
+   "polygons": 352,
+   "triangles": 704
+  },
+  {
+   "part": "Shoulder • back plate.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 221852,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Shoulder • back seam.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 221932,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Shoulder • back nut.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 222292,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Shoulder • cast collar.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 222304,
+   "vertices": 336,
+   "edges": 672,
+   "polygons": 336,
+   "triangles": 672
+  },
+  {
+   "part": "Shoulder • trim.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 222640,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Shoulder • recessed hub.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 223120,
+   "vertices": 88,
+   "edges": 132,
+   "polygons": 46,
+   "triangles": 172
+  },
+  {
+   "part": "Shoulder • packing.002",
+   "link": "Femur.B.L",
+   "finish": 1,
+   "position": 223208,
+   "vertices": 396,
+   "edges": 792,
+   "polygons": 396,
+   "triangles": 792
+  },
+  {
+   "part": "Grease cup.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 223604,
+   "vertices": 160,
+   "edges": 280,
+   "polygons": 122,
+   "triangles": 316
+  },
+  {
+   "part": "Axle boss.002",
+   "link": "Femur.B.L",
+   "finish": 9,
+   "position": 223764,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Oil pin.002",
+   "link": "Femur.B.L",
+   "finish": 10,
+   "position": 223776,
+   "vertices": 256,
+   "edges": 384,
+   "polygons": 144,
+   "triangles": 480
+  },
+  {
+   "part": "Oil pin head.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 224032,
+   "vertices": 224,
+   "edges": 336,
+   "polygons": 128,
+   "triangles": 416
+  },
+  {
+   "part": "Knee • crown bearing.002",
+   "link": "Femur.B.L",
+   "finish": 13,
+   "position": 224256,
+   "vertices": 768,
+   "edges": 1488,
+   "polygons": 722,
+   "triangles": 1532
+  },
+  {
+   "part": "Knee • oiler groove.002",
+   "link": "Femur.B.L",
+   "finish": 7,
+   "position": 225024,
+   "vertices": 936,
+   "edges": 1872,
+   "polygons": 936,
+   "triangles": 1872
+  },
+  {
+   "part": "Knee • lip.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 225960,
+   "vertices": 1040,
+   "edges": 2080,
+   "polygons": 1040,
+   "triangles": 2080
+  },
+  {
+   "part": "Knee • oil seal.002",
+   "link": "Femur.B.L",
+   "finish": 1,
+   "position": 227000,
+   "vertices": 352,
+   "edges": 704,
+   "polygons": 352,
+   "triangles": 704
+  },
+  {
+   "part": "Knee • back plate.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 227352,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Knee • back seam.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 227432,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Knee • back nut.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 227792,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Knee • cast collar.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 227804,
+   "vertices": 336,
+   "edges": 672,
+   "polygons": 336,
+   "triangles": 672
+  },
+  {
+   "part": "Knee • trim.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 228140,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Knee • recessed hub.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 228620,
+   "vertices": 88,
+   "edges": 132,
+   "polygons": 46,
+   "triangles": 172
+  },
+  {
+   "part": "Knee • packing.002",
+   "link": "Femur.B.L",
+   "finish": 1,
+   "position": 228708,
+   "vertices": 396,
+   "edges": 792,
+   "polygons": 396,
+   "triangles": 792
+  },
+  {
+   "part": "Knee • cam.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 229104,
+   "vertices": 48,
+   "edges": 84,
+   "polygons": 38,
+   "triangles": 92
+  },
+  {
+   "part": "Knee • inspection screw • head.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 229152,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Knee • inspection screw • slot.002",
+   "link": "Femur.B.L",
+   "finish": 1,
+   "position": 229216,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Knee • inspection screw • slot lip.002",
+   "link": "Femur.B.L",
+   "finish": 10,
+   "position": 229224,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Tapered steel backbone.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 229232,
+   "vertices": 200,
+   "edges": 392,
+   "polygons": 194,
+   "triangles": 396
+  },
+  {
+   "part": "Forged channel.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 229432,
+   "vertices": 500,
+   "edges": 980,
+   "polygons": 484,
+   "triangles": 992
+  },
+  {
+   "part": "Truss web.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 229932,
+   "vertices": 168,
+   "edges": 328,
+   "polygons": 164,
+   "triangles": 328
+  },
+  {
+   "part": "Web highlight.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 230100,
+   "vertices": 672,
+   "edges": 1312,
+   "polygons": 648,
+   "triangles": 1328
+  },
+  {
+   "part": "Web stay.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 230772,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 64,
+   "triangles": 160
+  },
+  {
+   "part": "Flexor socket • head.002",
+   "link": "Femur.B.L",
+   "finish": 3,
+   "position": 230868,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Flexor socket • slot.002",
+   "link": "Femur.B.L",
+   "finish": 1,
+   "position": 230996,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Flexor socket • slot lip.002",
+   "link": "Femur.B.L",
+   "finish": 10,
+   "position": 231012,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Oil hood • pressed copper.002",
+   "link": "Femur.B.L",
+   "finish": 6,
+   "position": 231028,
+   "vertices": 1102,
+   "edges": 2146,
+   "polygons": 1046,
+   "triangles": 2200
+  },
+  {
+   "part": "Oil hood • pressed copper • binding.002",
+   "link": "Femur.B.L",
+   "finish": 8,
+   "position": 232130,
+   "vertices": 456,
+   "edges": 888,
+   "polygons": 436,
+   "triangles": 904
+  },
+  {
+   "part": "Oil hood • pressed copper • crease.002",
+   "link": "Femur.B.L",
+   "finish": 7,
+   "position": 232586,
+   "vertices": 306,
+   "edges": 594,
+   "polygons": 292,
+   "triangles": 604
+  },
+  {
+   "part": "Oil hood • pressed copper • rolled lip.002",
+   "link": "Femur.B.L",
+   "finish": 8,
+   "position": 232892,
+   "vertices": 580,
+   "edges": 1140,
+   "polygons": 564,
+   "triangles": 1152
+  },
+  {
+   "part": "Fastener cup.002",
+   "link": "Femur.B.L",
+   "finish": 7,
+   "position": 233472,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 88,
+   "triangles": 304
+  },
+  {
+   "part": "Cover tack.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 233632,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Oil hood • slit.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 233680,
+   "vertices": 756,
+   "edges": 1476,
+   "polygons": 726,
+   "triangles": 1500
+  },
+  {
+   "part": "Oil hood • raised lip.002",
+   "link": "Femur.B.L",
+   "finish": 8,
+   "position": 234436,
+   "vertices": 630,
+   "edges": 1230,
+   "polygons": 606,
+   "triangles": 1248
+  },
+  {
+   "part": "Hydraulic root.002",
+   "link": "Femur.B.L",
+   "finish": 13,
+   "position": 235066,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 26,
+   "triangles": 92
+  },
+  {
+   "part": "Hydraulic knuckle.002",
+   "link": "Femur.B.L",
+   "finish": 4,
+   "position": 235114,
+   "vertices": 36,
+   "edges": 54,
+   "polygons": 20,
+   "triangles": 68
+  },
+  {
+   "part": "Tie screw.002",
+   "link": "Femur.B.L",
+   "finish": 2,
+   "position": 235150,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Boot • central slide.002",
+   "link": "Tibia.B.L",
+   "finish": 2,
+   "position": 235162,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Forged boot fork.002",
+   "link": "Tibia.B.L",
+   "finish": 3,
+   "position": 235226,
+   "vertices": 456,
+   "edges": 888,
+   "polygons": 436,
+   "triangles": 904
+  },
+  {
+   "part": "Fork • oil line.002",
+   "link": "Tibia.B.L",
+   "finish": 2,
+   "position": 235682,
+   "vertices": 320,
+   "edges": 620,
+   "polygons": 304,
+   "triangles": 632
+  },
+  {
+   "part": "Fork fastener.002",
+   "link": "Tibia.B.L",
+   "finish": 4,
+   "position": 236002,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Forged toe link.002",
+   "link": "Tibia.B.L",
+   "finish": 13,
+   "position": 236074,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Fixed heel rod.002",
+   "link": "Tibia.B.L",
+   "finish": 4,
+   "position": 236082,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 52,
+   "triangles": 184
+  },
+  {
+   "part": "Spring sleeve.002",
+   "link": "Tibia.B.L",
+   "finish": 2,
+   "position": 236178,
+   "vertices": 384,
+   "edges": 704,
+   "polygons": 324,
+   "triangles": 760
+  },
+  {
+   "part": "Cuff rolled return.002",
+   "link": "Tibia.B.L",
+   "finish": 8,
+   "position": 236562,
+   "vertices": 1296,
+   "edges": 2592,
+   "polygons": 1296,
+   "triangles": 2592
+  },
+  {
+   "part": "Grease band.002",
+   "link": "Tibia.B.L",
+   "finish": 7,
+   "position": 237858,
+   "vertices": 288,
+   "edges": 576,
+   "polygons": 288,
+   "triangles": 576
+  },
+  {
+   "part": "Band clamp bolt.002",
+   "link": "Tibia.B.L",
+   "finish": 3,
+   "position": 238146,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Hock • arched shroud.002",
+   "link": "Tibia.B.L",
+   "finish": 3,
+   "position": 238194,
+   "vertices": 900,
+   "edges": 1750,
+   "polygons": 852,
+   "triangles": 1796
+  },
+  {
+   "part": "Turned hock hem.002",
+   "link": "Tibia.B.L",
+   "finish": 4,
+   "position": 239094,
+   "vertices": 500,
+   "edges": 980,
+   "polygons": 484,
+   "triangles": 992
+  },
+  {
+   "part": "Hock • side bead.002",
+   "link": "Tibia.B.L",
+   "finish": 2,
+   "position": 239594,
+   "vertices": 360,
+   "edges": 700,
+   "polygons": 344,
+   "triangles": 712
+  },
+  {
+   "part": "Cuff rivet.002",
+   "link": "Tibia.B.L",
+   "finish": 13,
+   "position": 239954,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Worn knee edge.002",
+   "link": "Tibia.B.L",
+   "finish": 13,
+   "position": 240002,
+   "vertices": 180,
+   "edges": 350,
+   "polygons": 172,
+   "triangles": 356
+  },
+  {
+   "part": "Tie rod • lower socket.002",
+   "link": "Tibia.B.L",
+   "finish": 13,
+   "position": 240182,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Tie rod • collar.002",
+   "link": "Tibia.B.L",
+   "finish": 3,
+   "position": 240246,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 26,
+   "triangles": 92
+  },
+  {
+   "part": "Tie rod • clamp.002",
+   "link": "Tibia.B.L",
+   "finish": 8,
+   "position": 240294,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Ankle ring.002",
+   "link": "Tibia.B.L",
+   "finish": 13,
+   "position": 240306,
+   "vertices": 180,
+   "edges": 324,
+   "polygons": 146,
+   "triangles": 356
+  },
+  {
+   "part": "Ankle locking wire.002",
+   "link": "Tibia.B.L",
+   "finish": 3,
+   "position": 240486,
+   "vertices": 324,
+   "edges": 648,
+   "polygons": 324,
+   "triangles": 648
+  },
+  {
+   "part": "Flexor B.L • Cylinder",
+   "link": "Flexor B.L.Barrel",
+   "finish": 2,
+   "position": 240810,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor B.L • Gland",
+   "link": "Flexor B.L.Barrel",
+   "finish": 8,
+   "position": 240874,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Flexor B.L • Eye",
+   "link": "Flexor B.L.Barrel",
+   "finish": 2,
+   "position": 241002,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Flexor B.L • Floating sleeve",
+   "link": "Flexor B.L.Sleeve",
+   "finish": 4,
+   "position": 241478,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor B.L • Sleeve packing",
+   "link": "Flexor B.L.Sleeve",
+   "finish": 8,
+   "position": 241542,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor B.L • Chromed rod",
+   "link": "Flexor B.L.Ram",
+   "finish": 4,
+   "position": 241606,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor B.L • Pin",
+   "link": "Flexor B.L.Ram",
+   "finish": 2,
+   "position": 241670,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Heel • universal bearing.002",
+   "link": "Foot.B.L",
+   "finish": 2,
+   "position": 242146,
+   "vertices": 756,
+   "edges": 1476,
+   "polygons": 722,
+   "triangles": 1508
+  },
+  {
+   "part": "Ankle • bearing sleeve.002",
+   "link": "Foot.B.L",
+   "finish": 13,
+   "position": 242902,
+   "vertices": 180,
+   "edges": 324,
+   "polygons": 146,
+   "triangles": 356
+  },
+  {
+   "part": "Ankle lock.002",
+   "link": "Foot.B.L",
+   "finish": 3,
+   "position": 243082,
+   "vertices": 112,
+   "edges": 224,
+   "polygons": 112,
+   "triangles": 224
+  },
+  {
+   "part": "Grease seal.002",
+   "link": "Foot.B.L",
+   "finish": 2,
+   "position": 243194,
+   "vertices": 324,
+   "edges": 648,
+   "polygons": 324,
+   "triangles": 648
+  },
+  {
+   "part": "Ankle collar.002",
+   "link": "Foot.B.L",
+   "finish": 3,
+   "position": 243518,
+   "vertices": 20,
+   "edges": 30,
+   "polygons": 12,
+   "triangles": 36
+  },
+  {
+   "part": "Ankle key • head.002",
+   "link": "Foot.B.L",
+   "finish": 4,
+   "position": 243538,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Ankle key • slot.002",
+   "link": "Foot.B.L",
+   "finish": 1,
+   "position": 243602,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Ankle key • slot lip.002",
+   "link": "Foot.B.L",
+   "finish": 10,
+   "position": 243610,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Ankle thrust.002",
+   "link": "Foot.B.L",
+   "finish": 13,
+   "position": 243618,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Boot • bellows.004",
+   "link": "Foot.B.L",
+   "finish": 11,
+   "position": 243682,
+   "vertices": 720,
+   "edges": 1440,
+   "polygons": 720,
+   "triangles": 1440
+  },
+  {
+   "part": "Boot • bellows.005",
+   "link": "Foot.B.L",
+   "finish": 13,
+   "position": 244402,
+   "vertices": 720,
+   "edges": 1440,
+   "polygons": 720,
+   "triangles": 1440
+  },
+  {
+   "part": "Cast instep.002",
+   "link": "Foot.B.L",
+   "finish": 3,
+   "position": 245122,
+   "vertices": 384,
+   "edges": 720,
+   "polygons": 338,
+   "triangles": 764
+  },
+  {
+   "part": "Split shoe collar.002",
+   "link": "Foot.B.L",
+   "finish": 4,
+   "position": 245506,
+   "vertices": 528,
+   "edges": 1056,
+   "polygons": 528,
+   "triangles": 1056
+  },
+  {
+   "part": "Boot gasket.002",
+   "link": "Foot.B.L",
+   "finish": 1,
+   "position": 246034,
+   "vertices": 440,
+   "edges": 880,
+   "polygons": 440,
+   "triangles": 880
+  },
+  {
+   "part": "Grease cap.002",
+   "link": "Foot.B.L",
+   "finish": 2,
+   "position": 246474,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 108,
+   "triangles": 360
+  },
+  {
+   "part": "Instep studs.002",
+   "link": "Foot.B.L",
+   "finish": 4,
+   "position": 246666,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Thrust shoe • brake block.002",
+   "link": "Foot.B.L",
+   "finish": 2,
+   "position": 246738,
+   "vertices": 368,
+   "edges": 720,
+   "polygons": 356,
+   "triangles": 728
+  },
+  {
+   "part": "Hob • ground lug.002",
+   "link": "Foot.B.L",
+   "finish": 13,
+   "position": 247106,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 60,
+   "triangles": 120
+  },
+  {
+   "part": "Foot • drawn cap.002",
+   "link": "Foot.B.L",
+   "finish": 3,
+   "position": 247186,
+   "vertices": 1242,
+   "edges": 2430,
+   "polygons": 1192,
+   "triangles": 2476
+  },
+  {
+   "part": "Toe slot.002",
+   "link": "Foot.B.L",
+   "finish": 2,
+   "position": 248428,
+   "vertices": 840,
+   "edges": 1640,
+   "polygons": 808,
+   "triangles": 1664
+  },
+  {
+   "part": "Toe impression.002",
+   "link": "Foot.B.L",
+   "finish": 4,
+   "position": 249268,
+   "vertices": 840,
+   "edges": 1640,
+   "polygons": 808,
+   "triangles": 1664
+  },
+  {
+   "part": "Tread • polished seam.002",
+   "link": "Foot.B.L",
+   "finish": 4,
+   "position": 250108,
+   "vertices": 260,
+   "edges": 500,
+   "polygons": 244,
+   "triangles": 512
+  },
+  {
+   "part": "Toe nail.002",
+   "link": "Foot.B.L",
+   "finish": 2,
+   "position": 250368,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Scuff guard.002",
+   "link": "Foot.B.L",
+   "finish": 13,
+   "position": 250392,
+   "vertices": 420,
+   "edges": 756,
+   "polygons": 340,
+   "triangles": 832
+  },
+  {
+   "part": "Heel boss.002",
+   "link": "Foot.B.L",
+   "finish": 3,
+   "position": 250812,
+   "vertices": 144,
+   "edges": 264,
+   "polygons": 122,
+   "triangles": 284
+  },
+  {
+   "part": "Heel • replaceable tread.002",
+   "link": "Foot.B.L",
+   "finish": 2,
+   "position": 250956,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Heel • tread seal.002",
+   "link": "Foot.B.L",
+   "finish": 4,
+   "position": 250964,
+   "vertices": 320,
+   "edges": 640,
+   "polygons": 320,
+   "triangles": 640
+  },
+  {
+   "part": "Gimballed trunnion.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 251284,
+   "vertices": 736,
+   "edges": 1440,
+   "polygons": 706,
+   "triangles": 1468
+  },
+  {
+   "part": "Shoulder • crown bearing.003",
+   "link": "Femur.B.R",
+   "finish": 13,
+   "position": 252020,
+   "vertices": 768,
+   "edges": 1488,
+   "polygons": 722,
+   "triangles": 1532
+  },
+  {
+   "part": "Shoulder • oiler groove.003",
+   "link": "Femur.B.R",
+   "finish": 7,
+   "position": 252788,
+   "vertices": 936,
+   "edges": 1872,
+   "polygons": 936,
+   "triangles": 1872
+  },
+  {
+   "part": "Shoulder • lip.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 253724,
+   "vertices": 1040,
+   "edges": 2080,
+   "polygons": 1040,
+   "triangles": 2080
+  },
+  {
+   "part": "Shoulder • oil seal.003",
+   "link": "Femur.B.R",
+   "finish": 1,
+   "position": 254764,
+   "vertices": 352,
+   "edges": 704,
+   "polygons": 352,
+   "triangles": 704
+  },
+  {
+   "part": "Shoulder • back plate.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 255116,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Shoulder • back seam.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 255196,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Shoulder • back nut.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 255556,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Shoulder • cast collar.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 255568,
+   "vertices": 336,
+   "edges": 672,
+   "polygons": 336,
+   "triangles": 672
+  },
+  {
+   "part": "Shoulder • trim.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 255904,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Shoulder • recessed hub.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 256384,
+   "vertices": 88,
+   "edges": 132,
+   "polygons": 46,
+   "triangles": 172
+  },
+  {
+   "part": "Shoulder • packing.003",
+   "link": "Femur.B.R",
+   "finish": 1,
+   "position": 256472,
+   "vertices": 396,
+   "edges": 792,
+   "polygons": 396,
+   "triangles": 792
+  },
+  {
+   "part": "Grease cup.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 256868,
+   "vertices": 160,
+   "edges": 280,
+   "polygons": 122,
+   "triangles": 316
+  },
+  {
+   "part": "Axle boss.003",
+   "link": "Femur.B.R",
+   "finish": 9,
+   "position": 257028,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Oil pin.003",
+   "link": "Femur.B.R",
+   "finish": 10,
+   "position": 257040,
+   "vertices": 256,
+   "edges": 384,
+   "polygons": 144,
+   "triangles": 480
+  },
+  {
+   "part": "Oil pin head.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 257296,
+   "vertices": 224,
+   "edges": 336,
+   "polygons": 128,
+   "triangles": 416
+  },
+  {
+   "part": "Knee • crown bearing.003",
+   "link": "Femur.B.R",
+   "finish": 13,
+   "position": 257520,
+   "vertices": 768,
+   "edges": 1488,
+   "polygons": 722,
+   "triangles": 1532
+  },
+  {
+   "part": "Knee • oiler groove.003",
+   "link": "Femur.B.R",
+   "finish": 7,
+   "position": 258288,
+   "vertices": 936,
+   "edges": 1872,
+   "polygons": 936,
+   "triangles": 1872
+  },
+  {
+   "part": "Knee • lip.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 259224,
+   "vertices": 1040,
+   "edges": 2080,
+   "polygons": 1040,
+   "triangles": 2080
+  },
+  {
+   "part": "Knee • oil seal.003",
+   "link": "Femur.B.R",
+   "finish": 1,
+   "position": 260264,
+   "vertices": 352,
+   "edges": 704,
+   "polygons": 352,
+   "triangles": 704
+  },
+  {
+   "part": "Knee • back plate.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 260616,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 42,
+   "triangles": 156
+  },
+  {
+   "part": "Knee • back seam.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 260696,
+   "vertices": 360,
+   "edges": 720,
+   "polygons": 360,
+   "triangles": 720
+  },
+  {
+   "part": "Knee • back nut.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 261056,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Knee • cast collar.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 261068,
+   "vertices": 336,
+   "edges": 672,
+   "polygons": 336,
+   "triangles": 672
+  },
+  {
+   "part": "Knee • trim.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 261404,
+   "vertices": 480,
+   "edges": 960,
+   "polygons": 480,
+   "triangles": 960
+  },
+  {
+   "part": "Knee • recessed hub.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 261884,
+   "vertices": 88,
+   "edges": 132,
+   "polygons": 46,
+   "triangles": 172
+  },
+  {
+   "part": "Knee • packing.003",
+   "link": "Femur.B.R",
+   "finish": 1,
+   "position": 261972,
+   "vertices": 396,
+   "edges": 792,
+   "polygons": 396,
+   "triangles": 792
+  },
+  {
+   "part": "Knee • cam.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 262368,
+   "vertices": 48,
+   "edges": 84,
+   "polygons": 38,
+   "triangles": 92
+  },
+  {
+   "part": "Knee • inspection screw • head.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 262416,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Knee • inspection screw • slot.003",
+   "link": "Femur.B.R",
+   "finish": 1,
+   "position": 262480,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Knee • inspection screw • slot lip.003",
+   "link": "Femur.B.R",
+   "finish": 10,
+   "position": 262488,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Tapered steel backbone.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 262496,
+   "vertices": 200,
+   "edges": 392,
+   "polygons": 194,
+   "triangles": 396
+  },
+  {
+   "part": "Forged channel.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 262696,
+   "vertices": 500,
+   "edges": 980,
+   "polygons": 484,
+   "triangles": 992
+  },
+  {
+   "part": "Truss web.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 263196,
+   "vertices": 168,
+   "edges": 328,
+   "polygons": 164,
+   "triangles": 328
+  },
+  {
+   "part": "Web highlight.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 263364,
+   "vertices": 672,
+   "edges": 1312,
+   "polygons": 648,
+   "triangles": 1328
+  },
+  {
+   "part": "Web stay.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 264036,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 64,
+   "triangles": 160
+  },
+  {
+   "part": "Flexor socket • head.003",
+   "link": "Femur.B.R",
+   "finish": 3,
+   "position": 264132,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Flexor socket • slot.003",
+   "link": "Femur.B.R",
+   "finish": 1,
+   "position": 264260,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Flexor socket • slot lip.003",
+   "link": "Femur.B.R",
+   "finish": 10,
+   "position": 264276,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Oil hood • pressed copper.003",
+   "link": "Femur.B.R",
+   "finish": 6,
+   "position": 264292,
+   "vertices": 1102,
+   "edges": 2146,
+   "polygons": 1046,
+   "triangles": 2200
+  },
+  {
+   "part": "Oil hood • pressed copper • binding.003",
+   "link": "Femur.B.R",
+   "finish": 8,
+   "position": 265394,
+   "vertices": 456,
+   "edges": 888,
+   "polygons": 436,
+   "triangles": 904
+  },
+  {
+   "part": "Oil hood • pressed copper • crease.003",
+   "link": "Femur.B.R",
+   "finish": 7,
+   "position": 265850,
+   "vertices": 306,
+   "edges": 594,
+   "polygons": 292,
+   "triangles": 604
+  },
+  {
+   "part": "Oil hood • pressed copper • rolled lip.003",
+   "link": "Femur.B.R",
+   "finish": 8,
+   "position": 266156,
+   "vertices": 580,
+   "edges": 1140,
+   "polygons": 564,
+   "triangles": 1152
+  },
+  {
+   "part": "Fastener cup.003",
+   "link": "Femur.B.R",
+   "finish": 7,
+   "position": 266736,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 88,
+   "triangles": 304
+  },
+  {
+   "part": "Cover tack.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 266896,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Oil hood • slit.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 266944,
+   "vertices": 756,
+   "edges": 1476,
+   "polygons": 726,
+   "triangles": 1500
+  },
+  {
+   "part": "Oil hood • raised lip.003",
+   "link": "Femur.B.R",
+   "finish": 8,
+   "position": 267700,
+   "vertices": 630,
+   "edges": 1230,
+   "polygons": 606,
+   "triangles": 1248
+  },
+  {
+   "part": "Hydraulic root.003",
+   "link": "Femur.B.R",
+   "finish": 13,
+   "position": 268330,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 26,
+   "triangles": 92
+  },
+  {
+   "part": "Hydraulic knuckle.003",
+   "link": "Femur.B.R",
+   "finish": 4,
+   "position": 268378,
+   "vertices": 36,
+   "edges": 54,
+   "polygons": 20,
+   "triangles": 68
+  },
+  {
+   "part": "Tie screw.003",
+   "link": "Femur.B.R",
+   "finish": 2,
+   "position": 268414,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Boot • central slide.003",
+   "link": "Tibia.B.R",
+   "finish": 2,
+   "position": 268426,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Forged boot fork.003",
+   "link": "Tibia.B.R",
+   "finish": 3,
+   "position": 268490,
+   "vertices": 456,
+   "edges": 888,
+   "polygons": 436,
+   "triangles": 904
+  },
+  {
+   "part": "Fork • oil line.003",
+   "link": "Tibia.B.R",
+   "finish": 2,
+   "position": 268946,
+   "vertices": 320,
+   "edges": 620,
+   "polygons": 304,
+   "triangles": 632
+  },
+  {
+   "part": "Fork fastener.003",
+   "link": "Tibia.B.R",
+   "finish": 4,
+   "position": 269266,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Forged toe link.003",
+   "link": "Tibia.B.R",
+   "finish": 13,
+   "position": 269338,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Fixed heel rod.003",
+   "link": "Tibia.B.R",
+   "finish": 4,
+   "position": 269346,
+   "vertices": 96,
+   "edges": 144,
+   "polygons": 52,
+   "triangles": 184
+  },
+  {
+   "part": "Spring sleeve.003",
+   "link": "Tibia.B.R",
+   "finish": 2,
+   "position": 269442,
+   "vertices": 384,
+   "edges": 704,
+   "polygons": 324,
+   "triangles": 760
+  },
+  {
+   "part": "Cuff rolled return.003",
+   "link": "Tibia.B.R",
+   "finish": 8,
+   "position": 269826,
+   "vertices": 1296,
+   "edges": 2592,
+   "polygons": 1296,
+   "triangles": 2592
+  },
+  {
+   "part": "Grease band.003",
+   "link": "Tibia.B.R",
+   "finish": 7,
+   "position": 271122,
+   "vertices": 288,
+   "edges": 576,
+   "polygons": 288,
+   "triangles": 576
+  },
+  {
+   "part": "Band clamp bolt.003",
+   "link": "Tibia.B.R",
+   "finish": 3,
+   "position": 271410,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Hock • arched shroud.003",
+   "link": "Tibia.B.R",
+   "finish": 3,
+   "position": 271458,
+   "vertices": 900,
+   "edges": 1750,
+   "polygons": 852,
+   "triangles": 1796
+  },
+  {
+   "part": "Turned hock hem.003",
+   "link": "Tibia.B.R",
+   "finish": 4,
+   "position": 272358,
+   "vertices": 500,
+   "edges": 980,
+   "polygons": 484,
+   "triangles": 992
+  },
+  {
+   "part": "Hock • side bead.003",
+   "link": "Tibia.B.R",
+   "finish": 2,
+   "position": 272858,
+   "vertices": 360,
+   "edges": 700,
+   "polygons": 344,
+   "triangles": 712
+  },
+  {
+   "part": "Cuff rivet.003",
+   "link": "Tibia.B.R",
+   "finish": 13,
+   "position": 273218,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Worn knee edge.003",
+   "link": "Tibia.B.R",
+   "finish": 13,
+   "position": 273266,
+   "vertices": 180,
+   "edges": 350,
+   "polygons": 172,
+   "triangles": 356
+  },
+  {
+   "part": "Tie rod • lower socket.003",
+   "link": "Tibia.B.R",
+   "finish": 13,
+   "position": 273446,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Tie rod • collar.003",
+   "link": "Tibia.B.R",
+   "finish": 3,
+   "position": 273510,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 26,
+   "triangles": 92
+  },
+  {
+   "part": "Tie rod • clamp.003",
+   "link": "Tibia.B.R",
+   "finish": 8,
+   "position": 273558,
+   "vertices": 12,
+   "edges": 18,
+   "polygons": 8,
+   "triangles": 20
+  },
+  {
+   "part": "Ankle ring.003",
+   "link": "Tibia.B.R",
+   "finish": 13,
+   "position": 273570,
+   "vertices": 180,
+   "edges": 324,
+   "polygons": 146,
+   "triangles": 356
+  },
+  {
+   "part": "Ankle locking wire.003",
+   "link": "Tibia.B.R",
+   "finish": 3,
+   "position": 273750,
+   "vertices": 324,
+   "edges": 648,
+   "polygons": 324,
+   "triangles": 648
+  },
+  {
+   "part": "Flexor B.R • Cylinder",
+   "link": "Flexor B.R.Barrel",
+   "finish": 2,
+   "position": 274074,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor B.R • Gland",
+   "link": "Flexor B.R.Barrel",
+   "finish": 8,
+   "position": 274138,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Flexor B.R • Eye",
+   "link": "Flexor B.R.Barrel",
+   "finish": 2,
+   "position": 274266,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Flexor B.R • Floating sleeve",
+   "link": "Flexor B.R.Sleeve",
+   "finish": 4,
+   "position": 274742,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor B.R • Sleeve packing",
+   "link": "Flexor B.R.Sleeve",
+   "finish": 8,
+   "position": 274806,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor B.R • Chromed rod",
+   "link": "Flexor B.R.Ram",
+   "finish": 4,
+   "position": 274870,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Flexor B.R • Pin",
+   "link": "Flexor B.R.Ram",
+   "finish": 2,
+   "position": 274934,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Heel • universal bearing.003",
+   "link": "Foot.B.R",
+   "finish": 2,
+   "position": 275410,
+   "vertices": 756,
+   "edges": 1476,
+   "polygons": 722,
+   "triangles": 1508
+  },
+  {
+   "part": "Ankle • bearing sleeve.003",
+   "link": "Foot.B.R",
+   "finish": 13,
+   "position": 276166,
+   "vertices": 180,
+   "edges": 324,
+   "polygons": 146,
+   "triangles": 356
+  },
+  {
+   "part": "Ankle lock.003",
+   "link": "Foot.B.R",
+   "finish": 3,
+   "position": 276346,
+   "vertices": 112,
+   "edges": 224,
+   "polygons": 112,
+   "triangles": 224
+  },
+  {
+   "part": "Grease seal.003",
+   "link": "Foot.B.R",
+   "finish": 2,
+   "position": 276458,
+   "vertices": 324,
+   "edges": 648,
+   "polygons": 324,
+   "triangles": 648
+  },
+  {
+   "part": "Ankle collar.003",
+   "link": "Foot.B.R",
+   "finish": 3,
+   "position": 276782,
+   "vertices": 20,
+   "edges": 30,
+   "polygons": 12,
+   "triangles": 36
+  },
+  {
+   "part": "Ankle key • head.003",
+   "link": "Foot.B.R",
+   "finish": 4,
+   "position": 276802,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Ankle key • slot.003",
+   "link": "Foot.B.R",
+   "finish": 1,
+   "position": 276866,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Ankle key • slot lip.003",
+   "link": "Foot.B.R",
+   "finish": 10,
+   "position": 276874,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Ankle thrust.003",
+   "link": "Foot.B.R",
+   "finish": 13,
+   "position": 276882,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Boot • bellows.006",
+   "link": "Foot.B.R",
+   "finish": 11,
+   "position": 276946,
+   "vertices": 720,
+   "edges": 1440,
+   "polygons": 720,
+   "triangles": 1440
+  },
+  {
+   "part": "Boot • bellows.007",
+   "link": "Foot.B.R",
+   "finish": 13,
+   "position": 277666,
+   "vertices": 720,
+   "edges": 1440,
+   "polygons": 720,
+   "triangles": 1440
+  },
+  {
+   "part": "Cast instep.003",
+   "link": "Foot.B.R",
+   "finish": 3,
+   "position": 278386,
+   "vertices": 384,
+   "edges": 720,
+   "polygons": 338,
+   "triangles": 764
+  },
+  {
+   "part": "Split shoe collar.003",
+   "link": "Foot.B.R",
+   "finish": 4,
+   "position": 278770,
+   "vertices": 528,
+   "edges": 1056,
+   "polygons": 528,
+   "triangles": 1056
+  },
+  {
+   "part": "Boot gasket.003",
+   "link": "Foot.B.R",
+   "finish": 1,
+   "position": 279298,
+   "vertices": 440,
+   "edges": 880,
+   "polygons": 440,
+   "triangles": 880
+  },
+  {
+   "part": "Grease cap.003",
+   "link": "Foot.B.R",
+   "finish": 2,
+   "position": 279738,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 108,
+   "triangles": 360
+  },
+  {
+   "part": "Instep studs.003",
+   "link": "Foot.B.R",
+   "finish": 4,
+   "position": 279930,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "Thrust shoe • brake block.003",
+   "link": "Foot.B.R",
+   "finish": 2,
+   "position": 280002,
+   "vertices": 368,
+   "edges": 720,
+   "polygons": 356,
+   "triangles": 728
+  },
+  {
+   "part": "Hob • ground lug.003",
+   "link": "Foot.B.R",
+   "finish": 13,
+   "position": 280370,
+   "vertices": 80,
+   "edges": 120,
+   "polygons": 60,
+   "triangles": 120
+  },
+  {
+   "part": "Foot • drawn cap.003",
+   "link": "Foot.B.R",
+   "finish": 3,
+   "position": 280450,
+   "vertices": 1242,
+   "edges": 2430,
+   "polygons": 1192,
+   "triangles": 2476
+  },
+  {
+   "part": "Toe slot.003",
+   "link": "Foot.B.R",
+   "finish": 2,
+   "position": 281692,
+   "vertices": 840,
+   "edges": 1640,
+   "polygons": 808,
+   "triangles": 1664
+  },
+  {
+   "part": "Toe impression.003",
+   "link": "Foot.B.R",
+   "finish": 4,
+   "position": 282532,
+   "vertices": 840,
+   "edges": 1640,
+   "polygons": 808,
+   "triangles": 1664
+  },
+  {
+   "part": "Tread • polished seam.003",
+   "link": "Foot.B.R",
+   "finish": 4,
+   "position": 283372,
+   "vertices": 260,
+   "edges": 500,
+   "polygons": 244,
+   "triangles": 512
+  },
+  {
+   "part": "Toe nail.003",
+   "link": "Foot.B.R",
+   "finish": 2,
+   "position": 283632,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Scuff guard.003",
+   "link": "Foot.B.R",
+   "finish": 13,
+   "position": 283656,
+   "vertices": 420,
+   "edges": 756,
+   "polygons": 340,
+   "triangles": 832
+  },
+  {
+   "part": "Heel boss.003",
+   "link": "Foot.B.R",
+   "finish": 3,
+   "position": 284076,
+   "vertices": 144,
+   "edges": 264,
+   "polygons": 122,
+   "triangles": 284
+  },
+  {
+   "part": "Heel • replaceable tread.003",
+   "link": "Foot.B.R",
+   "finish": 2,
+   "position": 284220,
+   "vertices": 8,
+   "edges": 12,
+   "polygons": 6,
+   "triangles": 12
+  },
+  {
+   "part": "Heel • tread seal.003",
+   "link": "Foot.B.R",
+   "finish": 4,
+   "position": 284228,
+   "vertices": 320,
+   "edges": 640,
+   "polygons": 320,
+   "triangles": 640
+  },
+  {
+   "part": "Saddle",
+   "link": "Hull",
+   "finish": 7,
+   "position": 284548,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Saddle cheek",
+   "link": "Hull",
+   "finish": 6,
+   "position": 284564,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Winch axle",
+   "link": "Hull",
+   "finish": 2,
+   "position": 284580,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Axle cap",
+   "link": "Hull",
+   "finish": 3,
+   "position": 284644,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 36,
+   "triangles": 120
+  },
+  {
+   "part": "Winch bolt",
+   "link": "Hull",
+   "finish": 9,
+   "position": 284708,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Upper chord",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 284732,
+   "vertices": 112,
+   "edges": 168,
+   "polygons": 84,
+   "triangles": 168
+  },
+  {
+   "part": "Lower chord",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 284844,
+   "vertices": 112,
+   "edges": 168,
+   "polygons": 84,
+   "triangles": 168
+  },
+  {
+   "part": "Warren web",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 284956,
+   "vertices": 112,
+   "edges": 168,
+   "polygons": 84,
+   "triangles": 168
+  },
+  {
+   "part": "Transverse tie",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 285068,
+   "vertices": 224,
+   "edges": 336,
+   "polygons": 126,
+   "triangles": 420
+  },
+  {
+   "part": "Transverse tie.001",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 285292,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 108,
+   "triangles": 360
+  },
+  {
+   "part": "Upright",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 285484,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 36,
+   "triangles": 72
+  },
+  {
+   "part": "Pin washer",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 285532,
+   "vertices": 480,
+   "edges": 720,
+   "polygons": 280,
+   "triangles": 880
+  },
+  {
+   "part": "Truss pivots",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 286012,
+   "vertices": 240,
+   "edges": 360,
+   "polygons": 160,
+   "triangles": 400
+  },
+  {
+   "part": "Pulley 1 • socket",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 286252,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 100,
+   "triangles": 376
+  },
+  {
+   "part": "Pulley 1 • insert",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 286444,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 84,
+   "triangles": 312
+  },
+  {
+   "part": "Pulley 1 • turned edge",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 286604,
+   "vertices": 960,
+   "edges": 1920,
+   "polygons": 960,
+   "triangles": 1920
+  },
+  {
+   "part": "Pulley axle",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 287564,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Pulley 2 • socket",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 287588,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 100,
+   "triangles": 376
+  },
+  {
+   "part": "Pulley 2 • insert",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 287780,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 84,
+   "triangles": 312
+  },
+  {
+   "part": "Pulley 2 • turned edge",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 287940,
+   "vertices": 960,
+   "edges": 1920,
+   "polygons": 960,
+   "triangles": 1920
+  },
+  {
+   "part": "Pulley axle.001",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 288900,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Pulley 3 • socket",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 288924,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 100,
+   "triangles": 376
+  },
+  {
+   "part": "Pulley 3 • insert",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 289116,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 84,
+   "triangles": 312
+  },
+  {
+   "part": "Pulley 3 • turned edge",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 289276,
+   "vertices": 960,
+   "edges": 1920,
+   "polygons": 960,
+   "triangles": 1920
+  },
+  {
+   "part": "Pulley axle.002",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 290236,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Pulley 4 • socket",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 290260,
+   "vertices": 192,
+   "edges": 288,
+   "polygons": 100,
+   "triangles": 376
+  },
+  {
+   "part": "Pulley 4 • insert",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 290452,
+   "vertices": 160,
+   "edges": 240,
+   "polygons": 84,
+   "triangles": 312
+  },
+  {
+   "part": "Pulley 4 • turned edge",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 290612,
+   "vertices": 960,
+   "edges": 1920,
+   "polygons": 960,
+   "triangles": 1920
+  },
+  {
+   "part": "Pulley axle.003",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 291572,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Lift L • Cylinder",
+   "link": "Lift L.Barrel",
+   "finish": 7,
+   "position": 291596,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Lift L • Gland",
+   "link": "Lift L.Barrel",
+   "finish": 3,
+   "position": 291660,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Lift L • Eye",
+   "link": "Lift L.Barrel",
+   "finish": 7,
+   "position": 291788,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Lift L • Chromed rod",
+   "link": "Lift L.Ram",
+   "finish": 4,
+   "position": 292264,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Lift L • Pin",
+   "link": "Lift L.Ram",
+   "finish": 7,
+   "position": 292328,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Lift R • Cylinder",
+   "link": "Lift R.Barrel",
+   "finish": 7,
+   "position": 292804,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Lift R • Gland",
+   "link": "Lift R.Barrel",
+   "finish": 3,
+   "position": 292868,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Lift R • Eye",
+   "link": "Lift R.Barrel",
+   "finish": 7,
+   "position": 292996,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Lift R • Chromed rod",
+   "link": "Lift R.Ram",
+   "finish": 4,
+   "position": 293472,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Lift R • Pin",
+   "link": "Lift R.Ram",
+   "finish": 7,
+   "position": 293536,
+   "vertices": 476,
+   "edges": 924,
+   "polygons": 450,
+   "triangles": 948
+  },
+  {
+   "part": "Crest axle",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 294012,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Hook roller",
+   "link": "Derrick",
+   "finish": 10,
+   "position": 294076,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 34,
+   "triangles": 124
+  },
+  {
+   "part": "Hoist drum",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 294140,
+   "vertices": 560,
+   "edges": 1120,
+   "polygons": 560,
+   "triangles": 1120
+  },
+  {
+   "part": "Drum brake",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 294700,
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768
+  },
+  {
+   "part": "Drum shoe",
+   "link": "Derrick",
+   "finish": 8,
+   "position": 295084,
+   "vertices": 880,
+   "edges": 1760,
+   "polygons": 880,
+   "triangles": 1760
+  },
+  {
+   "part": "Three winds • wire rope",
+   "link": "Derrick",
+   "finish": 13,
+   "position": 295964,
+   "vertices": 1908,
+   "edges": 3798,
+   "polygons": 1894,
+   "triangles": 3808
+  },
+  {
+   "part": "Restrained steel stay",
+   "link": "Derrick",
+   "finish": 13,
+   "position": 297872,
+   "vertices": 770,
+   "edges": 1518,
+   "polygons": 752,
+   "triangles": 1532
+  },
+  {
+   "part": "Stay • bright edge",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 298642,
+   "vertices": 560,
+   "edges": 1104,
+   "polygons": 548,
+   "triangles": 1112
+  },
+  {
+   "part": "Rope sheave",
+   "link": "Derrick",
+   "finish": 7,
+   "position": 299202,
+   "vertices": 1872,
+   "edges": 3744,
+   "polygons": 1872,
+   "triangles": 3744
+  },
+  {
+   "part": "Sheave • wear rim",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 301074,
+   "vertices": 2816,
+   "edges": 5632,
+   "polygons": 2816,
+   "triangles": 5632
+  },
+  {
+   "part": "Rope thimble",
+   "link": "Derrick",
+   "finish": 8,
+   "position": 303890,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 36,
+   "triangles": 120
+  },
+  {
+   "part": "Nose saddle",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 303954,
+   "vertices": 112,
+   "edges": 168,
+   "polygons": 60,
+   "triangles": 216
+  },
+  {
+   "part": "Saddle screw",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 304066,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Clevis bush",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 304090,
+   "vertices": 192,
+   "edges": 384,
+   "polygons": 192,
+   "triangles": 384
+  },
+  {
+   "part": "Bearing ring",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 304282,
+   "vertices": 792,
+   "edges": 1584,
+   "polygons": 792,
+   "triangles": 1584
+  },
+  {
+   "part": "Crest keeper",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 305074,
+   "vertices": 40,
+   "edges": 60,
+   "polygons": 24,
+   "triangles": 72
+  },
+  {
+   "part": "Crest • rolled guard",
+   "link": "Derrick",
+   "finish": 8,
+   "position": 305114,
+   "vertices": 100,
+   "edges": 180,
+   "polygons": 84,
+   "triangles": 192
+  },
+  {
+   "part": "Crest rivet • seat",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 305214,
+   "vertices": 216,
+   "edges": 324,
+   "polygons": 120,
+   "triangles": 408
+  },
+  {
+   "part": "Crest rivet",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 305430,
+   "vertices": 72,
+   "edges": 108,
+   "polygons": 48,
+   "triangles": 120
+  },
+  {
+   "part": "End bracket",
+   "link": "Derrick",
+   "finish": 13,
+   "position": 305502,
+   "vertices": 32,
+   "edges": 48,
+   "polygons": 20,
+   "triangles": 56
+  },
+  {
+   "part": "Visible edge of end casting",
+   "link": "Derrick",
+   "finish": 8,
+   "position": 305534,
+   "vertices": 80,
+   "edges": 140,
+   "polygons": 64,
+   "triangles": 152
+  },
+  {
+   "part": "Tie bolt • washers",
+   "link": "Derrick",
+   "finish": 1,
+   "position": 305614,
+   "vertices": 64,
+   "edges": 96,
+   "polygons": 36,
+   "triangles": 120
+  },
+  {
+   "part": "Tie bolt",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 305678,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Lift • welded pad",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 305702,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Lift • transverse gudgeon",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 305718,
+   "vertices": 144,
+   "edges": 216,
+   "polygons": 76,
+   "triangles": 280
+  },
+  {
+   "part": "Lift • outer ring",
+   "link": "Derrick",
+   "finish": 8,
+   "position": 305862,
+   "vertices": 612,
+   "edges": 1224,
+   "polygons": 612,
+   "triangles": 1224
+  },
+  {
+   "part": "Lift • locking boss",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 306474,
+   "vertices": 128,
+   "edges": 192,
+   "polygons": 68,
+   "triangles": 248
+  },
+  {
+   "part": "Lift • ram screw",
+   "link": "Derrick",
+   "finish": 8,
+   "position": 306602,
+   "vertices": 24,
+   "edges": 36,
+   "polygons": 16,
+   "triangles": 40
+  },
+  {
+   "part": "Lift • pillow bolt",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 306626,
+   "vertices": 48,
+   "edges": 72,
+   "polygons": 32,
+   "triangles": 80
+  },
+  {
+   "part": "Dark web in rolled channel",
+   "link": "Derrick",
+   "finish": 2,
+   "position": 306674,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Hoist channel • front edge",
+   "link": "Derrick",
+   "finish": 3,
+   "position": 306690,
+   "vertices": 16,
+   "edges": 24,
+   "polygons": 12,
+   "triangles": 24
+  },
+  {
+   "part": "Flush channel rivet",
+   "link": "Derrick",
+   "finish": 4,
+   "position": 306706,
+   "vertices": 240,
+   "edges": 360,
+   "polygons": 140,
+   "triangles": 440
+  }
+ ]
+}

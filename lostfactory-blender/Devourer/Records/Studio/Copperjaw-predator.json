@@ -1,0 +1,27 @@
+{
+  "unit": "Copperjaw",
+  "pose": "predator",
+  "master_sha256": "118c8f2e069a0e0d46629bd5d042336ef98bc0daea3d13db2e7c165d3e05c10f",
+  "frame": 173,
+  "azimuth": 67,
+  "elevation": 8,
+  "camera_position": [
+    10.090978622436523,
+    -4.081740379333496,
+    4.447148323059082
+  ],
+  "focal_mm": 41,
+  "feet": {
+    "Foot.F.L": 0.0,
+    "Foot.F.R": 0.0,
+    "Foot.B.L": 0.0,
+    "Foot.B.R": 0.0
+  },
+  "lamp": [
+    0.6911683058339633,
+    0.2627264638307819
+  ],
+  "samples": 100,
+  "width": 2560,
+  "rgba_sha256": "981e1cf1947d58d9a7856049bdf1d8109e6ded42c44a641a47e89114025ee7c5"
+}

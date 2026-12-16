@@ -42,7 +42,41 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
 
 </details>
 
+<details>
+<summary><h2>Devourer and Copperjaw | Удильщик-пожиратель и Удильщик-медночелюст</h2></summary>
+
+<p>
+  <a href="lostfactory-blender/gallery/Lost-Factory-Devourer-Reveal.png"><img src="lostfactory-blender/gallery/Lost-Factory-Devourer-Reveal.png" alt="Devourer reveal" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Lost-Factory-Copperjaw-Reveal.png"><img src="lostfactory-blender/gallery/Lost-Factory-Copperjaw-Reveal.png" alt="Copperjaw reveal" width="49%"></a>
+</p>
+
+Each Factory town chooses one tier VII line. The Serpentarium trains Couatls and Crimson Couatls. The Gantry builds Devourers and upgrades them to Copperjaws. Both can carry a swallowed stack as they move.
+
+[![Devourer and Copperjaw creature cards](lostfactory-blender/gallery/Devourer-Comparison.png)](lostfactory-blender/gallery/Devourer-Comparison.png)
+
+### In game
+
+**English**
+
+<p>
+  <a href="lostfactory-blender/gallery/Devourer-EN.png"><img src="lostfactory-blender/gallery/Devourer-EN.png" alt="Devourer in VCMI, English" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Copperjaw-EN.png"><img src="lostfactory-blender/gallery/Copperjaw-EN.png" alt="Copperjaw in VCMI, English" width="49%"></a>
+</p>
+
+**Russian**
+
+<p>
+  <a href="lostfactory-blender/gallery/Devourer-RU.png"><img src="lostfactory-blender/gallery/Devourer-RU.png" alt="Devourer in VCMI, Russian" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Copperjaw-RU.png"><img src="lostfactory-blender/gallery/Copperjaw-RU.png" alt="Copperjaw in VCMI, Russian" width="49%"></a>
+</p>
+
+<p>
+  <a href="lostfactory-blender/gallery/Devourer-Devour.gif"><img src="lostfactory-blender/gallery/Devourer-Devour.gif" alt="A Devourer swallows a stack of Fire Elementals, passes a turn and releases them" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Copperjaw-Devour.gif"><img src="lostfactory-blender/gallery/Copperjaw-Devour.gif" alt="A Copperjaw swallows Fire Elementals, walks with them and releases them beside its new position" width="49%"></a>
+</p>
+
+</details>
+
 ## Roadmap
 
-- **Devourer → Copperjaw.** Factory’s alternate tier VII.
 - **Technomages.** A possible final addition.

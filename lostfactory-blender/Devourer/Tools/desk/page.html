@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; connect-src 'none'; base-uri 'none'">
+<meta name="color-scheme" content="dark">
+<title>Devourer &amp; Copperjaw · RusMermaid</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<svg aria-hidden="true" id="symbols">
+<defs>
+<path id="pinion" fill-rule="evenodd" d="M24 2h8l1 5 5 2 4-3 6 6-3 4 2 5 6 1v9l-6 1-2 5 3 4-6 6-4-3-5 2-1 6h-8l-1-6-5-2-4 3-6-6 3-4-2-5-6-1v-9l6-1 2-5-3-4 6-6 4 3 5-2Zm4 8a17 17 0 1 0 .1 0Z"/>
+<symbol id="crest" viewBox="0 0 56 56">
+ <use href="#pinion" fill="currentColor"/>
+ <circle cx="28" cy="27" r="15" stroke="currentColor" opacity=".6" fill="none"/>
+ <path d="M21 21h14l-2-3h-2v-3h-6v3h-2Zm0 13h14l-2 3H23Zm2-11-1 9m11-9 1 9" fill="currentColor" stroke="currentColor" stroke-width="1.6"/>
+ <path d="M28 22q6 6 0 10-6-3 0-10" fill="#ffb359"/>
+</symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M5 5h2v14H5zM19 4 8 12l11 8z"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M17 5h2v14h-2zM5 4l11 8L5 20z"/></symbol>
+<symbol id="start" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M11 3h2v10l4-4 1.6 1.6L12 17l-6.6-6.4L7 9l4 4zM3 16h2v3h14v-3h2v5H3z"/></symbol>
+<symbol id="audio" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Z"/><path d="M15 8q4 4 0 8m3-11q7 7 0 14" stroke="currentColor" stroke-width="1.8" fill="none"/></symbol>
+<symbol id="stop" viewBox="0 0 24 24"><path d="M5 5h14v14H5z"/></symbol>
+<symbol id="turn" viewBox="0 0 24 24"><path d="M2 21V5l8 16Zm20 0V5l-8 16Zm-11 0h2V3h-2z"/></symbol>
+<symbol id="edge" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3 19V9h3V6h5V3h4v3h3v3h3v10h-4v3H7v-3zm2-2h4v3h6v-3h4v-6h-3V8h-3V5h-.3v3H8v3H5z"/></symbol>
+</defs>
+</svg>
+<header>
+<div class="seal"><svg><use href="#crest"/></svg><div>RusMermaid<span data-k="series">Factory 7B</span></div></div>
+<div class="tools"><span id="version"></span><button id="en" lang="en" aria-label="English">EN</button><button id="ru" lang="ru" aria-label="Русский">RU</button></div>
+</header>
+<main>
+<section class="heading"><h1>Devourer <i>&amp;</i> Copperjaw</h1><p id="subtitle"></p></section>
+<nav id="tabs" aria-label="Views"></nav>
+<section id="bench">
+<div id="viewer">
+  <div class="topline">
+    <select id="target"></select><select id="clip"></select>
+    <div id="toggles">
+      <button id="flip" aria-pressed="false"><svg><use href="#turn"/></svg></button>
+      <button id="outline" aria-pressed="false"><svg><use href="#edge"/></svg></button>
+      <select id="owner"></select>
+    </div>
+  </div>
+  <div id="bezel"><div id="aperture"><canvas aria-label="DEF" id="screen" width="416" height="180"></canvas></div></div>
+  <div class="settings">
+    <div id="zoom"><span data-k="scale"></span><button id="fit" data-k="fit"></button><button id="one">1×</button><button id="two">2×</button><button id="three">3×</button><button id="four">4×</button></div>
+    <select id="ground"></select>
+  </div>
+  <div class="transport">
+    <button id="back"><svg><use href="#prev"/></svg></button>
+    <button id="play"><svg><use id="playIcon" href="#pause"/></svg></button>
+    <button id="step"><svg><use href="#next"/></svg></button>
+    <input id="scrub" type="range" min="0" max="1" value="0" step="1">
+    <output id="position" for="scrub"></output>
+    <select id="rate"></select>
+  </div>
+  <div class="plates"><p id="note"></p><span id="clock"></span></div>
+</div>
+<aside>
+  <h2 data-k="roster"></h2>
+  <div id="profiles"></div><div id="statistics"></div>
+  <div id="details"><div id="crests"></div><p id="description"></p></div>
+  <div id="listen">
+    <h2 data-k="foley"></h2>
+    <div class="row"><button id="listenBtn"><svg><use id="audioIcon" href="#audio"/></svg></button>
+    <select id="sounds"></select><button id="wav"><svg><use href="#save"/></svg></button></div>
+    <div id="wave"><canvas id="signal" width="640" height="72"></canvas><div id="needle"></div></div>
+    <div id="sample"></div>
+  </div>
+</aside>
+</section>
+<details id="metal">
+<summary id="sampleTitle"></summary>
+<div id="sampleTools"><select id="sampleWho"></select><button id="sampleBack">‹</button><span id="sampleFrame"></span><button id="sampleStep">›</button><button id="showAll"></button><button id="showYellow"></button><button id="showCopper"></button></div>
+<div id="sampleWell">
+ <div id="sampleSheet"><div id="sampleImage"><canvas id="sampleCanvas" tabindex="0"></canvas><span id="sampleCursor" hidden></span></div></div>
+ <div id="probePanel">
+  <div id="swatchResult"><span id="sampleBlock"></span><div><output id="sampleRGB"></output><div id="sampleMeta"></div><div id="sampleAt"></div></div></div>
+  <p id="sampleHelp"></p>
+  <div id="yellowTitle" class="swatchTitle"></div>
+  <div id="goldList" class="swatches"></div>
+  <div id="bronzeTitle" class="swatchTitle"></div>
+  <div id="copperList" class="swatches"></div>
+  <p id="sampleNote"></p>
+ </div>
+</div>
+</details>
+<section id="export"><h2 data-k="assets"></h2><div id="sources"></div></section>
+<details id="manual"><summary data-k="guide"></summary><div id="hints"></div></details>
+<footer><span data-k="credit"></span><span>RusMermaid &nbsp; ◆ &nbsp; 7B</span></footer>
+</main>
+<noscript>Enable JavaScript to inspect the embedded sprites offline. Для просмотра нужен JavaScript.</noscript>
+<script id="payload" type="application/json">@@PACK@@</script>
+<script>@@READER@@</script>
+<script>@@ASSAY@@</script>
+<script>@@LOGIC@@</script>
+</body></html>

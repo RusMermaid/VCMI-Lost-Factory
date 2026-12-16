@@ -1,0 +1,434 @@
+{
+ "Gantry": [
+  [
+   0.0,
+   "Escalator lug 01"
+  ],
+  [
+   0.07425,
+   "Index pinion starts"
+  ],
+  [
+   0.3855,
+   "Drawer opens"
+  ],
+  [
+   0.5,
+   "Escalator lug 02"
+  ],
+  [
+   0.54732,
+   "Expansion 3 starboard"
+  ],
+  [
+   0.95268,
+   "Expansion 3 port"
+  ],
+  [
+   1.0,
+   "Escalator lug 03"
+  ],
+  [
+   1.125,
+   "Relief horn"
+  ],
+  [
+   1.125,
+   "Winding engine dead centre"
+  ],
+  [
+   1.5,
+   "Escalator lug 04"
+  ],
+  [
+   1.941,
+   "Rack seats"
+  ],
+  [
+   2.0,
+   "Escalator lug 05"
+  ],
+  [
+   2.04732,
+   "Expansion 1 starboard"
+  ],
+  [
+   2.45268,
+   "Expansion 1 port"
+  ],
+  [
+   2.496,
+   "Drawer returns"
+  ],
+  [
+   2.5,
+   "Escalator lug 06"
+  ],
+  [
+   2.6319,
+   "Storage shutters open"
+  ],
+  [
+   3.0,
+   "Escalator lug 07"
+  ],
+  [
+   3.375,
+   "Winding engine dead centre"
+  ],
+  [
+   3.5,
+   "Escalator lug 08"
+  ],
+  [
+   3.54732,
+   "Expansion 2 starboard"
+  ],
+  [
+   3.70973,
+   "Carrier meets the stripping comb"
+  ],
+  [
+   3.95268,
+   "Expansion 2 port"
+  ],
+  [
+   4.0,
+   "Escalator lug 09"
+  ],
+  [
+   4.0795,
+   "Lantern seated inside"
+  ],
+  [
+   4.42305,
+   "Shutters strike the stops"
+  ],
+  [
+   4.5,
+   "Escalator lug 01"
+  ],
+  [
+   4.57425,
+   "Index pinion starts"
+  ],
+  [
+   4.8855,
+   "Drawer opens"
+  ],
+  [
+   5.0,
+   "Escalator lug 02"
+  ],
+  [
+   5.04732,
+   "Expansion 3 starboard"
+  ],
+  [
+   5.45268,
+   "Expansion 3 port"
+  ],
+  [
+   5.5,
+   "Escalator lug 03"
+  ],
+  [
+   5.625,
+   "Relief horn"
+  ],
+  [
+   5.625,
+   "Winding engine dead centre"
+  ],
+  [
+   6.0,
+   "Escalator lug 04"
+  ],
+  [
+   6.441,
+   "Rack seats"
+  ],
+  [
+   6.5,
+   "Escalator lug 05"
+  ],
+  [
+   6.54732,
+   "Expansion 1 starboard"
+  ],
+  [
+   6.95268,
+   "Expansion 1 port"
+  ],
+  [
+   6.996,
+   "Drawer returns"
+  ],
+  [
+   7.0,
+   "Escalator lug 06"
+  ],
+  [
+   7.1319,
+   "Storage shutters open"
+  ],
+  [
+   7.5,
+   "Escalator lug 07"
+  ],
+  [
+   7.875,
+   "Winding engine dead centre"
+  ],
+  [
+   8.0,
+   "Escalator lug 08"
+  ],
+  [
+   8.04732,
+   "Expansion 2 starboard"
+  ],
+  [
+   8.20973,
+   "Carrier meets the stripping comb"
+  ],
+  [
+   8.45268,
+   "Expansion 2 port"
+  ],
+  [
+   8.5,
+   "Escalator lug 09"
+  ],
+  [
+   8.5795,
+   "Lantern seated inside"
+  ],
+  [
+   8.92305,
+   "Shutters strike the stops"
+  ]
+ ],
+ "Gantry-Up": [
+  [
+   0.011,
+   "Escalator lug 01"
+  ],
+  [
+   0.08525,
+   "Index pinion starts"
+  ],
+  [
+   0.3965,
+   "Drawer opens"
+  ],
+  [
+   0.511,
+   "Escalator lug 02"
+  ],
+  [
+   0.55832,
+   "Expansion 3 starboard"
+  ],
+  [
+   0.96368,
+   "Expansion 3 port"
+  ],
+  [
+   1.011,
+   "Escalator lug 03"
+  ],
+  [
+   1.136,
+   "Relief horn"
+  ],
+  [
+   1.136,
+   "Winding engine dead centre"
+  ],
+  [
+   1.511,
+   "Escalator lug 04"
+  ],
+  [
+   1.952,
+   "Rack seats"
+  ],
+  [
+   2.011,
+   "Escalator lug 05"
+  ],
+  [
+   2.05832,
+   "Expansion 1 starboard"
+  ],
+  [
+   2.46368,
+   "Expansion 1 port"
+  ],
+  [
+   2.507,
+   "Drawer returns"
+  ],
+  [
+   2.511,
+   "Escalator lug 06"
+  ],
+  [
+   2.6429,
+   "Storage shutters open"
+  ],
+  [
+   3.011,
+   "Escalator lug 07"
+  ],
+  [
+   3.386,
+   "Winding engine dead centre"
+  ],
+  [
+   3.511,
+   "Escalator lug 08"
+  ],
+  [
+   3.55832,
+   "Expansion 2 starboard"
+  ],
+  [
+   3.72073,
+   "Carrier meets the stripping comb"
+  ],
+  [
+   3.96368,
+   "Expansion 2 port"
+  ],
+  [
+   4.011,
+   "Escalator lug 09"
+  ],
+  [
+   4.0905,
+   "Lantern seated inside"
+  ],
+  [
+   4.43405,
+   "Shutters strike the stops"
+  ],
+  [
+   4.511,
+   "Escalator lug 01"
+  ],
+  [
+   4.58525,
+   "Index pinion starts"
+  ],
+  [
+   4.8965,
+   "Drawer opens"
+  ],
+  [
+   5.011,
+   "Escalator lug 02"
+  ],
+  [
+   5.05832,
+   "Expansion 3 starboard"
+  ],
+  [
+   5.46368,
+   "Expansion 3 port"
+  ],
+  [
+   5.511,
+   "Escalator lug 03"
+  ],
+  [
+   5.636,
+   "Relief horn"
+  ],
+  [
+   5.636,
+   "Winding engine dead centre"
+  ],
+  [
+   6.011,
+   "Escalator lug 04"
+  ],
+  [
+   6.452,
+   "Rack seats"
+  ],
+  [
+   6.511,
+   "Escalator lug 05"
+  ],
+  [
+   6.55832,
+   "Expansion 1 starboard"
+  ],
+  [
+   6.96368,
+   "Expansion 1 port"
+  ],
+  [
+   7.007,
+   "Drawer returns"
+  ],
+  [
+   7.011,
+   "Escalator lug 06"
+  ],
+  [
+   7.1429,
+   "Storage shutters open"
+  ],
+  [
+   7.511,
+   "Escalator lug 07"
+  ],
+  [
+   7.886,
+   "Winding engine dead centre"
+  ],
+  [
+   8.011,
+   "Escalator lug 08"
+  ],
+  [
+   8.05832,
+   "Expansion 2 starboard"
+  ],
+  [
+   8.22073,
+   "Carrier meets the stripping comb"
+  ],
+  [
+   8.46368,
+   "Expansion 2 port"
+  ],
+  [
+   8.511,
+   "Escalator lug 09"
+  ],
+  [
+   8.5905,
+   "Lantern seated inside"
+  ],
+  [
+   8.93405,
+   "Shutters strike the stops"
+  ]
+ ],
+ "master": {
+  "seconds": 9.0,
+  "frequency": 48000,
+  "channels": 2,
+  "bitDepth": 16,
+  "rms": -17.045,
+  "peak": -1.593,
+  "truePeak": -1.587,
+  "correlation": 0.44423,
+  "cutStep": 0.023871,
+  "sha256": "f3f80d175361f044335e912df4854b9a70a212800fa22fc89ee18252e03d1f1b"
+ }
+}

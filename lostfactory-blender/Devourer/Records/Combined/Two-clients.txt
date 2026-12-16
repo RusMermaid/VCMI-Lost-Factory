@@ -1,0 +1,193 @@
+VCMI 1.8.0 • 4255aa3 • Linux loopback / two clients
+host 27add7543a0b818653dd5cd449d97e329c62c558f14d18bba15801c559c79713
+guest 0ccb86646102558cb66af234a82e5fb64b61a9bc792df41847d6af5f33967f91
+console_sha256 773c8d5a2cbb1054b7306506206ce2da13a04e57acbff43a9e8a8a6961403561
+packetSequence_sha256 99c2f9fa6cd8ec2dbd381b14db306aff249d78bba607a39769396e2129cbda94
+MATCH  72 server orders. Both clients have 100 console messages and 375 selected packet names in the same order.
+LOG    Physical lines and times from the host. ORDER and CONSOLE come from VCMI. Stack samples require the test observer.
+The log has no observer samples for rolls or stack identity. Check the commands, packets and console below.
+ 46147  13:49:36.002  ROUND START
+ 46398  13:49:43.519  CONSOLE Next round begins.
+ 46579  13:50:00.640  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 46632  13:50:00.677  CONSOLE The Sapper Gliders take a defensive stance,
+ 46779  13:50:03.615  ORDER side '0', stackNumber '0', actionType '5', actionSubtype '-1', target {9,}
+ 47018  13:50:11.854  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 47070  13:50:11.870  CONSOLE The Gliders take a defensive stance,
+ 47222  13:50:12.733  ORDER side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 47274  13:50:12.740  CONSOLE The Devourers take a defensive stance,
+ 47296  13:50:15.207  ORDER side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}
+ 47344  13:50:15.209  CONSOLE The Fire Elementals take a defensive stance,
+ 47362  13:50:16.198  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 47387  13:50:16.199  ROUND START
+ 47415  13:50:16.202  CONSOLE The Zombies take a defensive stance,
+ 47425  13:50:16.207  CONSOLE Next round begins.
+ 47568  13:50:18.686  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 47620  13:50:18.700  CONSOLE The Sapper Gliders take a defensive stance,
+ 47781  13:50:21.598  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {32,49,}
+ 47887  13:50:25.716  CONSOLE The Copperjaws do 255 damage to the Fire Elementals.
+ 47888  13:50:25.716  CONSOLE 7 Fire Elementals perish.
+ 47914  13:50:26.714  CONSOLE The Fire Elementals do 185 damage to the Copperjaws.
+ 48073  13:50:38.364  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 48125  13:50:38.377  CONSOLE The Gliders take a defensive stance,
+ 48277  13:50:39.197  ORDER side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 48329  13:50:39.202  CONSOLE The Devourers take a defensive stance,
+ 48351  13:50:41.301  ORDER side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}
+ 48399  13:50:41.313  CONSOLE The Fire Elementals take a defensive stance,
+ 48417  13:50:42.245  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 48441  13:50:42.246  ROUND START
+ 48470  13:50:42.251  CONSOLE The Zombies take a defensive stance,
+ 48481  13:50:42.269  CONSOLE Next round begins.
+ 48624  13:50:44.909  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 48676  13:50:44.919  CONSOLE The Sapper Gliders take a defensive stance,
+ 48824  13:50:47.566  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {32,49,}
+ 48884  13:50:48.341  CONSOLE The Copperjaws do 272 damage to the Fire Elementals.
+ 48885  13:50:48.341  CONSOLE 8 Fire Elementals perish.
+ 48905  13:50:49.246  CONSOLE The Fire Elementals do 153 damage to the Copperjaws.
+ 48906  13:50:49.247  CONSOLE One Copperjaw perishes.
+ 49057  13:50:53.565  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 49109  13:50:53.580  CONSOLE The Gliders take a defensive stance,
+ 49261  13:50:54.416  ORDER side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 49313  13:50:54.419  CONSOLE The Devourers take a defensive stance,
+ 49335  13:50:56.854  ORDER side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}
+ 49383  13:50:56.865  CONSOLE The Fire Elementals take a defensive stance,
+ 49402  13:50:57.815  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 49427  13:50:57.817  ROUND START
+ 49455  13:50:57.832  CONSOLE The Zombies take a defensive stance,
+ 49465  13:50:57.834  CONSOLE Next round begins.
+ 49608  13:51:00.259  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 49660  13:51:00.276  CONSOLE The Sapper Gliders take a defensive stance,
+ 49809  13:51:02.942  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {32,49,}
+ 49869  13:51:03.695  CONSOLE The Copperjaws do 203 damage to the Fire Elementals.
+ 49870  13:51:03.695  CONSOLE 5 Fire Elementals perish.
+ 49888  13:51:04.606  CONSOLE The Fire Elementals do 143 damage to the Copperjaws.
+ 50039  13:51:11.453  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 50091  13:51:11.459  CONSOLE The Gliders take a defensive stance,
+ 50244  13:51:12.317  ORDER side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 50296  13:51:12.332  CONSOLE The Devourers take a defensive stance,
+ 50318  13:51:14.823  ORDER side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}
+ 50366  13:51:14.844  CONSOLE The Fire Elementals take a defensive stance,
+ 50384  13:51:15.749  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 50409  13:51:15.749  ROUND START
+ 50437  13:51:15.752  CONSOLE The Zombies take a defensive stance,
+ 50447  13:51:15.753  CONSOLE Next round begins.
+ 50590  13:51:18.110  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 50642  13:51:18.117  CONSOLE The Sapper Gliders take a defensive stance,
+ 50790  13:51:20.880  ORDER side '0', stackNumber '0', actionType '8', actionSubtype '-1', target {32,49,}
+ 50895  13:51:20.898  CONSOLE The Copperjaws casts Devour
+ 50934  13:51:20.899  CONSOLE Devour holds Fire Elementals inside Copperjaws for two turns.
+ 51131  13:51:43.537  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 51183  13:51:43.546  CONSOLE The Gliders take a defensive stance,
+ 51335  13:51:44.460  ORDER side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 51387  13:51:44.473  CONSOLE The Devourers take a defensive stance,
+ 51409  13:51:47.094  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 51434  13:51:47.103  ROUND START
+ 51477  13:51:47.112  CONSOLE The Zombies take a defensive stance,
+ 51488  13:51:47.128  CONSOLE Next round begins.
+ 51646  13:51:49.421  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 51698  13:51:49.437  CONSOLE The Sapper Gliders take a defensive stance,
+ 51845  13:52:04.625  ORDER side '0', stackNumber '0', actionType '5', actionSubtype '-1', target {27,}
+ 52076  13:52:14.255  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 52128  13:52:14.284  CONSOLE The Gliders take a defensive stance,
+ 52280  13:52:15.181  ORDER side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}
+ 52332  13:52:15.188  CONSOLE The Devourers take a defensive stance,
+ 52354  13:52:17.844  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 52378  13:52:17.857  ROUND START
+ 52423  13:52:17.861  CONSOLE The Zombies take a defensive stance,
+ 52433  13:52:17.871  CONSOLE Next round begins.
+ 52592  13:52:20.284  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 52638  13:52:20.293  CONSOLE The Sapper Gliders take a defensive stance,
+ 52727  13:52:20.304  CONSOLE The Copperjaws casts Release valve
+ 52826  13:52:22.494  CONSOLE The jaws open and release Fire Elementals.
+ 53015  13:52:49.756  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 53067  13:52:49.777  CONSOLE The Copperjaws take a defensive stance,
+ 53219  13:52:50.667  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 53271  13:52:50.673  CONSOLE The Gliders take a defensive stance,
+ 53418  13:53:04.269  ORDER side '0', stackNumber '1', actionType '5', actionSubtype '-1', target {41,}
+ 53526  13:53:11.717  ORDER side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}
+ 53574  13:53:11.723  CONSOLE The Fire Elementals take a defensive stance,
+ 53592  13:53:12.676  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 53617  13:53:12.677  ROUND START
+ 53645  13:53:12.679  CONSOLE The Zombies take a defensive stance,
+ 53656  13:53:12.696  CONSOLE Next round begins.
+ 53799  13:53:14.685  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 53851  13:53:14.690  CONSOLE The Sapper Gliders take a defensive stance,
+ 54003  13:53:15.613  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 54055  13:53:15.621  CONSOLE The Copperjaws take a defensive stance,
+ 54207  13:53:16.526  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 54259  13:53:16.534  CONSOLE The Gliders take a defensive stance,
+ 54417  13:53:22.973  ORDER side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {29,44,}
+ 54547  13:53:27.740  CONSOLE The Devourers do 125 damage to the Fire Elementals.
+ 54548  13:53:27.740  CONSOLE 4 Fire Elementals perish.
+ 54576  13:53:28.652  CONSOLE The Fire Elementals do 120 damage to the Devourers.
+ 54607  13:53:36.950  ORDER side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}
+ 54656  13:53:36.966  CONSOLE The Fire Elementals take a defensive stance,
+ 54674  13:53:37.763  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 54699  13:53:37.764  ROUND START
+ 54727  13:53:37.768  CONSOLE The Zombies take a defensive stance,
+ 54737  13:53:37.771  CONSOLE Next round begins.
+ 54880  13:53:40.123  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 54932  13:53:40.128  CONSOLE The Sapper Gliders take a defensive stance,
+ 55084  13:53:40.907  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 55136  13:53:40.914  CONSOLE The Copperjaws take a defensive stance,
+ 55288  13:53:41.709  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 55340  13:53:41.713  CONSOLE The Gliders take a defensive stance,
+ 55498  13:53:44.940  ORDER side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {29,44,}
+ 55568  13:53:46.407  CONSOLE The Devourers do 120 damage to the Fire Elementals.
+ 55569  13:53:46.407  CONSOLE 3 Fire Elementals perish.
+ 55587  13:53:47.308  CONSOLE The Fire Elementals do 104 damage to the Devourer.
+ 55588  13:53:47.308  CONSOLE One Devourer perishes.
+ 55619  13:53:55.747  ORDER side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}
+ 55667  13:53:55.755  CONSOLE The Fire Elementals take a defensive stance,
+ 55685  13:53:56.563  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 55710  13:53:56.564  ROUND START
+ 55738  13:53:56.567  CONSOLE The Zombies take a defensive stance,
+ 55748  13:53:56.572  CONSOLE Next round begins.
+ 55892  13:53:58.907  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 55944  13:53:58.916  CONSOLE The Sapper Gliders take a defensive stance,
+ 56096  13:53:59.691  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 56148  13:53:59.700  CONSOLE The Copperjaws take a defensive stance,
+ 56300  13:54:00.474  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 56352  13:54:00.480  CONSOLE The Gliders take a defensive stance,
+ 56510  13:54:03.774  ORDER side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {29,44,}
+ 56580  13:54:05.227  CONSOLE The Devourer does 52 damage to the Fire Elementals.
+ 56581  13:54:05.227  CONSOLE 2 Fire Elementals perish.
+ 56599  13:54:06.143  CONSOLE The Fire Elementals do 103 damage to the Devourer.
+ 56630  13:54:11.766  ORDER side '1', stackNumber '4', actionType '7', actionSubtype '-1', target {}
+ 56678  13:54:11.774  CONSOLE The Fire Elementals take a defensive stance,
+ 56696  13:54:12.578  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 56721  13:54:12.579  ROUND START
+ 56749  13:54:12.585  CONSOLE The Zombies take a defensive stance,
+ 56759  13:54:12.592  CONSOLE Next round begins.
+ 56902  13:54:14.922  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 56954  13:54:14.932  CONSOLE The Sapper Gliders take a defensive stance,
+ 57106  13:54:15.706  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 57158  13:54:15.717  CONSOLE The Copperjaws take a defensive stance,
+ 57310  13:54:16.490  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 57362  13:54:16.517  CONSOLE The Gliders take a defensive stance,
+ 57521  13:54:19.739  ORDER side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {29,44,}
+ 57615  13:54:19.748  CONSOLE The Devourers casts Devour
+ 57654  13:54:19.749  CONSOLE Devour holds Fire Elementals inside Devourer for two turns.
+ 57742  13:54:34.322  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 57767  13:54:34.323  ROUND START
+ 57810  13:54:34.328  CONSOLE The Zombies take a defensive stance,
+ 57820  13:54:34.331  CONSOLE Next round begins.
+ 57978  13:54:36.668  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 58030  13:54:36.691  CONSOLE The Sapper Gliders take a defensive stance,
+ 58182  13:54:37.593  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 58234  13:54:37.599  CONSOLE The Copperjaws take a defensive stance,
+ 58386  13:54:38.507  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 58438  13:54:38.519  CONSOLE The Gliders take a defensive stance,
+ 58585  13:54:55.805  ORDER side '0', stackNumber '1', actionType '5', actionSubtype '-1', target {97,}
+ 58666  13:55:08.019  ORDER side '1', stackNumber '5', actionType '7', actionSubtype '-1', target {}
+ 58690  13:55:08.020  ROUND START
+ 58735  13:55:08.521  CONSOLE The Zombies take a defensive stance,
+ 58745  13:55:08.525  CONSOLE Next round begins.
+ 58905  13:55:10.461  ORDER side '0', stackNumber '3', actionType '7', actionSubtype '-1', target {}
+ 58957  13:55:10.529  CONSOLE The Sapper Gliders take a defensive stance,
+ 59109  13:55:11.346  ORDER side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}
+ 59161  13:55:11.397  CONSOLE The Copperjaws take a defensive stance,
+ 59313  13:55:12.300  ORDER side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}
+ 59351  13:55:12.323  CONSOLE The Gliders take a defensive stance,
+ 59449  13:55:12.331  CONSOLE The Devourers casts Release valve
+ 59552  13:55:14.507  CONSOLE The jaws open and release Fire Elementals.
+ 59755  13:56:13.306  ORDER side '0', stackNumber '4294967295', actionType '2', actionSubtype '-1', target {}

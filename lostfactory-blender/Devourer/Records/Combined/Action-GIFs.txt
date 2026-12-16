@@ -1,0 +1,38 @@
+13:33:42.006 CMD side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {99,100,}}
+13:33:42.012 The Devourers casts Devour
+13:33:42.013 Devour holds Fire Elementals inside Devourers for two turns.
+13:33:43.909 Next round begins.
+13:33:45.533 CMD side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+13:33:45.564 The Sapper Glider takes a defensive stance,
+13:33:46.186 CMD side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+13:33:46.262 The Glider takes a defensive stance,
+13:33:47.211 CMD side '0', stackNumber '1', actionType '7', actionSubtype '-1', target {}}
+13:33:47.360 The Devourers take a defensive stance,
+13:33:47.368 Next round begins.
+13:33:49.086 CMD side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+13:33:49.091 The Sapper Glider takes a defensive stance,
+13:33:49.693 CMD side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+13:33:49.701 The Glider takes a defensive stance,
+13:33:49.711 The Devourers casts Release valve
+13:33:49.711 The jaws open and release Fire Elementals.
+13:05:51.644 CMD side '0', stackNumber '1', actionType '8', actionSubtype '-1', target {99,100,}}
+13:05:51.649 The Copperjaws casts Devour
+13:05:51.650 Devour holds Fire Elementals inside Copperjaws for two turns.
+13:05:55.688 CMD side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+13:05:55.700 The Halflings take a defensive stance,
+13:05:56.617 CMD side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+13:05:56.636 The Halflings take a defensive stance,
+13:05:56.642 Next round begins.
+13:05:58.870 CMD side '0', stackNumber '1', actionType '5', actionSubtype '-1', target {94,}}
+13:06:05.134 CMD side '0', stackNumber '0', actionType '7', actionSubtype '-1', target {}}
+13:06:05.175 The Halflings take a defensive stance,
+13:06:06.964 CMD side '0', stackNumber '2', actionType '7', actionSubtype '-1', target {}}
+13:06:06.973 The Halflings take a defensive stance,
+13:06:06.987 Next round begins.
+13:06:06.987 The Copperjaws casts Release valve
+13:06:09.185 The jaws open and release Fire Elementals.
+Devourer 170 frames 11410 ms 5 native message samples 3605048 bytes
+Two Next round begins intervals [(41, 67, 1690), (96, 123, 1750)]
+Passed c9ffacef6d6eb4585e380c6643265b427d3f3c3eb0c0e213faafec977a4f2853
+Copperjaw 347 frames 22480 ms 7 native message samples 4088775 bytes
+Passed aaca85688c8a4e4665386bb36b7a6b4a389ae2db411bf1c3cda1ac37c64b1f97

@@ -1,0 +1,8 @@
+{
+  "notes": "sRGB colour stops. Gilding is referenced to the HotA Juggernaut reveal, copper to Dreadnought and Automaton, contact black to Juggernaut. Separate indexed sprite targets in gold.json and copper.json.",
+  "Gilding": "080400 120d04 1b1407 261c0c 302411 382b14 433519 4d3b1b 564422 604c25 6a5428 735c2c 7c652f 856d34 8d7538 967e3f 9f8743 a88f47 b1974b ba9f50 c4a855 ccb05a d5b85e dfc063 e7c967 f0d16c fada71 ffe37b ffed84 fff596 ffffa7 ffffff",
+  "Copper": "0b0401 160803 211107 2c180d 381f11 432614 4f2d19 5a341c 673c21 734325 7e4a29 89512e 945832 a05f37 ab673d b76e40 c37544 ce7d48 db834d e78a52 f09256 fb9a5c ffa562 ffb069 ffbb70 ffc677 ffce80 ffde92 ffe599 fff495 fff2d1 ffffff",
+  "Annealed": "0a0301 1b0900 2c0e00 341600 401e00 492603 562d0a 5c3513 653d1b 714520 7c4c26 85542b 905b31 996336 a36b3c ac7241 b77a46 c2814b ca8850 d69155 e1985a ea9f5f f7a764 ffb16a ffbb71 ffc779 ffce80 ffd98d ffe599 fff495 fff2d1 ffffff",
+  "Gunmetal": "070708 111113 1b1c1d 252526 393b3d 4f5355 626667 75787a 898d90 969aa0 a6a8ab b4b7b8 c4c5c7 d0d0d2 e3e3e4 f6f5f4 ffffff",
+  "Blackened": "050504 0e0d0c 151412 1c1b1a 252321 302c29 363331 3d3b38 454442 4d4c4a 555555 5c5c5c 646463 6d6b69 747474 7b7b7b 979594 acaaa7 c4c4c3 dedddc fbf9f7"
+}

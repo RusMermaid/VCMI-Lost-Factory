@@ -1,0 +1,15 @@
+{
+  "production": "e45369b4ae49100c6a4d585d0412d64518e325bcf1411183f8a5350bef04cd34",
+  "artist": "bc8630e41d374d1b4231e1728550cc138eeb54ab86b4af674e8dc06b632a912d",
+  "source": {
+    "parts": 964,
+    "vertices": 135586,
+    "faces": 112052,
+    "controls": 76,
+    "curves": 395,
+    "materials": 25,
+    "mesh": "fdcbf14f70ae69661b0e88d7b565d936ce12f673fd019b55e023707843815015",
+    "bones": "b4550692e855771e636115e065825255ec57a6e67a5e54c8e046fd4661c86119",
+    "animation": "3cba8cdca5efa90198742e3cfd0013ccd7e000b6847452c219979fdcf0d25f08"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "master_sha256": "e45369b4ae49100c6a4d585d0412d64518e325bcf1411183f8a5350bef04cd34",
+  "pose": 15.0,
+  "size": [
+    182,
+    169
+  ],
+  "bounds": [
+    22,
+    11,
+    158,
+    164
+  ],
+  "sha256": "39bd1b7282ce45b07f18bab8a1663e99286ddd895c60f65f3b4ea4a546317a3b",
+  "frame": 14,
+  "source_size": [
+    1456,
+    1352
+  ],
+  "source_sha256": "aacfa0b4c83ba5c5cf5b4d3103c32bd26c308db2b41385d0ad968ecd05d60247",
+  "stage": "before grade"
+}

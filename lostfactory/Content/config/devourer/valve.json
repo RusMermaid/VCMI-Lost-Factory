@@ -1,0 +1,98 @@
+{
+  "reliefValve": {
+    "type": "ability",
+    "targetType": "NO_TARGET",
+    "name": "Release valve",
+    "school": {},
+    "level": 0,
+    "power": 0,
+    "defaultGainChance": 0,
+    "gainChance": {},
+    "animation": {
+      "cast": [
+        {
+          "defName": "devourer/Purge",
+          "verticalPosition": "top",
+          "transparency": 1.0
+        }
+      ]
+    },
+    "sounds": {
+      "cast": "devourer/release.wav"
+    },
+    "graphics": {
+      "iconEffect": "devourer/valve.png",
+      "iconImmune": "devourer/valve.png"
+    },
+    "levels": {
+      "base": {
+        "description": "Release the pressure in the jaw linkage.",
+        "power": 0,
+        "cost": 1,
+        "targetModifier": {
+          "smart": false
+        },
+        "range": "0",
+        "battleEffects": {
+          "release": {
+            "type": "lostfactory:openValve",
+            "ignoreImmunity": true
+          }
+        }
+      },
+      "none": {},
+      "basic": {},
+      "advanced": {},
+      "expert": {}
+    },
+    "flags": {
+      "positive": true,
+      "special": true,
+      "nonMagical": true
+    }
+  },
+  "devouringBite": {
+    "type": "ability",
+    "targetType": "NO_TARGET",
+    "name": "Devour",
+    "school": {},
+    "level": 0,
+    "power": 0,
+    "defaultGainChance": 0,
+    "gainChance": {},
+    "animation": {},
+    "sounds": {
+      "cast": "devourer/latch.wav"
+    },
+    "graphics": {
+      "iconEffect": "devourer/valve.png",
+      "iconImmune": "devourer/valve.png"
+    },
+    "levels": {
+      "base": {
+        "description": "Swallows any one-hex enemy stack and spits it out after 2 turns.",
+        "power": 0,
+        "cost": 1,
+        "targetModifier": {
+          "smart": false
+        },
+        "range": "0",
+        "battleEffects": {
+          "swallow": {
+            "type": "lostfactory:takeBite",
+            "ignoreImmunity": true
+          }
+        }
+      },
+      "none": {},
+      "basic": {},
+      "advanced": {},
+      "expert": {}
+    },
+    "flags": {
+      "positive": true,
+      "special": true,
+      "nonMagical": true
+    }
+  }
+}

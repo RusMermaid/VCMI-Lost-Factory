@@ -1,0 +1,7 @@
+800,600,170
+11.410000,3605048
+800,600,347
+22.480000,4088775
+Devourer raw avg=[252.87 154.18  40.04] red=22.46% colors=180 gif avg=[252.43 154.15  42.15] red=20.8% colors=37 mean abs diff [ 1.21  3.96 12.65] max 92.0 matched indexes [12 13 15 17 19 19 22 25 26 26]
+Copperjaw raw avg=[252.93 155.11  41.38] red=22.74% colors=162 gif avg=[252.46 155.    43.04] red=21.22% colors=35 mean abs diff [ 1.22  3.92 12.72] max 63.0 matched indexes [24 26 30 32 39 41 46 48 52 55]
+Max shared source pixels in 47x89 3949 of 4183

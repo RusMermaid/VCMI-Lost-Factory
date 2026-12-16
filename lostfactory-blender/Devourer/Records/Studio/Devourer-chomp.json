@@ -1,0 +1,27 @@
+{
+  "unit": "Devourer",
+  "pose": "chomp",
+  "master_sha256": "1bc832515a2ebfa3e4a80bc4c95b8bf6d75dc0fdca617026d37275c1cebd3ea5",
+  "frame": 173,
+  "azimuth": 31,
+  "elevation": 6,
+  "camera_position": [
+    6.6884050369262695,
+    -10.340843200683594,
+    4.246974945068359
+  ],
+  "focal_mm": 46,
+  "feet": {
+    "Foot.F.L": 0.0,
+    "Foot.F.R": 0.0,
+    "Foot.B.L": 0.0,
+    "Foot.B.R": 0.0
+  },
+  "lamp": [
+    0.911573987781152,
+    0.3730052368698099
+  ],
+  "samples": 100,
+  "width": 2560,
+  "rgba_sha256": "d6a4e3f5740dbf2ea607d87ec1bcd453617a45cb6a17cc60ecb21e00a31dc1c0"
+}

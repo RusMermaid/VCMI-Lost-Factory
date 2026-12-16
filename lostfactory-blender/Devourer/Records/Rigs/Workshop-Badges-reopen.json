@@ -1,0 +1,16 @@
+{
+  "MineGuard": {
+    "master": "b6e9ac81bb698ab9674c583ab2c4b68f0b89efc172ee8291b97b91b96930b730",
+    "render": "7292bea532de39d93268181eaf3788fd55143339931cbc32d4a5a7a42612182c",
+    "max": 0.0,
+    "rms": 0.0,
+    "identical": true
+  },
+  "valve": {
+    "master": "02ac4d822e452dcb08c5930aa519dbac27db88d08f1502721c62435dc2b73b9c",
+    "render": "506b18a311bd61ab6398085bba36ced49191dabff0463fee6a63519ae0f41059",
+    "max": 0.0,
+    "rms": 0.0,
+    "identical": true
+  }
+}
