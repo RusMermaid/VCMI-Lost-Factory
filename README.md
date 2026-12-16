@@ -3,7 +3,7 @@
 A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory concepts from *Horn of the Abyss*.
 
 <details open>
-<summary><strong>Glider and Sapper Glider</strong></summary>
+<summary><h2>Glider and Sapper Glider</h2></summary>
 
 <p>
   <a href="lostfactory-blender/gallery/Lost-Factory-Glider-Reveal.png"><img src="lostfactory-blender/gallery/Lost-Factory-Glider-Reveal.png" alt="Glider reveal" width="49%"></a>
@@ -35,7 +35,10 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
   <a href="lostfactory-blender/gallery/Sapper-Glider-RU.png"><img src="lostfactory-blender/gallery/Sapper-Glider-RU.png" alt="Sapper Glider in VCMI, Russian" width="49%"></a>
 </p>
 
-[![A Sapper Glider mines the one-hex pass between a tree and a rock, facing a Zombie](lostfactory-blender/gallery/Sapper-Glider-Chokepoint.png)](lostfactory-blender/gallery/Sapper-Glider-Chokepoint.png)
+<p>
+  <a href="lostfactory-blender/gallery/Sapper-Glider-Chokepoint.png"><img src="lostfactory-blender/gallery/Sapper-Glider-Chokepoint.png" alt="Sapper Glider mining the one-hex pass, facing a Zombie" width="53%"></a>
+  <a href="lostfactory-blender/gallery/Early-Glider-Concept.png"><img src="lostfactory-blender/gallery/Early-Glider-Concept.png" alt="Early Factory Glider concept art, isolated from the original drawing" width="43%"></a>
+</p>
 
 </details>
 
