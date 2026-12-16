@@ -1,6 +1,6 @@
 # Devourer and Copperjaw
 
-RusMermaid · Lost Factory 1.1.0 · Factory tier VII, Gantry line
+RusMermaid · Lost Factory 1.1.2 · Factory tier VII, Gantry line
 
 ## Play
 

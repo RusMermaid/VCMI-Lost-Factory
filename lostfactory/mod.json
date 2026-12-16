@@ -3,7 +3,7 @@
   "modType": "Creatures",
   "description": "Glider and Sapper Glider replace the Manufactory recruits. Todd specializes in both flyers. Frederick empowers their mines. Each Factory town chooses either the Serpentarium for Couatls or the Gantry for Devourers and Copperjaws.",
   "author": "RusMermaid",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "compatibility": {
     "min": "1.8.0",
     "max": "1.8.99"
@@ -31,8 +31,25 @@
       "config/devourer/russian.json"
     ],
     "changelog": {
+      "1.1.2": [
+        "Уточнено описание «Поглощения» на русском и английском языках. В галерею лаунчера добавлены постеры обоих удильщиков и студийные изображения без надписей."
+      ],
+      "1.1.1": [
+        "Для удильщика-медночелюста шанс «Поглощения» снижен с 40% до 30%. Для удильщика-пожирателя он остался прежним — 20%.",
+        "Оба удильщика получили иммунитет к минам.",
+        "Исправлена ошибка, из-за которой удильщики не могли передвигаться с проглоченным отрядом внутри."
+      ],
       "1.1.0": [
         "Добавлены удильщик-пожиратель и удильщик-медночелюст, новые стапели и карта-загадка. В каждом городе Фабрики можно построить только одно из двух жилищ седьмого уровня."
+      ],
+      "1.0.6": [
+        "Теперь Тодд специализируется на планёрах и планёрах-сапёрах. Планёры-сапёры Фредерика ставят мины экспертного уровня. За каждый уровень героя урон мин возрастает на 5%."
+      ],
+      "1.0.5": [
+        "Добавлена способность «Заминирование». После перелёта без атаки планёры-сапёры ставят мину на свободную клетку перед собой."
+      ],
+      "1.0.0": [
+        "В Мануфактуре Фабрики появились планёр и его улучшенная версия — планёр-сапёр."
       ]
     }
   },
@@ -65,8 +82,25 @@
     "config/glider/lostFactoryHeroes.json"
   ],
   "changelog": {
+    "1.1.2": [
+      "Clarified Devour in English and Russian. Added title posters and text-free studio renders of Devourer and Copperjaw to the launcher gallery."
+    ],
+    "1.1.1": [
+      "Reduced Copperjaw’s Devour chance from 40% to 30%. Devourer’s chance remains 20%.",
+      "Both creatures gained Immunity to Mines.",
+      "Fixed a bug that prevented Devourers and Copperjaws from moving while carrying a swallowed stack."
+    ],
     "1.1.0": [
       "Added Devourer and Copperjaw as the alternative tier VII line, the Gantry assembly works and the Copperjaw puzzle. Choose one tier VII line per Factory town."
+    ],
+    "1.0.6": [
+      "Todd now specializes in Gliders and Sapper Gliders. Frederick’s Sapper Gliders lay Expert mines that deal 5% more damage per hero level."
+    ],
+    "1.0.5": [
+      "Added Drilling. After flying without attacking, Sapper Gliders lay a mine in the free hex ahead of them."
+    ],
+    "1.0.0": [
+      "Added the Glider and its upgrade, the Sapper Glider, as the new recruits at the Manufactory."
     ]
   },
   "screenshots": [
