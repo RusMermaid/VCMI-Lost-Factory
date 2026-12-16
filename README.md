@@ -35,7 +35,7 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
   <a href="lostfactory-blender/gallery/Sapper-Glider-RU.png"><img src="lostfactory-blender/gallery/Sapper-Glider-RU.png" alt="Sapper Glider in VCMI, Russian" width="49%"></a>
 </p>
 
-<p align="center">
+<p>
   <a href="lostfactory-blender/gallery/Sapper-Glider-Chokepoint.png"><img src="lostfactory-blender/gallery/Sapper-Glider-Chokepoint.png" alt="Sapper Glider mining the one-hex pass, facing a Zombie" width="49%"></a>
   <a href="lostfactory-blender/gallery/Early-Glider-Wasteland-Frame.png"><img src="lostfactory-blender/gallery/Early-Glider-Wasteland-Frame.png" alt="Early Factory Glider concept with a fading Wasteland border" width="49%"></a>
 </p>
