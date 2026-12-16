@@ -1,7 +1,3 @@
-*.json linguist-language=JSON linguist-detectable=true
+*.json linguist-language=C++ linguist-detectable=true
 *.lua linguist-language=Lua linguist-detectable=true
-*.cpp linguist-language=C++
-*.cxx linguist-language=C++
-*.cc linguist-language=C++
-*.hpp linguist-language=C++
-*.hxx linguist-language=C++
+*.cpp linguist-language=C++ linguist-detectable=true
