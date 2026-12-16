@@ -1,4 +1,4 @@
-# Lost Factory Ideas | Фабрика, которую мы потеряли
+# Lost Factory Concepts | Фабрика, которую мы потеряли
 
 A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory concepts from *Horn of the Abyss*.
 
