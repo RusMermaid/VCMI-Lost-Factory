@@ -42,7 +42,7 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Devourer and Copperjaw | Удильщик‑пожиратель и Удильщик‑медночелюст</strong></summary>
 
 <p>

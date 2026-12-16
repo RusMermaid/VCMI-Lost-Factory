@@ -1,3 +1,7 @@
 *.json linguist-language=C++ linguist-detectable=true
 *.lua linguist-language=Lua linguist-detectable=true
 *.cpp linguist-language=C++ linguist-detectable=true
+*.py linguist-detectable=false
+*.js linguist-detectable=false
+*.html linguist-detectable=false
+*.css linguist-detectable=false
