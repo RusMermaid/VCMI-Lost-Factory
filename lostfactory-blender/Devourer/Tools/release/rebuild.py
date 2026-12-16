@@ -14,7 +14,7 @@ def task(file,*args):
     subprocess.run([sys.executable,'-B',str(tools/file),*map(str,args)],check=True)
 def prepare(source,dst):
     if dst.exists():raise FileExistsError('Choose an unused output folder')
-    mod=source.resolve().parents[1]/'lostfactory'
+    mod=source.resolve().parents[1]
     assert mod.is_dir() and not dst.resolve().is_relative_to(mod.resolve())
     paths=check.inventory(mod)
     fresh=dst/'lostfactory'
@@ -62,7 +62,7 @@ def main(action,out,source,exact,retake=None):
         if not plan['complete']:raise ValueError('Finish the render run before using its plates')
         if action not in ('all',plan['use']):raise ValueError('Use this retake with '+plan['use']+' or all')
     mod=prepare(source,out)
-    original=source.resolve().parents[1]/'lostfactory'
+    original=source.resolve().parents[1]
     plates=source/'Plates'
     if action=='indexed':indexed(source,mod,out,exact)
     if action in ('all','details'):detail(plates,mod,out)
@@ -86,5 +86,5 @@ if __name__=='__main__':
     p.add_argument('out',type=Path,help='a new output folder')
     p.add_argument('--source',type=Path,default=tools.parent,help='kit root, containing Masters, Indexed and Plates')
     p.add_argument('--retake',type=Path,help='completed render.py output, with Retake.json')
-    p.add_argument('--exact',action='store_true',help='stop if generated files differ from the repository’s lostfactory folder')
+    p.add_argument('--exact',action='store_true',help='stop if generated files differ from the playable files in the project root')
     main(**vars(p.parse_args()))

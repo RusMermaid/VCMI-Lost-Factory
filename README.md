@@ -2,6 +2,8 @@
 
 A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory concepts from *Horn of the Abyss*.
 
+**VCMI 1.8 · HotA Factory** &nbsp; [Play · Для игры](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v1.1.2/LostFactory-vcmi-Play.zip) &nbsp; | &nbsp; [Creator · Игра и исходники Blender](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v1.1.2/LostFactory-vcmi-Creator.zip)
+
 <details open>
 <summary><h2>Glider and Sapper Glider | Планёр и Планёр-сапёр</h2></summary>
 

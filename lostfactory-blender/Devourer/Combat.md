@@ -37,7 +37,7 @@ The reductions are battle-only modifiers. Dispel does not remove them. They end 
 
 The numerical experiments below were recorded for standalone 0.16.2. In 1.1.0 the one-hex rule includes nonliving stacks. Use the current test report for the combined build.
 
-The references here are runtime readings from the tested Factory build and VCMI core. Numbers for the new pair live in **../../lostfactory/Content/config/devourer/creatures.json**. The latest speed targets are one point above the original machines, 7 and 8. Growth, Devour chances and prices are explicit settings. AI and fight values are working estimates.
+The references here are runtime readings from the tested Factory build and VCMI core. Numbers for the new pair live in **../../Content/config/devourer/creatures.json**. The latest speed targets are one point above the original machines, 7 and 8. Growth, Devour chances and prices are explicit settings. AI and fight values are working estimates.
 
 | Creature | Attack | Defense | HP | Damage | Speed | Recruit cost | AI | Fight |
 |---|---:|---:|---:|---:|---:|---|---:|---:|
@@ -150,7 +150,7 @@ Neither machine could swallow a Champion. Both kept more HP against cavalry than
 
 ## Implementation and editing
 
-All paths below start under ../../lostfactory/Content. Edit a fresh copy. Use a new test profile for changes to identifiers, script dispatch or saved combat state.
+All paths below start under ../../Content. Edit a fresh copy. Use a new test profile for changes to identifiers, script dispatch or saved combat state.
 
 | File | Purpose |
 |---|---|

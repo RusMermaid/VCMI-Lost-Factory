@@ -11,7 +11,7 @@ You can rebuild the entire installer in a copy of the extracted kit without a ga
 | Edit the two-way arrow | Tools/works/choice.py |
 | Correct one native pixel in a turn or a bite | Indexed/devour or Indexed/copjaw |
 | Adjust how a metal reads at 1× | Plates/Units, Tools/sprites/resolve.py and Tools/sprites/swatch.py |
-| Change a stat or a tooltip | ../../lostfactory/Content/config/devourer |
+| Change a stat or a tooltip | ../../Content/config/devourer |
 | Retune a step, jaw or vent sound | Tools/sprites/foley.py |
 | Inspect a delivered frame, its hash and the rig poses behind it | Records/Frames and the DEF's own index.json |
 
@@ -107,7 +107,7 @@ The two adventure sheets are ten columns wide, reading from left to right and th
 To regenerate the original sheets with the recorded offsets, run this from the creator kit. The command checks the original DEF digests against the frame records.
 
 ```sh
-python3 -B Tools/sprites/contact.py --sprites ../../lostfactory/Content/Sprites/devourer \
+python3 -B Tools/sprites/contact.py --sprites ../../Content/Sprites/devourer \
   --guide Records/Frames --out ../OriginalSheets
 ```
 
@@ -171,7 +171,7 @@ python3 -B Tools/release/rebuild.py indexed ../IndexedCopy --exact
 python3 -B Tools/release/rebuild.py all ../PlateCopy --exact
 ```
 
-**indexed** rebuilds the eight Gantry-line DEFs from 736 indexed PNGs and their palettes. **all** rebuilds from the plates, cutouts and sound synthesis, writes the offline viewer, and packages the installable mod. They are independent editing routes. The exact check stops on changed mod bytes. It is meant for an unchanged reference run. Omit it for artistic edits. **Changes.json** lists the differences from ../../lostfactory. Platform differences in compression libraries and numerical routines can affect file hashes.
+**indexed** rebuilds the eight Gantry-line DEFs from 736 indexed PNGs and their palettes. **all** rebuilds from the plates, cutouts and sound synthesis, writes the offline viewer, and packages the installable mod. They are independent editing routes. The exact check stops on changed mod bytes. It is meant for an unchanged reference run. Omit it for artistic edits. **Changes.json** lists differences from the mod root. Platform differences in compression libraries and numerical routines can affect file hashes.
 
 | rebuild.py action | What is regenerated |
 |---|---|
@@ -181,7 +181,7 @@ python3 -B Tools/release/rebuild.py all ../PlateCopy --exact
 | details | Native portraits, emblems, valve and Purge sprites |
 | audio | The 18 mono 22,050 Hz, 16-bit PCM game sounds and separate screen material |
 | viewer | A standalone HTML player with an original terrain backdrop |
-| package | The ZIP from the files in ../../lostfactory, including hand-edited configuration |
+| package | The ZIP from the mod root, including hand-edited configuration |
 | all | The complete plate route followed by the viewer and ZIP |
 
 ### Inspecting a colour in the game file
@@ -241,8 +241,8 @@ The studio film tools under Tools/art, Tools/works and Tools/blender are separat
 The DEFs and saved Blender projections are enough for the sequence sheet. The left column keeps the full game frame at 1×. Fixed crops track the lantern through the working shutters. Red represents a player flag. In Escalator-sequence.json, the **ride** follows the incoming lamp. The **rack** follows the previous load moving into the magazine. Frame indices in that file start at zero.
 
 ```sh
-python3 -B Tools/art/landings.py ../../lostfactory/Content Records/Rigs ../Landings
-python3 -B Tools/art/gameworks.py ../../lostfactory/Content ../Loops
+python3 -B Tools/art/landings.py ../../Content Records/Rigs ../Landings
+python3 -B Tools/art/gameworks.py ../../Content ../Loops
 ```
 
 The three inspection loops use all 30 base, 30 upgrade and 25 map frames decoded directly from those DEFs. Every frame is checked after the GIF is saved. Their 4.5-second cycle is a study speed. VCMI controls playback in the game. A neutral background shows the cutout and a red player flag marks the map version.
@@ -295,7 +295,7 @@ With the individual Studio PNGs available in a sibling directory, these commands
 
 ```sh
 python3 -B Tools/art/spreads.py ../Studio ../Prints Factory-Gold-Plan Factory-Gold-Reveal Two-Flanks
-python3 -B Tools/art/soundstage.py ../../lostfactory/Content ../Studio ../Listening --film
+python3 -B Tools/art/soundstage.py ../../Content ../Studio ../Listening --film
 ```
 
 To replace a motion track, edit **Motion-Devourer.wav**, **Motion-Copperjaw.wav** or **Motion-Pair.wav**. Preserve 345,450 frames at 22,050 Hz as signed 16-bit PCM, mono for the two solos and stereo for the pair. The pair uses separate signals for left and right, with a little crossfeed. The file **Steam-Works.wav** is a separate nine-second stereo loop at 48,000 Hz. Keep the filenames and sample counts intact. The game continues to use the individual cues from Content/Sounds.
@@ -329,7 +329,7 @@ cmp "$d/Overlay/game.ids" "$d/Full.idx"
 g++ -std=c++17 -O2 "$p/layers.cpp" -o "$d/layers" -lSDL2_image -lSDL2 -lz
 "$d/layers" "$d/Full.png" "$d/Overlay/art.ids" "$d/Layers"
 for file in "$d/Overlay"/PUZFAC*.png; do
-    cmp "$file" "../../lostfactory/Content/Data/hota/factory/puzzle-map/${file##*/}"
+    cmp "$file" "../../Content/Data/hota/factory/puzzle-map/${file##*/}"
 done
 ```
 
@@ -345,7 +345,7 @@ python3 -B "$p/board.py" "$d" Records/Tests/Obelisks-Shipping.json ../Copperjaw-
 
 ### Release checks
 
-The package builder verifies the intended 152 paths and the fixed gameplay contract, including the 20% and 30% chances. It refuses test configurations and unexpected files. Edit provisional attack, defense, health, damage and AI scores directly in the working creatures.json. For a local probability experiment use the separate native test runner described in Testing.md. Keep a test copy out of the release folder. The mod ZIP has one top-level directory named lostfactory.
+The package builder verifies the intended 152 paths and the fixed gameplay contract, including the 20% and 30% chances. It checks the game files and excludes the separate creator directory from the Play edition. Edit provisional attack, defense, health, damage and AI scores directly in the working creatures.json. For a local probability experiment use the separate native test runner described in Testing.md. Keep a test copy out of the release folder. The mod ZIP has one top-level directory named lostfactory.
 
 
 ### Reveal posters
@@ -366,4 +366,4 @@ bash Tools/studio/finish ../Poses/Devourer-chomp.png ../Poses/Devourer-Strike.pn
 bash Tools/studio/finish ../Poses/Copperjaw-predator.png ../Poses/Copperjaw-Strike.png
 ```
 
-To assemble the posters in a working copy, put the matching camera JSON, raw PNGs and finished plates in `Records/Studio`. Run `python3 -B Tools/studio/show.py` with Python Playwright, Chromium at `/usr/bin/chromium` and Liberation fonts installed. The compositor runs offline. It reads the approved Glider typography, the two new camera plates and a small sample of exhaust from the older RGBA plates. It projects a soft bloom at the physical lamp and lays the exhaust behind the subject. The same run builds the text-free studio views and the comparison using the recruit window and live creature records. Replace the corresponding PNGs in `../../lostfactory/screenshots` when intentionally updating the gallery.
+To assemble the posters in a working copy, put the matching camera JSON, raw PNGs and finished plates in `Records/Studio`. Run `python3 -B Tools/studio/show.py` with Python Playwright, Chromium at `/usr/bin/chromium` and Liberation fonts installed. The compositor runs offline. It reads the approved Glider typography, the two new camera plates and a small sample of exhaust from the older RGBA plates. It projects a soft bloom at the physical lamp and lays the exhaust behind the subject. The same run builds the text-free studio views and the comparison using the recruit window and live creature records. Replace the corresponding PNGs in `../../screenshots` when intentionally updating the gallery.

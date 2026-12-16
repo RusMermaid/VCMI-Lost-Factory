@@ -18,4 +18,4 @@ This local index describes the installed version. It has no package download URL
 | 10–11 | The same camera poses without lettering |
 | 12–16 | Devourer and Copperjaw in English and Russian, followed by all four in battle |
 
-When changing versions, update the `availableMods.lostfactory` object from the current `lostfactory/mod.json`. The file paths are relative to the mod root. Leave gallery-only movies, GIFs, comparisons and creator files outside the playable folder.
+When changing versions, update the `availableMods.lostfactory` object from the [root manifest](../../mod.json). The file paths are relative to the mod root. Leave gallery-only movies, GIFs, comparisons and creator files in `lostfactory-blender/`, outside `Content/`.

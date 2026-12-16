@@ -27,12 +27,18 @@ CASES={
     'art':[('normal','art')],
 }
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+def runtime_files(folder):
+    # Copy only the mod. Never stage repository metadata or Blender work in tests.
+    files=[folder/'mod.json']
+    for name in ('Content','screenshots'):
+        files.extend(p for p in (folder/name).rglob('*') if p.is_file())
+    return sorted(files)
+
 def digest(folder):
     data=hashlib.sha256()
-    for file in sorted(folder.rglob('*')):
-        if file.is_file():
-            data.update(file.relative_to(folder).as_posix().encode())
-            data.update(bytes.fromhex(sha(file)))
+    for file in runtime_files(folder):
+        data.update(file.relative_to(folder).as_posix().encode())
+        data.update(bytes.fromhex(sha(file)))
     return data.hexdigest()
 
 def write(file,obj):
@@ -55,7 +61,10 @@ def context(a,base,mode):
     if mode!='stock':
         mods.append('lostfactory')
         replica=modfolder/'lostfactory'
-        shutil.copytree(a.mod,replica)
+        for src in runtime_files(a.mod):
+            dst=replica/src.relative_to(a.mod)
+            dst.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(src,dst)
         assert digest(replica)==digest(a.mod)
         if mode in ('full','zero'):
             file=replica/'Content/config/devourer/creatures.json'
@@ -64,7 +73,7 @@ def context(a,base,mode):
             for unit in config.values():
                 unit['abilities']['devouring']['val']=100 if mode=='full' else 0
             write(file,config)
-            diff=[p for p in a.mod.rglob('*')if p.is_file() and sha(replica/p.relative_to(a.mod))!=sha(p)]
+            diff=[p for p in runtime_files(a.mod) if sha(replica/p.relative_to(a.mod))!=sha(p)]
             assert len(diff)==1 and diff[0].name=='creatures.json'
     write(cfg/'modSettings.json',dict(activePreset='default',presets={'default':dict(mods=mods,settings={'hota':{'factory.bonuses icons':False}} if mode=='bare' else {})}))
     write(cfg/'settings.json',dict(general=dict(language='english'),launcher=dict(setupCompleted=True,updateOnStartup=False,autoCheckRepositories=False)))

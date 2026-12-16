@@ -13,6 +13,6 @@ For the tier VII rigs, select the armature in Pose Mode. **Hull** controls suspe
 
 [The Gantry](Devourer/Masters/Gantry.blend) and [Upgraded Gantry](Devourer/Masters/Gantry-Up.blend) each have a 30-frame cycle. Scrub through it to follow the moving platforms and the lantern. [Workshop Badges](Devourer/Masters/Workshop-Badges.blend) contains the emblem scenes.
 
-The [workshop notes](Devourer/Workshop.md) cover posing and rendering. The build tools, indexed frames and full gallery are in the Creator archive. For the game, import the separate playable ZIP into VCMI.
+The [workshop notes](Devourer/Workshop.md) cover posing and rendering. The Creator edition contains the same game files as Play, plus this folder with editable scenes, build tools, indexed frames and the gallery. Extract it outside the game to edit your own copy. The smaller Blender-only download contains just the scenes, frame maps and notes.
 
-[Sources and credits](Devourer/References.md) · RusMermaid · Private fan project
+[Sources and credits](Devourer/References.md) · RusMermaid · Fan project

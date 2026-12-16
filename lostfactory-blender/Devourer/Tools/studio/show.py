@@ -16,7 +16,7 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--disable-background-networking','--disable-sync','--disable-dev-shm-usage'])
  page=b.new_context(offline=True).new_page()
  page.set_content('<canvas></canvas>')
- out=page.evaluate(Path(__file__).with_suffix('.js').read_text(),{'lamps':lamps,'art':{k:'data:image/png;base64,'+base64.b64encode(v.read_bytes()).decode()for k,v in a.items()},'stats':list(json.loads((u/'lostfactory/Content/config/devourer/creatures.json').read_text()).values())})
+ out=page.evaluate(Path(__file__).with_suffix('.js').read_text(),{'lamps':lamps,'art':{k:'data:image/png;base64,'+base64.b64encode(v.read_bytes()).decode()for k,v in a.items()},'stats':list(json.loads((u/'Content/config/devourer/creatures.json').read_text()).values())})
  for k,s in out.items():(g/(k+'.png')).write_bytes(base64.b64decode(s))
  b.close()
  print(list(out))

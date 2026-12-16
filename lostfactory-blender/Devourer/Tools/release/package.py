@@ -1,7 +1,7 @@
 """Small, reproducible, launcher-importable LostFactory.zip.
 
-Usage: python package.py verify path/to/lostfactory
-       python package.py make path/to/lostfactory delivery/LostFactory.zip
+Usage: python package.py verify path/to/mod-root
+       python package.py make path/to/mod-root delivery/LostFactory.zip
        python package.py check delivery/LostFactory.zip /installed/Mods/lostfactory
        python package.py sums delivery/LostFactory.zip files.sha256
 
@@ -135,8 +135,17 @@ def expected():
     assert len(files)==90==len(set(f.lower()for f in files))
     return files
 def inventory(root):
-    assert not root.is_symlink() and root.name.lower()=='lostfactory'
-    paths=list(root.rglob('*'))
+    assert root.is_dir() and not root.is_symlink()
+    # A checkout and the Creator edition keep their sources beside the runtime.
+    ignored={'.git','.gitattributes','README.md','lostfactory-blender'} if (root/'lostfactory-blender').is_dir() else set()
+    paths=[]
+    for entry in root.iterdir():
+        if entry.name in ignored:
+            continue
+        assert not entry.is_symlink(),entry
+        paths.append(entry)
+        if entry.is_dir():
+            paths.extend(entry.rglob('*'))
     assert not [p for p in paths if p.is_symlink() or not (p.is_file() or p.is_dir())]
     want=set(expected())|ADDITIONAL
     have={p.relative_to(root).as_posix() for p in paths if p.is_file()}
@@ -323,7 +332,7 @@ def check(zipfile,root):
     print('PASS',len(files),'exact SHA-256 matches',sha(zipfile.read_bytes()))
 def make(root,dst):
     files=verify(root)
-    assert dst.name=='LostFactory.zip' and not dst.exists() and root.resolve() not in dst.resolve().parents
+    assert dst.name in ('LostFactory.zip','LostFactory-vcmi-Play.zip') and not dst.exists() and root.resolve() not in dst.resolve().parents
     dst.parent.mkdir(parents=True,exist_ok=True)
     with ZipFile(dst,'x',compression=ZIP_DEFLATED,compresslevel=9) as z:
         for name in files:

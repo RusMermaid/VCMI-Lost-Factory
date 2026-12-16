@@ -52,6 +52,6 @@ Use a matching Ninja-built Linux engine with its original scripts and an isolate
 
 ```sh
 python3 -B Tools/tests/native/compile.py "$BUILD" /tmp/lf-check
-python3 -B Tools/tests/native/suite.py "$BUILD/bin" /tmp/lf-check "$DATA" "$HOTA" ../../lostfactory /tmp/lf-run --groups carry forced concurrent roster continuity durations mass landing traits registry art normal venom
-python3 -B Tools/tests/pixels.py ../../lostfactory/Content/Sprites/devourer /tmp/lf-run/Decoded
+python3 -B Tools/tests/native/suite.py "$BUILD/bin" /tmp/lf-check "$DATA" "$HOTA" ../.. /tmp/lf-run --groups carry forced concurrent roster continuity durations mass landing traits registry art normal venom
+python3 -B Tools/tests/pixels.py ../../Content/Sprites/devourer /tmp/lf-run/Decoded
 ```
