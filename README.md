@@ -3,7 +3,7 @@
 A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory concepts from *Horn of the Abyss*.
 
 <details open>
-<summary><h2>Glider and Sapper Glider</h2></summary>
+<summary><h2>Glider and Sapper Glider | Планёр и Планёр-сапёр</h2></summary>
 
 <p>
   <a href="lostfactory-blender/gallery/Lost-Factory-Glider-Reveal.png"><img src="lostfactory-blender/gallery/Lost-Factory-Glider-Reveal.png" alt="Glider reveal" width="49%"></a>
@@ -45,4 +45,4 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
 ## Roadmap
 
 - **Devourer → Copperjaw.** Factory’s alternate tier VII.
-- **Techno Mages.** A possible final addition.
+- **Technomages.** A possible final addition.
