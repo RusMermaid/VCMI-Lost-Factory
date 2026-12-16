@@ -1,35 +1,43 @@
-# Lost Factory Ideas
-## Фабрика, которую мы потеряли
+<table width="100%">
+  <tr>
+    <td width="44%" align="left"><h2>Lost Factory Ideas</h2></td>
+    <td width="56%" align="right"><h2 lang="ru">Фабрика, которую мы потеряли</h2></td>
+  </tr>
+</table>
 
-A fan-made Factory expansion for Heroes III on VCMI. Проект возвращает неиспользованные идеи Фабрики в виде нового игрового контента.
+A fan-made Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory ideas and concepts from *Horn of the Abyss*.
 
-## First release / Первый выпуск
+## Glider and Sapper Glider
 
-- **Glider → Sapper Glider** / **Планёр → Планёр-сапёр**. Reuse the already-built creatures as the Automaton-line replacement rather than redesigning them.
-- **Todd:** move his creature specialty from Automatons to both Glider forms. Keep Basic Tactics, Basic Wisdom, and his original starting army unchanged.
-- **Frederick:** move his detonation specialty onto the Sapper Glider's mines. For his army, those mines use Expert-level effects and gain the original specialty's 5% damage per hero level, rounded up. This does not grant Expert Fire Magic or change other heroes.
-- Publish the playable mod and editable Blender models as **separate archives**. Include high-resolution studio renders and in-battle examples alongside the release. Preserve the native battle captures and enlarge review images by whole pixels, without smoothing.
+| Glider | Sapper Glider |
+| :---: | :---: |
+| [![Glider reveal: copper hull, black beak and canvas wings](docs/media/Lost-Factory-Glider-Reveal.png)](docs/media/Lost-Factory-Glider-Reveal.png) | [![Sapper Glider reveal: brass hull, steam vent and extended auger](docs/media/Lost-Factory-Sapper-Glider-Reveal.png)](docs/media/Lost-Factory-Sapper-Glider-Reveal.png) |
+| The Factory’s flying tier-IV recruit. | The mine-laying upgrade. |
 
-Todd and Frederick's [original HotA specialties](https://h3hota.com/en/documentation#todd) are the balance reference. The above describes the planned mod, not the stock game.
+## Changes
 
-## Roadmap / Дальнейшие планы
+- **Manufactory.** Gliders and Sapper Gliders take the place of recruitable Automatons in Factory towns and at the adventure-map Manufactory. Existing Automaton stacks are unaffected.
+- **Drilling.** After flying without attacking, a Sapper Glider plants a mine in the empty hex directly ahead. The mine detonates on contact or after three rounds.
+- **Todd.** His creature specialty now applies to both Glider forms. He keeps Basic Tactics, Basic Wisdom, his starting spell and his army.
+- **Frederick.** His Sapper Gliders place Expert-level mines with +5% damage per hero level, rounded up. His ordinary Land Mine spell is unchanged.
 
-1. Glider and Sapper Glider / Планёр и Планёр-сапёр.
-2. Devourer and Copperjaw / Удильщик-пожиратель и Удильщик-медночелюст.
-3. Techno Mages / Техномаги (working title; tentative final addition).
+## Roadmap
 
-## Download / Скачать
+**Next: Devourer and Copperjaw.** A mechanical anglerfish pair for Factory’s alternate tier VII.
 
-[**Version 1.0.0**](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/tag/v1.0.0) provides two separate archives:
+**After that: Techno Mages.** A candidate for the final addition. The name and design are still open.
 
-- **Lost-Factory-Ideas-v1.0.0.zip**: install the mod in VCMI 1.8 with HotA Factory enabled. Disable the standalone Glider mod first. / Игровой архив для VCMI 1.8 с Фабрикой HotA. Отключите отдельный мод с планёрами.
-- **Lost-Factory-Ideas-v1.0.0-Blender.zip**: editable models for both units; do not install this in VCMI. / Исходные модели обеих машин для Blender. Не устанавливайте этот архив в VCMI.
+## Gallery
 
-[Release notes and verification / Примечания и проверка](docs/RELEASE-1.0.0.md). Tested on Linux VCMI 1.8 development build; graphical launcher and macOS not tested for this package.
+Both units in VCMI. Select an image to open its full-size PNG.
 
-## Gallery / Галерея
+| English | Russian |
+| :---: | :---: |
+| [![Glider in VCMI: English stats and abilities](docs/media/Glider-EN.png)](docs/media/Glider-EN.png) | [![Glider in VCMI: Russian unit name and abilities](docs/media/Glider-RU.png)](docs/media/Glider-RU.png) |
+| [![Sapper Glider in VCMI: English stats and Drilling ability](docs/media/Sapper-Glider-EN.png)](docs/media/Sapper-Glider-EN.png) | [![Sapper Glider in VCMI: Russian unit name and mine-laying ability](docs/media/Sapper-Glider-RU.png)](docs/media/Sapper-Glider-RU.png) |
 
-- [Glider / Планёр](docs/media/Lost-Factory-Glider-Reveal.png) · [Sapper Glider / Планёр-сапёр](docs/media/Lost-Factory-Sapper-Glider-Reveal.png)
-- [Sapper Course: battle capture / Кадр боя](docs/media/Sapper-Course-12-mines-4x.png) · [Factory lineup / Состав Фабрики](docs/media/Factory-with-Gliders-4x.png) · [One-hex size comparison / Сравнение размеров](docs/media/One-hex-4x.png)
+### Drilling at the pass
 
-The 4× gameplay images are integer-upscaled captures from the preceding Glider build, not new HD sprites. Original Heroes III game files are required for VCMI and are not distributed here.
+[![Sapper Glider planting a mine between two blockers, with a Zombie across the gap](docs/media/Sapper-Glider-Chokepoint.png)](docs/media/Sapper-Glider-Chokepoint.png)
+
+<sub>Fan project by RusMermaid. Factory concepts by the Horn of the Abyss Crew. <a href="https://h3hota.com/en/documentation">HotA reference</a> · <a href="https://heroes.thelazy.net/index.php/Main_Page">Heroes III Wiki</a></sub>
