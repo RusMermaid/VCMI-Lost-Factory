@@ -1,0 +1,23 @@
+{
+  "lf.field.pull": "Магнитное поле притягивает отряд «%UNIT» на одну клетку.",
+  "lf.field.repel": "Магнитное поле отталкивает отряд «%UNIT» на одну клетку.",
+  "lf.field.hint": "Притягивает союзные отряды и отталкивает вражеские в радиусе 1.",
+  "lf.field.hintUp": "Притягивает союзные отряды и отталкивает вражеские в радиусе 2.",
+  "lf.field.magnetism": "{Магнетизм}\nПритягивает союзные отряды и отталкивает вражеские в радиусе 1.",
+  "lf.field.electromagnetism": "{Электромагнетизм}\nПритягивает союзные отряды и отталкивает вражеские в радиусе 2.",
+  "lostfactory.script.magnetism.description": "{Магнетизм}\nПритягивает союзные отряды и отталкивает вражеские в радиусе 1.",
+  "lostfactory.script.electromagnetism.description": "{Электромагнетизм}\nПритягивает союзные отряды и отталкивает вражеские в радиусе 2.",
+  "creatures.lostfactory.technomage.name.singular": "Техномаг",
+  "creatures.lostfactory.technomage.name.plural": "Техномаги",
+  "creatures.lostfactory.ferrokinetic.name.singular": "Феррокинетик",
+  "creatures.lostfactory.ferrokinetic.name.plural": "Феррокинетики",
+  "building.hota.factory.factory.dwellingLvl6.description": "В индукционном цехе можно нанять техномагов.",
+  "building.hota.factory.factory.dwellingUpLvl6.description": "В улучшенном индукционном цехе можно нанять феррокинетиков.",
+  "building.hota.factory.factory.dwellingLvl6.name": "Индукционный цех",
+  "building.hota.factory.factory.dwellingUpLvl6.name": "Ул. индукционный цех",
+  "lf.field.pullUp": "Электромагнитное поле притягивает отряд «%UNIT» на одну клетку.",
+  "lf.field.repelUp": "Электромагнитное поле отталкивает отряд «%UNIT» на одну клетку.",
+  "hero.hota.factory.03tancred.specialty.name": "Техномаги",
+  "hero.hota.factory.03tancred.specialty.tooltip": "Специализация: техномаги",
+  "hero.hota.factory.03tancred.specialty.description": "Скорость техномагов и феррокинетиков увеличивается на 1. Их атака и защита растут с уровнем Танкреда по обычным правилам специализации на существах VI уровня."
+}

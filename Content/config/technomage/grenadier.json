@@ -1,0 +1,21 @@
+{
+  "hota.factory:halflingGrenadier": {
+    "abilities": {
+      "reduceDefence": null,
+      "rangedRetaliation": {
+        "type": "RANGED_RETALIATION"
+      },
+      "firstStrike": {
+        "type": "FIRST_STRIKE",
+        "subtype": "damageTypeRanged",
+        "icon": "technomage/primer.png"
+      },
+      "lfPrimer": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "lostfactory:lfPrimer",
+        "val": 1,
+        "hidden": true
+      }
+    }
+  }
+}

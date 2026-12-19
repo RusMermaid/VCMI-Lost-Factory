@@ -1,0 +1,199 @@
+{
+  "technomage": {
+    "name": {
+      "singular": "Technomage",
+      "plural": "Technomages"
+    },
+    "faction": "hota.factory:factory",
+    "level": 6,
+    "special": true,
+    "excludeFromRandomization": true,
+    "doubleWide": false,
+    "advMapAmount": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "gold": 825
+    },
+    "growth": 2,
+    "attack": 16,
+    "defense": 12,
+    "hitPoints": 50,
+    "damage": {
+      "min": 14,
+      "max": 20
+    },
+    "speed": 6,
+    "shots": 16,
+    "aiValue": 1304,
+    "fightValue": 1169,
+    "upgrades": [
+      "ferrokinetic"
+    ],
+    "graphics": {
+      "animation": "technomage/TECH.def",
+      "iconLarge": "technomage/TECH-large.png",
+      "iconSmall": "technomage/TECH-small.png",
+      "map": "technomage/ATECH.def",
+      "mapMask": [
+        "VVV",
+        "VAV"
+      ],
+      "mapAttackFromLeft": "technomage/ATECHL.png",
+      "mapAttackFromRight": "technomage/ATECHR.png",
+      "timeBetweenFidgets": 8,
+      "animationTime": {
+        "walk": 1.15,
+        "attack": 1.2,
+        "idle": 10
+      },
+      "missile": {
+        "projectile": "technomage/TECHP.def",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": 15,
+          "upperY": -65,
+          "middleX": 13,
+          "middleY": -53,
+          "lowerX": 11,
+          "lowerY": -42
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90
+        ]
+      }
+    },
+    "sound": {
+      "attack": "technomage/technomage/attack.wav",
+      "defend": "technomage/technomage/defend.wav",
+      "killed": "technomage/technomage/killed.wav",
+      "move": "technomage/technomage/move.wav",
+      "shoot": "technomage/technomage/shoot.wav",
+      "wince": "technomage/technomage/wince.wav",
+      "startMoving": "technomage/technomage/startMoving.wav",
+      "endMoving": "technomage/technomage/endMoving.wav",
+      "cast": "technomage/technomage/cast.wav"
+    },
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER",
+        "icon": "ARTIFACT.def:0:60"
+      },
+      "magnetism": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "lostfactory:magnetism",
+        "val": 1,
+        "icon": "technomage/magnetism.png",
+        "description": "@lf.field.magnetism"
+      }
+    }
+  },
+  "ferrokinetic": {
+    "name": {
+      "singular": "Ferrokinetic",
+      "plural": "Ferrokinetics"
+    },
+    "faction": "hota.factory:factory",
+    "level": 6,
+    "special": true,
+    "excludeFromRandomization": true,
+    "doubleWide": false,
+    "advMapAmount": {
+      "min": 5,
+      "max": 10
+    },
+    "cost": {
+      "gold": 975
+    },
+    "growth": 2,
+    "attack": 17,
+    "defense": 13,
+    "hitPoints": 50,
+    "damage": {
+      "min": 14,
+      "max": 20
+    },
+    "speed": 8,
+    "shots": 24,
+    "aiValue": 1416,
+    "fightValue": 1277,
+    "graphics": {
+      "animation": "technomage/FERRO.def",
+      "iconLarge": "technomage/FERRO-large.png",
+      "iconSmall": "technomage/FERRO-small.png",
+      "map": "technomage/AFERRO.def",
+      "mapMask": [
+        "VVV",
+        "VAV"
+      ],
+      "mapAttackFromLeft": "technomage/AFERROL.png",
+      "mapAttackFromRight": "technomage/AFERROR.png",
+      "timeBetweenFidgets": 8,
+      "animationTime": {
+        "walk": 1.03,
+        "attack": 1.2,
+        "idle": 10
+      },
+      "missile": {
+        "projectile": "technomage/FERROP.def",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": -3,
+          "upperY": -81,
+          "middleX": -3,
+          "middleY": -70,
+          "lowerX": -4,
+          "lowerY": -60
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90
+        ]
+      }
+    },
+    "sound": {
+      "attack": "technomage/ferrokinetic/attack.wav",
+      "defend": "technomage/ferrokinetic/defend.wav",
+      "killed": "technomage/ferrokinetic/killed.wav",
+      "move": "technomage/ferrokinetic/move.wav",
+      "shoot": "technomage/ferrokinetic/shoot.wav",
+      "wince": "technomage/ferrokinetic/wince.wav",
+      "startMoving": "technomage/ferrokinetic/startMoving.wav",
+      "endMoving": "technomage/ferrokinetic/endMoving.wav",
+      "cast": "technomage/ferrokinetic/cast.wav"
+    },
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER",
+        "icon": "ARTIFACT.def:0:60"
+      },
+      "flying": {
+        "type": "FLYING",
+        "icon": "ARTIFACT.def:0:72"
+      },
+      "electromagnetism": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "lostfactory:electromagnetism",
+        "val": 1,
+        "icon": "technomage/electromagnetism.png",
+        "description": "@lf.field.electromagnetism"
+      }
+    }
+  }
+}

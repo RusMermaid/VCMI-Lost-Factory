@@ -1,0 +1,18 @@
+{
+  "hota.factory:03tancred": {
+    "texts": {
+      "specialty": {
+        "name": "Technomages",
+        "tooltip": "Creature Bonus: Technomages",
+        "description": "Increases the Speed of Technomages and Ferrokinetics by 1. Their Attack and Defense grow with Tancred’s level at the usual rate for a tier VI creature specialty."
+      }
+    },
+    "images": {
+      "specialtySmall": "technomage/tancred-specialty-small.png",
+      "specialtyLarge": "technomage/tancred-specialty-large.png"
+    },
+    "specialty": {
+      "creature": "lostfactory:technomage"
+    }
+  }
+}

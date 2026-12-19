@@ -9,6 +9,16 @@
       "group": 0,
       "frame": 151,
       "file": "devourer/works/Gantry-Up-hall.png"
+    },
+    {
+      "group": 0,
+      "frame": 35,
+      "file": "technomage/works/Coilworks-hall.png"
+    },
+    {
+      "group": 0,
+      "frame": 42,
+      "file": "technomage/works/Coilworks-Up-hall.png"
     }
   ]
 }

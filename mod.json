@@ -1,9 +1,9 @@
 {
   "name": "Lost Factory",
   "modType": "Creatures",
-  "description": "Glider and Sapper Glider replace the Manufactory recruits. Todd specializes in both flyers. Frederick empowers their mines. Each Factory town chooses either the Serpentarium for Couatls or the Gantry for Devourers and Copperjaws.",
+  "description": "Factory towns train Technomages and flying Ferrokinetics at tier VI. Glider and Sapper Glider replace the Manufactory recruits. Todd specializes in both flyers. Frederick empowers their mines. Each Factory town chooses either the Serpentarium for Couatls or the Gantry for Devourers and Copperjaws.\n\nRusMermaid, HotA Crew: Agar, Don_ko, Quick-Sighted Dog.",
   "author": "RusMermaid",
-  "version": "1.1.2",
+  "version": "1.2.5",
   "compatibility": {
     "min": "1.8.0",
     "max": "1.8.99"
@@ -14,23 +14,52 @@
   "creatures": [
     "config/glider/airframes.json",
     "config/devourer/creatures.json",
-    "config/devourer/factory.json"
+    "config/devourer/factory.json",
+    "config/technomage/creatures.json",
+    "config/technomage/grenadier.json"
   ],
   "factions": [
     "config/glider/factory.json",
-    "config/devourer/works.json"
+    "config/devourer/works.json",
+    "config/technomage/factory.json"
   ],
   "objects": [
     "config/glider/manufactory.json"
   ],
   "russian": {
     "name": "Фабрика, которую мы потеряли",
-    "description": "В Мануфактуре планёры и планёры-сапёры заменяют автоматонов. Тодд специализируется на обоих планёрах, а Фредерик усиливает мины планёров-сапёров. В каждом городе Фабрики можно выбрать серпентарий с коатлями или стапель с удильщиками.",
+    "description": "На VI уровне в городах Фабрики доступны техномаги и летающие феррокинетики. В Мануфактуре планёры и планёры-сапёры заменяют автоматонов. Тодд специализируется на обоих планёрах, а Фредерик усиливает мины планёров-сапёров. В каждом городе Фабрики можно выбрать серпентарий с коатлями или стапель с удильщиками.\n\nRusMermaid, HotA Crew: Agar, Don_ko, Quick-Sighted Dog.",
     "translations": [
       "translation/russian.json",
-      "config/devourer/russian.json"
+      "config/devourer/russian.json",
+      "config/technomage/russian.json"
     ],
     "changelog": {
+      "1.2.5": [
+        "В одной версии собраны индукционный цех, оба мага, защитные поля и первый выстрел полурослика-гренадёра.",
+        "В галерее лаунчера представлены постеры с названиями техномага и феррокинетика, а также снимки их способностей из игры на английском."
+      ],
+      "1.2.4": [
+        "Уточнены детали одежды, креплений снаряжения и глаз обоих магов. Магнитная жидкость меняет форму при движении феррокинетика.",
+        "Для улучшения серпентария теперь достаточно гильдии магов 1-го уровня. Требования улучшенных катакомб сохранились."
+      ],
+      "1.2.3": [
+        "Полурослики-гренадёры могут раз за раунд выстрелить первыми в ответ на выстрел противника. Это умение заменяет снижение защиты цели на 20%.",
+        "После первого удара в дальней руке гренадёра на миг появляется медный пистолет с белой вспышкой. Обычный бросок гранаты, портрет и окно найма сохранены."
+      ],
+      "1.2.2": [
+        "При успешном притяжении техномаг накладывает на союзников «Защиту от огня» на базовом уровне. Феррокинетик с равной вероятностью выбирает «Защиту от воздуха» или «Защиту от огня». На невосприимчивые отряды защита не действует.",
+        "Отталкивание не наносит дополнительного урона. Феррокинетики больше не перенаправляют молнии."
+      ],
+      "1.2.1": [
+        "Если вражеский герой направляет «Молнию» или первый удар «Цепной молнии» на феррокинетика, тот перенаправляет разряд на ближайшего подходящего противника.",
+        "Если цель есть, перенаправление срабатывает всегда. Один отряд получает суммарный урон всех доступных звеньев цепи. Последующие удары не вызывают перенаправления."
+      ],
+      "1.2.0": [
+        "В городах Фабрики теперь можно нанять техномагов и летающих феррокинетиков VI уровня. На дозорном посту на карте приключений по-прежнему доступны стрелки.",
+        "Для постройки индукционного цеха нужны мануфактура и гильдия магов 1-го уровня. Для улучшения цеха нужна гильдия 2-го уровня. Стапель по-прежнему доступен.",
+        "Магнетизм и электромагнетизм притягивают союзные отряды и отталкивают вражеские."
+      ],
       "1.1.2": [
         "Уточнено описание «Поглощения» на русском и английском языках. В галерею лаунчера добавлены постеры обоих удильщиков и студийные изображения без надписей."
       ],
@@ -59,14 +88,16 @@
   ],
   "scripts": [
     "config/glider/scripts.json",
-    "config/devourer/scripts.json"
+    "config/devourer/scripts.json",
+    "config/technomage/scripts.json"
   ],
   "bonuses": [
     "config/glider/bonuses.json"
   ],
   "translations": [
     "translation/english.json",
-    "config/devourer/english.json"
+    "config/devourer/english.json",
+    "config/technomage/english.json"
   ],
   "conflicts": [
     "glider",
@@ -79,9 +110,35 @@
     "hota.factory.bonuses icons"
   ],
   "heroes": [
-    "config/glider/lostFactoryHeroes.json"
+    "config/glider/lostFactoryHeroes.json",
+    "config/technomage/tancred.json"
   ],
   "changelog": {
+    "1.2.5": [
+      "This edition brings the Induction Works, both mages, protective fields and the Grenadier’s first strike together in one Factory mod.",
+      "The launcher gallery shows titled reveals and English in-game ability panels for Technomage and Ferrokinetic."
+    ],
+    "1.2.4": [
+      "The two mages have finer cloth, cleaner fittings and more natural eyes. The Ferrokinetic’s suspended liquid flexes as her field changes.",
+      "The upgraded Serpentarium now needs Mage Guild I. The requirements for the Upgraded Catacombs are unchanged."
+    ],
+    "1.2.3": [
+      "Halfling Grenadiers can fire first against an incoming shot once per round. This replaces the 20% ranged Defence reduction.",
+      "Their far hand draws a copper pistol for a brief white flash after the first strike. The regular grenade, portrait and recruitment panel are unchanged."
+    ],
+    "1.2.2": [
+      "A successful pull by a Technomage grants basic Protection from Fire to eligible allies. A Ferrokinetic selects basic Protection from Air or Protection from Fire with equal odds.",
+      "An enemy pushed back by either field takes no additional damage. Ferrokinetics no longer redirect lightning."
+    ],
+    "1.2.1": [
+      "A Ferrokinetic redirects a hero’s Lightning Bolt or the opening strike of Chain Lightning to the nearest eligible enemy.",
+      "Every eligible opening strike redirects. One enemy takes the combined damage of the available chain. Later jumps cannot trigger another redirection."
+    ],
+    "1.2.0": [
+      "Factory towns now recruit Technomages and flying Ferrokinetics at tier VI. The adventure Watchtower still recruits Gunslingers.",
+      "The Induction Works requires a Manufactory and Mage Guild I. Upgrading it requires Mage Guild II. The Gantry remains available.",
+      "Magnetism and Electromagnetism attract friendly troops and repel enemies."
+    ],
     "1.1.2": [
       "Clarified Devour in English and Russian. Added title posters and text-free studio renders of Devourer and Copperjaw to the launcher gallery."
     ],
@@ -111,6 +168,10 @@
     "screenshots/Glider-RU.png",
     "screenshots/Sapper-Glider-RU.png",
     "screenshots/Sapper-Glider-Chokepoint.png",
+    "screenshots/Lost-Factory-Technomage-Reveal.png",
+    "screenshots/Lost-Factory-Ferrokinetic-Reveal.png",
+    "screenshots/Technomage-EN.png",
+    "screenshots/Ferrokinetic-EN.png",
     "screenshots/Lost-Factory-Devourer-Reveal.png",
     "screenshots/Lost-Factory-Copperjaw-Reveal.png",
     "screenshots/Devourer-Studio.png",

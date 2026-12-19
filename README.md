@@ -45,11 +45,16 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
 </details>
 
 <details open>
-<summary><strong>Technomage and Ferrokinetic | Техномаг и Феррокинетик</strong></summary>
+<summary><h2>Technomage and Ferrokinetic | Техномаг и Феррокинетик</h2></summary>
 
 <p>
   <a href="lostfactory-blender/gallery/Lost-Factory-Technomage-Reveal.webp"><img src="lostfactory-blender/gallery/Lost-Factory-Technomage-Reveal.webp" alt="Technomage reveal" width="49%"></a>
   <a href="lostfactory-blender/gallery/Lost-Factory-Ferrokinetic-Reveal.webp"><img src="lostfactory-blender/gallery/Lost-Factory-Ferrokinetic-Reveal.webp" alt="Ferrokinetic reveal" width="49%"></a>
+</p>
+
+<p>
+  <a href="lostfactory-blender/gallery/Technomage-Extra.webp"><img src="lostfactory-blender/gallery/Technomage-Extra.webp" alt="Technomage alternate render" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Ferrokinetic-Extra.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-Extra.webp" alt="Ferrokinetic alternate render" width="49%"></a>
 </p>
 
 In the Tier VI preview, Technomages and Ferrokinetics replace Gunslingers and Bounty Hunters at tier VI in Factory towns. The Induction Works trains Technomages; its upgrade trains flying Ferrokinetics. Adventure-map Watchtowers still recruit Gunslingers.
@@ -77,8 +82,8 @@ In the Tier VI preview, Technomages and Ferrokinetics replace Gunslingers and Bo
 </p>
 
 <p>
-  <a href="lostfactory-blender/gallery/Technomage-Extra.webp"><img src="lostfactory-blender/gallery/Technomage-Extra.webp" alt="Technomage alternate render" width="49%"></a>
-  <a href="lostfactory-blender/gallery/Ferrokinetic-Extra.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-Extra.webp" alt="Ferrokinetic alternate render" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Technomage-Outfit-Concept.webp"><img src="lostfactory-blender/gallery/Technomage-Outfit-Concept.webp" alt="Early Technomage costume concept by Don_ko" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Ferrokinetic-Platform-Concept.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-Platform-Concept.webp" alt="Early caster and hover platform concept by Don_ko" width="49%"></a>
 </p>
 
 </details>
@@ -117,4 +122,3 @@ Each Factory town chooses one tier VII line. The Serpentarium trains Couatls and
 </p>
 
 </details>
-

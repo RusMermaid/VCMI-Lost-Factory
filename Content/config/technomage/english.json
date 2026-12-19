@@ -1,0 +1,14 @@
+{
+  "lf.field.pull": "Magnetism draws %UNIT one hex closer.",
+  "lf.field.repel": "Magnetism pushes %UNIT one hex away.",
+  "lf.field.hint": "Attracts friendly units and repels enemy units at one-hex range.",
+  "lf.field.hintUp": "Attracts friendly units and repels enemy units at two-hex range.",
+  "lf.field.magnetism": "{Magnetism}\nAttracts friendly units and repels enemy units at one-hex range.",
+  "lf.field.electromagnetism": "{Electromagnetism}\nAttracts friendly units and repels enemy units at two-hex range.",
+  "building.hota.factory.factory.dwellingLvl6.description": "The Induction Works allows you to recruit Technomages.",
+  "building.hota.factory.factory.dwellingUpLvl6.description": "The Upg. Induction Works allows you to recruit Ferrokinetics.",
+  "building.hota.factory.factory.dwellingLvl6.name": "Induction Works",
+  "building.hota.factory.factory.dwellingUpLvl6.name": "Upg. Induction Works",
+  "lf.field.pullUp": "Electromagnetism draws %UNIT one hex closer.",
+  "lf.field.repelUp": "Electromagnetism pushes %UNIT one hex away."
+}

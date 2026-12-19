@@ -1,0 +1,70 @@
+{
+  "core:moveAction": {
+    "patches": {
+      "append": "technomage/route"
+    }
+  },
+  "core:meleeAttackAction": {
+    "patches": {
+      "append": "technomage/route"
+    }
+  },
+  "core:meleeAttackAndReturnAction": {
+    "patches": {
+      "append": "technomage/route"
+    }
+  },
+  "core:longWeaponAttackAction": {
+    "patches": {
+      "append": "technomage/route"
+    }
+  },
+  "magnetism": {
+    "implements": "battleEvent",
+    "script": "technomage/emitter",
+    "patches": [],
+    "priority": 5,
+    "stringRegistrations": [],
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Magnetism}\nAttracts friendly units and repels enemy units at one-hex range."
+  },
+  "electromagnetism": {
+    "implements": "battleEvent",
+    "script": "technomage/emitter",
+    "patches": [],
+    "priority": 5,
+    "stringRegistrations": [],
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Electromagnetism}\nAttracts friendly units and repels enemy units at two-hex range."
+  },
+  "fieldObserver": {
+    "implements": "battleEvent",
+    "script": "technomage/observer",
+    "patches": [],
+    "priority": 25,
+    "stringRegistrations": [],
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": ""
+  },
+  "lfPrimer": {
+    "implements": "battleEvent",
+    "script": "technomage/primer",
+    "patches": [],
+    "priority": 0,
+    "stringRegistrations": [],
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": ""
+  }
+}

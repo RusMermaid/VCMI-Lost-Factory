@@ -1,0 +1,65 @@
+{
+  "hota.factory:factory": {
+    "town": {
+      "creatures": {
+        "modify@6": [
+          "lostfactory:technomage",
+          "lostfactory:ferrokinetic"
+        ]
+      },
+      "buildings": {
+        "dwellingLvl6": {
+          "name": "Induction Works",
+          "description": "The Induction Works allows you to recruit Technomages.",
+          "cost": {
+            "gold": 3500,
+            "wood": 5,
+            "ore": 5,
+            "mercury": 5,
+            "sulfur": 5
+          },
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl4"
+            ],
+            [
+              "mageGuild1"
+            ]
+          ]
+        },
+        "dwellingUpLvl6": {
+          "name": "Upg. Induction Works",
+          "description": "The Upg. Induction Works allows you to recruit Ferrokinetics.",
+          "cost#override": {
+            "gold": 2500,
+            "ore": 10,
+            "mercury": 10
+          },
+          "requires": [
+            "mageGuild2"
+          ]
+        },
+        "dwellingUpLvl7": {
+          "requires": [
+            "mageGuild1"
+          ]
+        }
+      },
+      "structures": {
+        "dwellingLvl6": {
+          "animation": "technomage/works/Coilworks",
+          "area": "technomage/works/Coilworks-area",
+          "border": "technomage/works/Coilworks-edge",
+          "campaignBonus": "technomage/works/Coilworks-bonus"
+        },
+        "dwellingUpLvl6": {
+          "animation": "technomage/works/Coilworks-Up",
+          "area": "technomage/works/Coilworks-Up-area",
+          "border": "technomage/works/Coilworks-Up-edge",
+          "campaignBonus": "technomage/works/Coilworks-Up-bonus"
+        }
+      }
+    }
+  }
+}
