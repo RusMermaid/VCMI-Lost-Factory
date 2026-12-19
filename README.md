@@ -1,5 +1,9 @@
 # Lost Factory Concepts | Фабрика, которую мы потеряли
 
+[![Heroes III: Lost Factory Concepts](lostfactory-blender/gallery/Lost-Factory-Group-EN.webp)](lostfactory-blender/gallery/Lost-Factory-Group-EN.webp)
+
+[Обложка на русском](lostfactory-blender/gallery/Lost-Factory-Group-RU.webp)
+
 A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory concepts from *Horn of the Abyss*.
 
 [**VCMI 1.8 · HotA Factory**](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/tag/v1.2.5#english) &nbsp; [Play · Играть](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/latest/download/LostFactory-vcmi-Play.zip) &nbsp; | &nbsp; [Creator · Для создателей](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/latest/download/LostFactory-vcmi-Creator.zip)
