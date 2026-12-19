@@ -82,8 +82,8 @@ In the Tier VI preview, Technomages and Ferrokinetics replace Gunslingers and Bo
 </p>
 
 <p>
-  <a href="lostfactory-blender/gallery/Technomage-Outfit-Workshop-Original.webp"><img src="lostfactory-blender/gallery/Technomage-Outfit-Workshop-Original.webp" alt="Early Technomage costume concept by Don_ko" width="49%"></a>
-  <a href="lostfactory-blender/gallery/Ferrokinetic-Platform-Workshop-Original.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-Platform-Workshop-Original.webp" alt="Early caster and hover platform concept by Don_ko" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Technomage-Outfit-Foundry-Archive.webp"><img src="lostfactory-blender/gallery/Technomage-Outfit-Foundry-Archive.webp" alt="Early Technomage costume concept by Don_ko" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Ferrokinetic-Platform-Foundry-Archive.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-Platform-Foundry-Archive.webp" alt="Early caster and hover platform concept by Don_ko" width="49%"></a>
 </p>
 
 </details>
