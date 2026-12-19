@@ -45,6 +45,45 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
 </details>
 
 <details open>
+<summary><strong>Technomage and Ferrokinetic | Техномаг и Феррокинетик</strong></summary>
+
+<p>
+  <a href="lostfactory-blender/gallery/Lost-Factory-Technomage-Reveal.webp"><img src="lostfactory-blender/gallery/Lost-Factory-Technomage-Reveal.webp" alt="Technomage reveal" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Lost-Factory-Ferrokinetic-Reveal.webp"><img src="lostfactory-blender/gallery/Lost-Factory-Ferrokinetic-Reveal.webp" alt="Ferrokinetic reveal" width="49%"></a>
+</p>
+
+In the Tier VI preview, Technomages and Ferrokinetics replace Gunslingers and Bounty Hunters at tier VI in Factory towns. The Induction Works trains Technomages; its upgrade trains flying Ferrokinetics. Adventure-map Watchtowers still recruit Gunslingers.
+
+[![Technomage and Ferrokinetic creature cards](lostfactory-blender/gallery/Technomage-Comparison.webp)](lostfactory-blender/gallery/Technomage-Comparison.webp)
+
+### Hero specialty
+
+**Tancred** now specializes in Technomages and Ferrokinetics. His starting skills and army are unchanged.
+
+### In game
+
+**English**
+
+<p>
+  <a href="lostfactory-blender/gallery/Technomage-EN.webp"><img src="lostfactory-blender/gallery/Technomage-EN.webp" alt="Technomage in VCMI, English" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Ferrokinetic-EN.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-EN.webp" alt="Ferrokinetic in VCMI, English" width="49%"></a>
+</p>
+
+**Russian**
+
+<p>
+  <a href="lostfactory-blender/gallery/Technomage-RU.webp"><img src="lostfactory-blender/gallery/Technomage-RU.webp" alt="Technomage in VCMI, Russian" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Ferrokinetic-RU.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-RU.webp" alt="Ferrokinetic in VCMI, Russian" width="49%"></a>
+</p>
+
+<p>
+  <a href="lostfactory-blender/gallery/Technomage-Extra.webp"><img src="lostfactory-blender/gallery/Technomage-Extra.webp" alt="Technomage alternate render" width="49%"></a>
+  <a href="lostfactory-blender/gallery/Ferrokinetic-Extra.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-Extra.webp" alt="Ferrokinetic alternate render" width="49%"></a>
+</p>
+
+</details>
+
+<details open>
 <summary><strong>Devourer and Copperjaw | Удильщик‑пожиратель и Удильщик‑медночелюст</strong></summary>
 
 <p>
@@ -79,6 +118,3 @@ Each Factory town chooses one tier VII line. The Serpentarium trains Couatls and
 
 </details>
 
-## Roadmap
-
-- **Technomages.** A possible final addition.
