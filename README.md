@@ -4,6 +4,9 @@ A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on 
 
 **VCMI 1.8 · HotA Factory** &nbsp; [Play · Для игры](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/latest/download/LostFactory-vcmi-Play.zip) &nbsp; | &nbsp; [Creator · Игра и исходники Blender](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/latest/download/LostFactory-vcmi-Creator.zip)
 
+v1.2.5 requires a compatible VCMI 1.8 development build and HotA Factory. [Tested builds](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/tag/v1.2.5#english)  
+Для v1.2.5 нужны совместимая тестовая сборка VCMI 1.8 и Фабрика из HotA. [Проверенные сборки](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/tag/v1.2.5#русский)
+
 <details open>
 <summary><h2>Glider and Sapper Glider | Планёр и Планёр-сапёр</h2></summary>
 
