@@ -2,7 +2,7 @@
 
 A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory concepts from *Horn of the Abyss*.
 
-**VCMI 1.8 · HotA Factory** &nbsp; [Play · Для игры](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v1.1.2/LostFactory-vcmi-Play.zip) &nbsp; | &nbsp; [Creator · Игра и исходники Blender](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v1.1.2/LostFactory-vcmi-Creator.zip)
+**VCMI 1.8 · HotA Factory** &nbsp; [Play · Для игры](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/latest/download/LostFactory-vcmi-Play.zip) &nbsp; | &nbsp; [Creator · Игра и исходники Blender](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/latest/download/LostFactory-vcmi-Creator.zip)
 
 <details open>
 <summary><h2>Glider and Sapper Glider | Планёр и Планёр-сапёр</h2></summary>
@@ -57,7 +57,7 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
   <a href="lostfactory-blender/gallery/Ferrokinetic-Extra.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-Extra.webp" alt="Ferrokinetic alternate render" width="49%"></a>
 </p>
 
-In the Tier VI preview, Technomages and Ferrokinetics replace Gunslingers and Bounty Hunters at tier VI in Factory towns. The Induction Works trains Technomages; its upgrade trains flying Ferrokinetics. Adventure-map Watchtowers still recruit Gunslingers.
+Technomages and Ferrokinetics replace Gunslingers and Bounty Hunters at tier VI in Factory towns. The Induction Works trains Technomages; its upgrade trains flying Ferrokinetics. Adventure-map Watchtowers still recruit Gunslingers.
 
 [![Technomage and Ferrokinetic creature cards](lostfactory-blender/gallery/Technomage-Comparison.webp)](lostfactory-blender/gallery/Technomage-Comparison.webp)
 
