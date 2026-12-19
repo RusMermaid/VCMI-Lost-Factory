@@ -5,3 +5,6 @@
 *.js linguist-detectable=false
 *.html linguist-detectable=false
 *.css linguist-detectable=false
+
+# Blender scene data and QA measurements are not runtime C++ or Lua.
+lostfactory-blender/**/*.json linguist-language=JSON -linguist-detectable
