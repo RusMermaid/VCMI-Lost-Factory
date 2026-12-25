@@ -6,18 +6,12 @@ local T = require('technomage/tuning')
 local Script = setmetatable({}, {__index=Base})
 Script.__index = Script
 
--- 1.8 BattleServer:castSpell makes a passive AbilityCaster starting at
--- zero mastery and reads MAGIC_SCHOOL_SKILL(any). Restrict only this
--- call to Basic, including on Magic Plains. Only confirmed pulls
--- reach here. One server draw selects the upgrade's ward. Do not roll
--- twice, reroll a blocked spell or use the ability-luck modifiers.
-local function ward(server, battle, mage, target, upgraded)
-    local draw = upgraded and server:rngInt(0, 1) or -1
-    local fire = not upgraded or draw == 1
-    local spellKey = fire and 'core:protectFire' or 'core:protectAir'
-    -- Native spell level is distinct from mastery. The two base-game
-    -- wards are Fire I / Air II. Preserve caster-side restrictions.
-    if not M.allowed(mage, fire and 1 or 2) then return end
+-- Only a friendly stack successfully pulled by a Ferrokinetic receives
+-- the native Basic Protection from Air spell. Preserve caster-side
+-- restrictions, including magic level and the native target checks.
+local function ward(server, battle, mage, target)
+    local spellKey = 'core:protectAir'
+    if not M.allowed(mage, 2) then return end
     local spell = LIBRARY:getSpellByName(spellKey)
     local floor = 'lostfactory.field.basicFloor'
     local cap = 'lostfactory.field.basicCap'
@@ -33,7 +27,7 @@ local function ward(server, battle, mage, target, upgraded)
     M.clear(server, battle, mage, skill, cap)
     M.clear(server, battle, mage, 'CREATURE_ENCHANT_POWER', duration)
     if T.trace then
-        M.trace('spell='..spellKey..' draw='..draw..' level='..mastery..' hp='..before..'->'..target:getAvailableHealth()
+        M.trace('spell='..spellKey..' level='..mastery..' hp='..before..'->'..target:getAvailableHealth()
             ..' air='..target:getBonusesValue({type='SPELL_DAMAGE_REDUCTION', subtype='air'})
             ..' fire='..target:getBonusesValue({type='SPELL_DAMAGE_REDUCTION', subtype='fire'}))
     end
@@ -88,8 +82,8 @@ function Script:onAfterMove(server, battle, unit)
         {textID='lf.field.'..kind..(upgraded and 'Up' or '')},
         {token='%UNIT', textID=arrived:getCreature():getNameTextID(arrived:getCount())}
     }})
-    if not plan.hostile then
-        ward(server, battle, caster, arrived, upgraded)
+    if upgraded and not plan.hostile then
+        ward(server, battle, caster, arrived)
     end
 end
 

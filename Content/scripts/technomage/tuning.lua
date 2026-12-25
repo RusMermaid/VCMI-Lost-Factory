@@ -1,4 +1,4 @@
--- Both wards use their native Basic spell and target checks.
+-- The Ferrokinetic ward uses native Basic Protection from Air.
 return {
     -- Metadata for the passive displacement only. No learnable SpellID.
     relocation = {level=3, school='fire'},

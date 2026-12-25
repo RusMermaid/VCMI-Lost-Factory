@@ -41,7 +41,7 @@
       "properties": {},
       "additionalProperties": false
     },
-    "description": "{Electromagnetism}\nAttracts friendly units and repels enemy units at two-hex range."
+    "description": "{Electromagnetism}\nAttracts friendly units and repels enemy units at two-hex range. A successful pull grants Basic Protection from Air."
   },
   "fieldObserver": {
     "implements": "battleEvent",
