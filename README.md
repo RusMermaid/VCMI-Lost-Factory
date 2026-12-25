@@ -1,8 +1,8 @@
 # Lost Factory Concepts | Фабрика, которую мы потеряли
 
-[![Heroes III: Lost Factory Concepts](lostfactory-blender/gallery/Lost-Factory-Group-EN.webp)](lostfactory-blender/gallery/Lost-Factory-Group-EN.webp)
+[![Heroes III: Lost Factory Concepts](screenshots/Lost-Factory-Tavern-R7-EN.png)](https://raw.githubusercontent.com/RusMermaid/VCMI-Lost-Factory/main/screenshots/Lost-Factory-Tavern-R7-EN.png)
 
-[![Герои III: Фабрика, которую мы потеряли](lostfactory-blender/gallery/Lost-Factory-Group-RU.webp)](lostfactory-blender/gallery/Lost-Factory-Group-RU.webp)
+[![Герои III: Фабрика, которую мы потеряли](screenshots/Lost-Factory-Tavern-R7-RU.png)](https://raw.githubusercontent.com/RusMermaid/VCMI-Lost-Factory/main/screenshots/Lost-Factory-Tavern-R7-RU.png)
 
 A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory concepts from *Horn of the Abyss*.
 
