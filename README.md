@@ -6,7 +6,7 @@
 
 A Factory expansion for **Heroes of Might and Magic III** on **VCMI**, based on discarded Factory concepts from *Horn of the Abyss*.
 
-[**VCMI 1.8 · HotA Factory**](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/tag/v0.2.0#english) &nbsp; [Play · Играть](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v0.2.0/LostFactory-vcmi-Play.zip) &nbsp; | &nbsp; [Creator · Для создателей](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v0.2.0/LostFactory-vcmi-Creator.zip)
+[**VCMI 1.8.0 · HotA Factory**](https://vcmi.eu/blog/2026/12/24/vcmi-180-released/) &nbsp; [Play · Играть](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v1.0.0/LostFactory-vcmi-Play.zip) &nbsp; | &nbsp; [Creator · Для создателей](https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v1.0.0/LostFactory-vcmi-Creator.zip)
 
 <details open>
 <summary><h2>Glider and Sapper Glider | Планёр и Планёр-сапёр</h2></summary>
@@ -61,7 +61,7 @@ The two flyers replace recruitable Automatons in Factory towns and at the advent
   <a href="lostfactory-blender/gallery/Ferrokinetic-Extra.webp"><img src="lostfactory-blender/gallery/Ferrokinetic-Extra.webp" alt="Ferrokinetic alternate render" width="49%"></a>
 </p>
 
-Technomages and Ferrokinetics replace Gunslingers and Bounty Hunters at tier VI in Factory towns. In the 1.0.0 design, Magnetism and Electromagnetism remain level III Fire-school abilities; only Ferrokinetics grant Basic Protection from Air on a successful friendly pull. The Induction Works trains Technomages; its upgrade trains flying Ferrokinetics. Adventure-map Watchtowers still recruit Gunslingers.
+Technomages and Ferrokinetics replace Gunslingers and Bounty Hunters at tier VI in Factory towns. Magnetism and Electromagnetism remain level III Fire-school abilities; only Ferrokinetics grant Basic Protection from Air on a successful friendly pull. The Induction Works trains Technomages; its upgrade trains flying Ferrokinetics. Adventure-map Watchtowers still recruit Gunslingers.
 
 [![Technomage and Ferrokinetic creature cards](lostfactory-blender/gallery/Technomage-Comparison.webp)](lostfactory-blender/gallery/Technomage-Comparison.webp)
 
