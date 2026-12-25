@@ -1,21 +1,18 @@
-# Local VCMI screenshot gallery
+# Launcher screenshots
 
-**Lost Factory** installs from one ZIP. The 16 promotional and battle PNGs are inside its `screenshots` directory, outside `Content`. The playable mod does not need a separate repository.
+The mod ships with 20 PNGs in [screenshots](../../screenshots). The gallery index in this folder lists those same files in the order used by the mod.
 
-In VCMI 1.8 revision [4255aa3](https://github.com/vcmi/vcmi/blob/4255aa3/launcher/modManager/modstate.cpp#L88), the launcher reads the screenshot list from repository metadata. A direct ZIP import can therefore leave the **Screenshots** tab disabled. To enable it on a private installation, keep `gallery.json` in a fixed location. The separately provided `Lost-Factory-Gallery.json` is the same file.
+| Position | Images |
+| --- | --- |
+| 1–7 | Glider and Sapper Glider: two studio renders, English and Russian unit panels, and the mine in the narrow pass |
+| 8–11 | Technomage and Ferrokinetic: two titled reveals, then one English in-game ability panel for each |
+| 12–19 | Devourer and Copperjaw: two titled reveals, two studio renders, then English and Russian unit panels |
+| 20 | Combined battle screenshot |
 
-1. Import the mod ZIP with **Game → Import files** and enable **Lost Factory**.
-2. In **Settings**, enable the extra repository and enter the full local file URI. For example, a file in a Linux Downloads folder could be `file:///home/player/Downloads/Lost-Factory-Gallery.json`. Use your actual absolute path. Preserve any earlier extra repository setting if you will want to restore it.
-3. In **Mods**, choose **Reload repositories**, then **Lost Factory → Screenshots**. Select an image to open the full preview. The arrows cycle through the list.
+A separate index is not required to install or enable the mod. If your launcher already shows the screenshots, no setup is needed. If a ZIP import leaves the gallery empty and your launcher accepts local repository indexes:
 
-This local index describes the installed version. It has no package download URL and installs no additional mod. The cloud test used only this index. Extra repository slots can differ by launcher build. The [gallery folder](../gallery) also opens directly.
+1. Keep [gallery.json](gallery.json) at a fixed location.
+2. In the launcher settings, use an **unused** additional-repository slot for the absolute file URI of that file. Keep your existing repositories.
+3. Refresh the repository list and open **Lost Factory → Screenshots**. The local index provides metadata, not a mod download.
 
-| Slots | Images |
-|---|---|
-| 1–2 | Glider and Sapper Glider without lettering |
-| 3–7 | Glider and Sapper Glider in English and Russian, followed by the mine scene |
-| 8–9 | Titled Devourer and Copperjaw reveals |
-| 10–11 | The same camera poses without lettering |
-| 12–16 | Devourer and Copperjaw in English and Russian, followed by all four in battle |
-
-When changing versions, update the `availableMods.lostfactory` object from the [root manifest](../../mod.json). The file paths are relative to the mod root. Leave gallery-only movies, GIFs, comparisons and creator files in `lostfactory-blender/`, outside `Content/`.
+You can also open the [PNGs](../../screenshots) directly without changing any settings. The [Creator gallery](../gallery) contains additional art, including the Tier VI Russian unit panels and both text-free extra poses.
